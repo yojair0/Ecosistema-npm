@@ -1,0 +1,8 @@
+condition,label,count,n,estimated_packages,pct
+single_file,Un solo archivo,315,2312,90237,13.26289181100313
+has_internal_imports,Con importaciones internas,1369,2312,393113,57.779006039021944
+has_functions,Con funciones,2009,2312,563318,82.79546067606341
+uses_classes,Usa clases,916,2312,282514,41.52344228771774
+has_cycles,Con ciclos de importación,154,2312,44961,6.6082825867047355
+max_lines,35 líneas o menos,223,2312,66160,9.724059005693915
+max_functions,1 función o menos,490,2312,175599,25.809283196241733
