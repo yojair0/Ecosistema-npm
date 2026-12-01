@@ -3,13 +3,15 @@ import time
 from pathlib import Path
 import numpy as np
 import pandas as pd
-from sample_metrics import GROUPS, SAMPLE
+from sample_metrics import GROUPS, SAMPLES
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-OUTPUT_DIR = BASE / "data" / "strata_jtmetrics_characterization"
-METRICS_FILE = SAMPLE / "package_metrics.csv"
-ALLOCATION_FILE = SAMPLE / "allocation.csv"
+# Output folder of each sample
+OUTPUT_DIRS = {
+    "positive": BASE / "data" / "sample_characterization",
+    "zero": BASE / "data" / "sample_characterization_zero",
+}
 
 QUALITY_METRICS = {"parse_errors", "traverse_errors"}
 METRIC_GROUPS = {metric: group for group, metrics in GROUPS.items()
@@ -31,17 +33,19 @@ STAT_COLUMNS = ["n", "mean", "sd", "min", "q1", "median", "q3", "p90", "max", "p
 
 
 # Sample with one population weight per package (N_h / n_h)
-def load_sample():
-    sample = pd.read_csv(str(METRICS_FILE))
-    allocation = pd.read_csv(str(ALLOCATION_FILE)).set_index("tramo")
+def load_sample(input_dir):
+    metrics_file, allocation_file = input_dir / "package_metrics.csv", input_dir / "allocation.csv"
+    # Keep names such as "nan" as text
+    sample = pd.read_csv(str(metrics_file), keep_default_na=False, na_values=[""])
+    allocation = pd.read_csv(str(allocation_file)).set_index("tramo")
     missing_columns = [m for m in METRICS + ["name", "tramo"] if m not in sample.columns]
     if missing_columns:
-        raise SystemExit(f"Missing columns in {METRICS_FILE.name}: {missing_columns}")
+        raise SystemExit(f"Missing columns in {metrics_file}: {missing_columns}")
     without_metrics = sample["n_files"].isna()
     sample = sample[~without_metrics].copy()
     unknown_strata = sorted(set(sample["tramo"]) - set(allocation.index))
     if unknown_strata:
-        raise SystemExit(f"Strata {unknown_strata} are not in {ALLOCATION_FILE.name}")
+        raise SystemExit(f"Strata {unknown_strata} are not in {allocation_file}")
     sample_sizes = sample.groupby("tramo").size()
     sample["weight"] = sample["tramo"].map(allocation["N_h"] / sample_sizes)
     return sample, allocation, sample_sizes, int(without_metrics.sum())
@@ -98,7 +102,7 @@ def metrics_total(sample):
 def condition_flags(sample):
     rules = {
         "single_file": sample["n_files"] == 1,
-        "has_internal_imports": sample["file_edges"] > 0,
+        "has_internal_imports": sample["edges_per_file"] > 0,
         "has_functions": sample["n_functions"] > 0,
         "uses_classes": sample["n_classes"] > 0,
         "has_cycles": sample["cyclic_files_pct"] > 0,
@@ -131,17 +135,36 @@ def conditions_total(flags):
     return pd.DataFrame(rows)
 
 
-def write_metadata(path, started, sample, allocation, sample_sizes, excluded):
+# Statistics and conditions of one sample, saved in output_dir
+def characterize(sample_name, input_dir, output_dir, started):
+    sample, allocation, sample_sizes, excluded = load_sample(input_dir)
+    flags = condition_flags(sample)
+    outputs = {
+        "metrics_total.csv": metrics_total(sample),
+        "conditions_total.csv": conditions_total(flags),
+        "package_flags.csv": flags,
+    }
+    # By stratum only when the sample has strata
+    if len(sample_sizes) > 1:
+        outputs["metrics_by_stratum.csv"] = metrics_by_stratum(sample)
+        outputs["conditions_by_stratum.csv"] = conditions_by_stratum(flags)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    for file_name, table in outputs.items():
+        table.to_csv(str(output_dir / file_name), index=False, encoding="utf-8")
+
     strata = [{"tramo": int(stratum), "population": int(allocation.loc[stratum, "N_h"]),
                "sample": int(size), "weight": float(allocation.loc[stratum, "N_h"] / size)}
               for stratum, size in sample_sizes.items()]
     metadata = {
         "executed_at": started,
-        "inputs": [METRICS_FILE.relative_to(BASE).as_posix(), ALLOCATION_FILE.relative_to(BASE).as_posix()],
+        "sample": sample_name,
+        "inputs": [(input_dir / name).relative_to(BASE).as_posix()
+                   for name in ("package_metrics.csv", "allocation.csv")],
         "packages": int(len(sample)),
         "excluded_without_metrics": excluded,
         "population": int(allocation["N_h"].sum()),
         "strata": strata,
+        "outputs": sorted(outputs),
         "metrics": METRICS,
         "conditions": CONDITION_LABELS,
         "thresholds": {"max_lines": MAX_LINES, "max_functions": MAX_FUNCTIONS},
@@ -149,30 +172,21 @@ def write_metadata(path, started, sample, allocation, sample_sizes, excluded):
         "total_statistics": "weighted by N_h / n_h; quantiles from the weighted empirical distribution; "
                             "sd = weighted population sd",
     }
-    with open(str(path), "w", encoding="utf-8") as f:
+    with open(str(output_dir / "run_metadata.json"), "w", encoding="utf-8") as f:
         json.dump(metadata, f, indent=2, ensure_ascii=False)
+    return len(sample), excluded
 
 
 def main():
     started = time.strftime("%Y-%m-%d %H:%M:%S")
-    for path in (METRICS_FILE, ALLOCATION_FILE):
-        if not path.exists():
-            raise SystemExit(f"{path} not found. Run jtmetrics/sample_metrics.py first.")
-    sample, allocation, sample_sizes, excluded = load_sample()
-    flags = condition_flags(sample)
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-
-    outputs = {
-        "metrics_by_stratum.csv": metrics_by_stratum(sample),
-        "metrics_total.csv": metrics_total(sample),
-        "conditions_by_stratum.csv": conditions_by_stratum(flags),
-        "conditions_total.csv": conditions_total(flags),
-        "package_flags.csv": flags,
-    }
-    for name, table in outputs.items():
-        table.to_csv(str(OUTPUT_DIR / name), index=False, encoding="utf-8")
-    write_metadata(OUTPUT_DIR / "run_metadata.json", started, sample, allocation, sample_sizes, excluded)
-    print(f"Done. {len(sample)} packages ({excluded} without metrics). Results in {OUTPUT_DIR}")
+    for input_dir in SAMPLES.values():
+        for path in (input_dir / "package_metrics.csv", input_dir / "allocation.csv"):
+            if not path.exists():
+                raise SystemExit(f"{path} not found. Run the extraction and jtmetrics/sample_metrics.py first.")
+    for sample_name, input_dir in SAMPLES.items():
+        packages, excluded = characterize(sample_name, input_dir, OUTPUT_DIRS[sample_name], started)
+        print(f"Sample {sample_name}: {packages} packages ({excluded} without metrics). "
+              f"Results in {OUTPUT_DIRS[sample_name]}", flush=True)
 
 
 if __name__ == "__main__":

@@ -82,7 +82,7 @@ dexible-algos,1,1292.1225,False,True,False,True,False,False,True
 replace-url-protocol,1,1292.1225,False,True,True,False,False,False,False
 @fabricorg/gen-conformance,1,1292.1225,False,True,True,True,False,False,False
 @brabander/core,1,1292.1225,False,True,True,True,False,False,False
-rpgui,1,1292.1225,False,False,True,False,False,False,False
+rpgui,1,1292.1225,True,False,True,False,False,False,False
 @suluk/mcp,1,1292.1225,False,True,True,False,False,False,False
 @push.rocks/smartarray,1,1292.1225,False,False,True,True,False,False,False
 streamlined,1,1292.1225,False,True,True,False,False,False,False
@@ -168,7 +168,7 @@ moneystream-wallet,1,1292.1225,False,True,True,True,False,False,False
 @saeeol/perf,1,1292.1225,False,False,False,True,False,False,True
 @cityofzion/neon-invoker,1,1292.1225,False,True,True,True,False,False,False
 @mamrp/icons,1,1292.1225,False,False,True,False,False,False,False
-microsass,1,1292.1225,False,False,True,False,False,False,False
+microsass,1,1292.1225,True,False,True,False,False,False,False
 @xneog/cordis,1,1292.1225,False,True,True,True,True,False,False
 es-collections,1,1292.1225,False,True,True,False,False,False,False
 @anvilco/node-fetch,1,1292.1225,False,True,True,True,False,False,False
@@ -541,7 +541,7 @@ dat-secret-storage,2,275.4661654135338,False,False,True,False,False,False,False
 @jackdbd/canonical-url,2,275.4661654135338,False,False,True,False,False,False,True
 mjml-accordion,2,275.4661654135338,False,True,True,False,False,False,False
 credit-card,2,275.4661654135338,True,False,True,False,False,False,False
-@coolwallets/transport,2,275.4661654135338,False,False,True,True,False,False,False
+@coolwallets/transport,2,275.4661654135338,False,False,False,True,False,False,True
 @writetome51/array-get-indexes,2,275.4661654135338,False,True,True,False,False,False,False
 react-confetti-explosion,2,275.4661654135338,False,False,True,False,False,False,False
 @ehosick/config-core-types,2,275.4661654135338,False,False,False,False,False,False,True
@@ -558,7 +558,7 @@ emailjs-mime-builder,2,275.4661654135338,False,True,True,True,False,False,False
 @cjser/escape-string-regexp,2,275.4661654135338,False,False,True,False,False,False,False
 web-identity-schemas,2,275.4661654135338,False,True,True,False,False,False,False
 cli-helper,2,275.4661654135338,True,False,True,True,False,False,False
-ibmbluemix,2,275.4661654135338,False,False,True,False,False,False,False
+ibmbluemix,2,275.4661654135338,True,False,True,False,False,False,False
 sizeitup-stephen-effertz,2,275.4661654135338,False,True,True,True,False,False,False
 @squiz/mercury-i18n-dict-dxp-testing,2,275.4661654135338,False,False,True,False,False,False,False
 @nocobase/database,2,275.4661654135338,False,True,True,True,True,False,False
@@ -606,7 +606,7 @@ resume-to-text,2,275.4661654135338,False,True,True,False,False,False,True
 disinfect,2,275.4661654135338,True,False,False,False,False,False,True
 @cheaaa/icons,2,275.4661654135338,False,True,True,False,False,False,False
 @zhaogyna/types,2,275.4661654135338,False,False,True,False,False,False,False
-skypager,2,275.4661654135338,False,False,True,False,False,True,False
+skypager,2,275.4661654135338,False,False,False,False,False,True,True
 iso-buffer,2,275.4661654135338,False,True,True,False,False,False,False
 leaflet-omnivore,2,275.4661654135338,False,False,True,False,False,False,False
 krl-stdlib,2,275.4661654135338,False,True,True,False,True,False,False
@@ -852,7 +852,7 @@ pouchdb-collate,3,86.78535353535354,False,False,True,False,False,False,False
 mongo-oplog,3,86.78535353535354,False,True,True,False,False,False,False
 @depay/react-shadow-dom,3,86.78535353535354,False,False,True,False,False,False,False
 @ndn/naming-convention2,3,86.78535353535354,False,True,True,True,False,False,False
-svg.resize.js,3,86.78535353535354,False,False,True,False,False,False,False
+svg.resize.js,3,86.78535353535354,True,False,True,False,False,False,True
 @bitgo/abstract-cosmos,3,86.78535353535354,False,True,True,True,False,False,False
 @fluidframework/server-services-telemetry,3,86.78535353535354,False,True,True,True,True,False,False
 @digdir/designsystemet-react,3,86.78535353535354,False,True,True,False,True,False,False
@@ -911,15 +911,15 @@ egret-node-utils,3,86.78535353535354,False,False,True,True,False,False,False
 @phyxiusjs/fp,3,86.78535353535354,False,False,True,True,False,False,False
 maptalks.heatmap,3,86.78535353535354,False,False,True,True,False,True,False
 @jil/common,3,86.78535353535354,False,True,True,True,True,False,False
-@emotion/style,3,86.78535353535354,False,False,True,False,False,False,True
+@emotion/style,3,86.78535353535354,False,False,False,False,False,False,True
 poplib,3,86.78535353535354,False,True,True,False,False,False,False
 r18gs,3,86.78535353535354,False,True,True,False,False,False,False
 @lytjs/core,3,86.78535353535354,False,False,True,True,False,False,False
 @didtools/cacao,3,86.78535353535354,False,True,True,True,False,False,False
-ipfs-core-types,3,86.78535353535354,False,True,True,False,True,False,False
+ipfs-core-types,3,86.78535353535354,False,True,False,False,True,False,True
 @cebus/react-theme,3,86.78535353535354,False,True,False,False,False,False,True
 @midnight-ntwrk/wallet-sdk-dust-wallet,3,86.78535353535354,False,True,True,True,False,False,False
-react-vant,3,86.78535353535354,False,True,True,True,True,False,False
+react-vant,3,86.78535353535354,False,True,True,False,True,False,False
 @react-router/express,3,86.78535353535354,False,False,True,False,False,False,False
 @zennomi/tokens,3,86.78535353535354,False,True,True,False,False,False,False
 @watheia/content.layout.align,3,86.78535353535354,False,False,False,False,False,False,True
@@ -1002,7 +1002,7 @@ topbar,3,86.78535353535354,False,False,True,False,False,False,False
 @zag-js/tabs,3,86.78535353535354,False,True,True,False,False,False,False
 @onetokenfe/cross-inpage-provider-core,3,86.78535353535354,False,True,True,True,False,False,False
 react-native-calendar-events,3,86.78535353535354,False,False,False,True,False,False,True
-sticky-kit,3,86.78535353535354,False,False,False,False,False,False,True
+sticky-kit,3,86.78535353535354,True,False,False,False,False,False,True
 @minddrop/utils,3,86.78535353535354,False,True,True,True,True,False,False
 dva-immer,3,86.78535353535354,False,False,True,False,False,False,False
 memory-chunk-store,3,86.78535353535354,True,False,True,False,False,False,True
@@ -1180,7 +1180,7 @@ jsx-pragmatic,3,86.78535353535354,False,True,True,False,False,False,False
 timezone-support,3,86.78535353535354,False,True,True,False,False,False,False
 jotai-devtools,3,86.78535353535354,False,True,True,False,False,False,False
 @coinbase/coinbase-sdk,3,86.78535353535354,False,True,True,True,True,False,False
-@mayanfinance/swap-sdk,3,86.78535353535354,False,False,True,True,False,False,False
+@mayanfinance/swap-sdk,3,86.78535353535354,False,False,True,False,False,False,False
 tap-yaml,3,86.78535353535354,False,True,True,False,False,False,False
 global-npm,3,86.78535353535354,True,False,True,False,False,False,True
 react-native-color-picker,3,86.78535353535354,False,True,True,True,False,False,False
@@ -1591,7 +1591,7 @@ workerpool,5,11.418032786885245,False,True,True,True,False,False,False
 @emoji-mart/react,5,11.418032786885245,False,False,True,False,False,False,False
 vanta-app,5,11.418032786885245,False,True,True,False,False,False,False
 babel-messages,5,11.418032786885245,True,False,True,False,False,False,False
-vue-count-to,5,11.418032786885245,False,False,True,False,False,False,False
+vue-count-to,5,11.418032786885245,False,False,True,False,False,False,True
 v8flags,5,11.418032786885245,False,True,True,False,False,False,False
 @ton/crypto,5,11.418032786885245,False,True,True,False,True,False,False
 prepend-file,5,11.418032786885245,False,False,True,False,False,False,False
@@ -1668,7 +1668,7 @@ expect.js,5,11.418032786885245,True,False,True,False,False,False,False
 random,5,11.418032786885245,False,False,True,True,False,False,False
 minify,5,11.418032786885245,False,True,True,False,False,False,False
 ttf2woff2,5,11.418032786885245,False,True,True,True,False,False,False
-vue-splitpane,5,11.418032786885245,False,False,True,False,False,False,False
+vue-splitpane,5,11.418032786885245,False,False,True,False,False,False,True
 async-each,5,11.418032786885245,True,False,True,False,False,False,True
 ndjson,5,11.418032786885245,False,True,True,False,False,False,True
 oauth-1.0a,5,11.418032786885245,False,True,True,True,False,False,False
@@ -1818,7 +1818,7 @@ nuqs,5,11.418032786885245,False,True,True,True,False,False,False
 simple-plist,5,11.418032786885245,False,True,True,False,False,False,False
 json-schema-faker,5,11.418032786885245,False,True,True,True,False,False,False
 final-form-arrays,5,11.418032786885245,False,False,True,False,False,False,False
-stats.js,5,11.418032786885245,False,False,True,False,False,False,False
+stats.js,5,11.418032786885245,True,False,True,False,False,False,False
 mcp-remote,5,11.418032786885245,False,True,True,True,False,False,False
 movie-collection-tea,5,11.418032786885245,True,False,False,True,False,False,True
 babel-plugin-syntax-object-rest-spread,5,11.418032786885245,True,False,False,False,False,True,True
@@ -1827,7 +1827,7 @@ babel-plugin-transform-strict-mode,5,11.418032786885245,True,False,True,False,Fa
 ember-concurrency,5,11.418032786885245,False,True,True,True,False,False,False
 yt-search,5,11.418032786885245,True,False,True,False,False,False,False
 @loopback/rest,5,11.418032786885245,False,True,True,True,True,False,False
-vow,5,11.418032786885245,False,False,True,False,False,False,False
+vow,5,11.418032786885245,True,False,True,False,False,False,False
 caporal,5,11.418032786885245,False,True,True,True,False,False,False
 vue-draggable-resizable,5,11.418032786885245,False,False,True,False,False,False,False
 @mysten/sui.js,5,11.418032786885245,False,True,True,True,True,False,False
@@ -1895,7 +1895,7 @@ google-gax,5,11.418032786885245,False,True,True,True,True,False,False
 @material/material-color-utilities,5,11.418032786885245,False,True,True,True,False,False,False
 asynciterator,5,11.418032786885245,False,True,True,True,False,False,False
 @angular-devkit/schematics-cli,5,11.418032786885245,False,True,True,False,False,False,False
-is_js,5,11.418032786885245,False,False,True,False,False,False,False
+is_js,5,11.418032786885245,True,False,True,False,False,False,False
 term-img,5,11.418032786885245,False,False,True,True,False,False,False
 stringcase,5,11.418032786885245,False,True,True,False,False,False,False
 lodash.escape,5,11.418032786885245,True,False,True,False,False,False,False
@@ -1922,11 +1922,11 @@ printf,5,11.418032786885245,False,False,True,False,False,False,False
 react-zoom-pan-pinch,5,11.418032786885245,False,True,True,True,True,False,False
 css-selector-tokenizer,5,11.418032786885245,False,True,True,False,False,False,False
 issue-parser,5,11.418032786885245,False,True,True,False,False,False,False
-@ant-design/charts,5,11.418032786885245,False,False,True,False,False,False,False
+@ant-design/charts,5,11.418032786885245,False,False,False,False,False,True,True
 @github/copilot-sdk,5,11.418032786885245,False,True,True,True,False,False,False
 diffie-hellman,5,11.418032786885245,False,True,True,False,False,False,False
 angular2-text-mask,5,11.418032786885245,False,False,True,True,False,False,False
-json3,5,11.418032786885245,False,False,True,False,False,False,False
+json3,5,11.418032786885245,True,False,True,False,False,False,False
 evp_bytestokey,5,11.418032786885245,True,False,True,False,False,False,True
 url-search-params-polyfill,5,11.418032786885245,True,False,True,False,False,False,False
 medusa-core-utils,5,11.418032786885245,False,True,True,True,False,False,False
@@ -2171,7 +2171,7 @@ koa,6,11.210958904109589,False,True,True,False,False,False,False
 queue-microtask,6,11.210958904109589,False,False,False,False,False,True,True
 notistack,6,11.210958904109589,False,True,True,True,False,False,False
 no-case,6,11.210958904109589,False,False,True,False,False,False,False
-,6,11.210958904109589,False,False,True,False,False,False,False
+nan,6,11.210958904109589,False,False,True,False,False,False,False
 @loadable/component,6,11.210958904109589,False,False,True,False,False,False,False
 zona-x,6,11.210958904109589,False,True,True,True,True,False,False
 filesize,6,11.210958904109589,False,False,True,False,False,False,False

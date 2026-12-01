@@ -18,4 +18,4 @@ figures/
 node_modules/
 data/fanin_population/
 data/fanin_families/
-data/strata_jtmetrics_sample/raw
+data/**/raw/

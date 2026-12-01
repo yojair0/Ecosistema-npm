@@ -1,5 +1,7 @@
 {
-  "executed_at": "2026-11-18 01:00:52",
+  "executed_at": "2026-11-27 14:54:10",
+  "input": "data/fanin_population/fanin_population.parquet",
+  "population": "fan_in > 0",
   "strata_config": "6 tramos, con pico",
   "edges": [
     1,
@@ -22,11 +24,14 @@
     "6": 365
   },
   "coverage_min": 0.25,
+  "ignored_suffixes": [
+    ".min.js"
+  ],
   "seed": 2028,
   "workers": 4,
   "jtmetrics_version": "1.1.0",
   "node_max_old_space_mb": 8192,
-  "wall_seconds": 2383.0158015999477,
+  "wall_seconds": 2698.1710662000114,
   "attempts": 2957,
   "in_sample": 2312
 }
