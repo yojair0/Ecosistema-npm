@@ -1,0 +1,16 @@
+# Real npm account names: never versioned
+cuentas_internas.csv
+# Heavy or raw data: stays on the PC
+*.parquet
+parts/
+osv_raw/
+*.zip
+*.log
+*.tmp
+checkpoint*.json
+# Absolute paths of the PC; each reporte.md keeps its own table of checks
+run_metadata.json
+# Rewritten by every test run
+00_pruebas/
+# Larger than 5 MB (validacion.md has the summary by type)
+/04_validation/desacuerdos.csv

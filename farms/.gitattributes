@@ -1,0 +1,7 @@
+# Frozen protocol files: git must keep their bytes exactly as they are (no CRLF/LF conversion).
+# thresholds.toml is checked by its raw SHA-256 (g1_common.thresholds_same_as_step1), so a
+# checkout with converted line endings would make the G1 steps refuse to run.
+PROTOCOLO.md -text
+config.toml -text
+protocol_hash.txt -text
+thresholds.toml -text

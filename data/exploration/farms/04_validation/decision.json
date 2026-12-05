@@ -1,0 +1,31 @@
+{
+  "chosen_level": 0,
+  "d1a": true,
+  "lift": 2.298074658715574,
+  "rate_marked": 0.25832422224430973,
+  "rate_unmarked": 0.11240897734309936,
+  "g3_from_year_marked": 10061,
+  "g3_from_year": 56890,
+  "d1b": {
+    "5.0": false,
+    "3.0": false,
+    "10.0": false
+  },
+  "adopted": false,
+  "adopted_with_lift": {
+    "5.0": false,
+    "3.0": false,
+    "10.0": false
+  },
+  "account_burst_thresholds": {
+    "g3": {
+      "threshold": 42.0,
+      "n_ref": 236961
+    },
+    "dependents": {
+      "threshold": 143.0,
+      "n_ref": 1189596
+    }
+  },
+  "npm_user_status": "ok"
+}
