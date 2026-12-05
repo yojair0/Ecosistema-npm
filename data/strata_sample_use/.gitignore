@@ -1,0 +1,7 @@
+# Real npm account names: never versioned
+cuentas_internas.csv
+# Heavy data (npm_user_zero/npm_user.parquet has account names): stays on the PC
+*.parquet
+*.log
+# Absolute paths of the PC; each reporte.md keeps its own table of checks
+run_metadata.json
