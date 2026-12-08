@@ -1,8 +1,9 @@
 {
-  "executed_at": "2026-11-27 15:00:50",
-  "input": "data/07_inclusion_packages/population_with_families.parquet",
-  "population": "fan_in == 0",
-  "strata_config": "un tramo, Fan-In = 0",
+  "executed_at": "2026-12-08 15:50:12",
+  "input": "data/fanin_population/fanin_population_zero.parquet",
+  "population": "fan_in_external == 0",
+  "strata_config": "one stratum, Fan-In = 0",
+  "sampling_limits": "max 1 per scope",
   "allocation": "finite population formula per stratum",
   "K": 2,
   "p": 0.5,
@@ -11,14 +12,20 @@
     "0": 400
   },
   "coverage_min": 0.25,
+  "min_files_measured": 1,
   "ignored_suffixes": [
     ".min.js"
+  ],
+  "deleted_before_jtmetrics": [
+    ".d.ts",
+    ".d.cts",
+    ".d.mts"
   ],
   "seed": 2028,
   "workers": 4,
   "jtmetrics_version": "1.1.0",
   "node_max_old_space_mb": 8192,
-  "wall_seconds": 733.9268480999744,
+  "wall_seconds": 215.09120149999217,
   "attempts": 512,
   "in_sample": 400
 }

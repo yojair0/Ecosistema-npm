@@ -21,16 +21,20 @@ BASE = HERE.parent
 sys.path.insert(0, str(BASE))
 from config import USER_AGENT  # noqa: E402
 
-INPUT = BASE / "data" / "fanin_population" / "fanin_population.parquet"
-STRATA_META = BASE / "data" / "strata_definition" / "run_metadata.json"
+DATA_DIR = BASE / "data"
+INPUT = DATA_DIR / "fanin_population" / "fanin_population.parquet"
+STRATA_META = DATA_DIR / "strata_definition" / "run_metadata.json"
 STRATA_CONFIG = "6 tramos, con pico"
 RUNNER = HERE / "jtmetrics_runner.mjs"
-OUTPUT_DIR = BASE / "data" / "sample_jtmetrics"
+OUTPUT_DIR = DATA_DIR / "sample_jtmetrics"
+# Strata and sampling use the external Fan-In; fan_in (every dependent) is kept for reference
+FAN_IN = "fan_in_external"
 
 K = 2
 P = 0.5
 E = 0.05
 COVERAGE_MIN = 0.25
+MIN_FILES_MEASURED = 1
 SEED = 2028
 WORKERS = 4
 BATCH_MARGIN = 1.15
@@ -43,15 +47,16 @@ RETRY_STATUSES = ("jtmetrics_error", "timeout", "download_error")
 
 SUPPORTED_CODE = (".js", ".cjs", ".ts")
 UNSUPPORTED_CODE = (".mjs", ".mts", ".cts", ".jsx", ".tsx")
+# Type declarations: counted, then deleted so JTMetrics does not read them
 DTS_SUFFIXES = (".d.ts", ".d.cts", ".d.mts")
 MIN_SUFFIXES = (".min.js",)
 # Files JTMetrics does not read
 IGNORED_SUFFIXES = (".min.js",)
 VENDOR_DIR = "node_modules"
 
-COLS = ["name", "scope", "scope_size", "dep_hash", "fan_in", "tarball"]
+COLS = ["name", "scope", "scope_size", "fan_in", FAN_IN, "tarball"]
 FIELDS = [
-    "tramo", "order", "name", "fan_in", "familia", "status", "valid",
+    "tramo", "order", "name", "fan_in", FAN_IN, "familia", "status", "valid",
     "coverage", "lines_supported", "lines_unsupported",
     "lines_dts", "lines_min_js",
     "files_in_tarball", "files_skipped", "code_files_supported", "code_files_unsupported",
@@ -95,7 +100,7 @@ def allocation_table(population):
     return allocation
 
 
-# Random order per stratum, one per scope and non-empty dep_hash
+# Random order per stratum, one per scope
 def candidate_lists(population, seed):
     rng = np.random.default_rng(seed)
     lists = {}
@@ -104,8 +109,6 @@ def candidate_lists(population, seed):
         candidates = candidates.iloc[rng.permutation(len(candidates))]
         scope = candidates["scope"].fillna("").astype(str)
         candidates = candidates[~((scope != "") & scope.duplicated()).values]
-        dep_hash = candidates["dep_hash"].fillna("").astype(str)
-        candidates = candidates[~((dep_hash != "") & dep_hash.duplicated()).values]
         candidates = candidates.reset_index(drop=True)
         candidates["familia"] = (candidates["scope_size"] >= 2).astype(int)
         candidates["order"] = np.arange(1, len(candidates) + 1)
@@ -159,11 +162,12 @@ def count_lines(path):
         return 0
 
 
-# Files and non-empty lines by type (.d.ts and .min.js out of coverage) and paths for JTMetrics to skip
+# Files and non-empty lines by type (.d.ts and .min.js out of coverage), paths for JTMetrics to skip and
+# .d.ts paths to delete
 def classify(root):
     counts = dict.fromkeys(["supported", "unsupported", "dts", "min_js", "node_modules",
                             "l_supported", "l_unsupported", "l_dts", "l_min_js"], 0)
-    ignored = []
+    ignored, declarations = [], []
     for dirpath, _, filenames in os.walk(str(root)):
         in_vendor = VENDOR_DIR in Path(dirpath).parts
         for filename in filenames:
@@ -174,8 +178,7 @@ def classify(root):
             if lower_name.endswith(DTS_SUFFIXES):
                 counts["dts"] += 1
                 counts["l_dts"] += count_lines(path)
-                if lower_name.endswith(SUPPORTED_CODE):
-                    counts["supported"] += 1
+                declarations.append(path)
             elif lower_name.endswith(MIN_SUFFIXES):
                 counts["min_js"] += 1
                 counts["supported"] += 1
@@ -188,7 +191,7 @@ def classify(root):
             elif lower_name.endswith(UNSUPPORTED_CODE):
                 counts["unsupported"] += 1
                 counts["l_unsupported"] += count_lines(path)
-    return counts, ignored
+    return counts, ignored, declarations
 
 
 def raw_name(name):
@@ -199,8 +202,8 @@ def raw_name(name):
 # Download, extract, check coverage and measure one package; files are saved in output_dir
 def process(row, output_dir):
     record = {field: "" for field in FIELDS}
-    record.update(tramo=int(row.tramo), order=int(row.order), name=row.name,
-                  fan_in=int(row.fan_in), familia=int(row.familia), valid=0)
+    record.update(tramo=int(row.tramo), order=int(row.order), name=row.name, fan_in=int(row.fan_in),
+                  fan_in_external=int(row.fan_in_external), familia=int(row.familia), valid=0)
     work_dir = output_dir / "tmp" / f"t{row.tramo}_{row.order}"
     started = time.perf_counter()
     try:
@@ -226,7 +229,9 @@ def process(row, output_dir):
         extracted = time.perf_counter()
         record["t_extract_s"] = round(extracted - downloaded, 3)
         code_dir = code_dir.resolve()
-        counts, ignored = classify(code_dir)
+        counts, ignored, declarations = classify(code_dir)
+        for path in declarations:
+            os.remove(path)
         record.update(code_files_supported=counts["supported"], code_files_unsupported=counts["unsupported"],
                       dts_files=counts["dts"], min_js_files=counts["min_js"],
                       node_modules_files=counts["node_modules"],
@@ -261,8 +266,13 @@ def process(row, output_dir):
         if result.returncode != 0:
             record.update(status="jtmetrics_error", error=(result.stderr or result.stdout).strip()[-200:])
             return record
-        record.update(json.loads(result.stdout.strip().splitlines()[-1]))
+        summary = json.loads(result.stdout.strip().splitlines()[-1])
+        record.update(summary)
         record["raw_file"] = raw_file
+        # JTMetrics finishes without measuring any file when it cannot parse them
+        if summary["n_files"] < MIN_FILES_MEASURED:
+            record["status"] = "no_files_measured"
+            return record
         record["status"] = "ok"
         record["valid"] = 1
         return record
@@ -293,7 +303,7 @@ def run_stratum(stratum, candidates, target, done, measure):
     max_order = int(tried["order"].max()) if len(tried) else 0
     gaps = candidates[(candidates["order"] <= max_order) & (~candidates["name"].isin(tried_names))]
     if len(gaps):
-        print(f"  tramo {stratum}: retrying {len(gaps)} packages", flush=True)
+        print(f"  stratum {stratum}: retrying {len(gaps)} packages", flush=True)
         for record in measure(gaps.itertuples(index=False)):
             tried_names.add(record["name"])
             valid += record["valid"]
@@ -309,9 +319,9 @@ def run_stratum(stratum, candidates, target, done, measure):
             if row["name"] not in tried_names:
                 batch.append(row)
         if not batch:
-            print(f"  tramo {stratum}: candidate list exhausted with {valid} valid", flush=True)
+            print(f"  stratum {stratum}: candidate list exhausted with {valid} valid", flush=True)
             break
-        print(f"  tramo {stratum}: measuring {len(batch)} packages ({valid} of {target} valid so far)", flush=True)
+        print(f"  stratum {stratum}: measuring {len(batch)} packages ({valid} of {target} valid so far)", flush=True)
         for record in measure(pd.DataFrame(batch).itertuples(index=False)):
             tried_names.add(record["name"])
             valid += record["valid"]
@@ -319,9 +329,9 @@ def run_stratum(stratum, candidates, target, done, measure):
             # Progress every LOG_EVERY packages
             if measured % LOG_EVERY == 0:
                 elapsed = time.perf_counter() - started
-                print(f"  tramo {stratum}: {len(tried_names)} tried, {valid} valid, "
+                print(f"  stratum {stratum}: {len(tried_names)} tried, {valid} valid, "
                       f"{measured / elapsed * 3600:,.0f} packages/h", flush=True)
-    print(f"  tramo {stratum}: {valid} valid of {len(tried_names)} tried", flush=True)
+    print(f"  stratum {stratum}: {valid} valid of {len(tried_names)} tried", flush=True)
 
 
 # Final sample: first n_h valid packages by candidate order
@@ -382,7 +392,7 @@ def extract(population, output_dir, seed, run_info):
                 yield record
 
         for stratum, candidates in lists.items():
-            print(f"Tramo {stratum}: {len(candidates):,} candidates", flush=True)
+            print(f"Stratum {stratum}: {len(candidates):,} candidates", flush=True)
             run_stratum(stratum, candidates, targets[stratum], done, measure)
     wall_seconds = time.perf_counter() - wall_start
     shutil.rmtree(str(tmp_dir), ignore_errors=True)
@@ -394,7 +404,9 @@ def extract(population, output_dir, seed, run_info):
     metadata = {"executed_at": started, **run_info,
                 "allocation": "finite population formula per stratum",
                 "K": K, "p": P, "e": E, "targets": {str(t): n for t, n in targets.items()},
-                "coverage_min": COVERAGE_MIN, "ignored_suffixes": list(IGNORED_SUFFIXES),
+                "coverage_min": COVERAGE_MIN, "min_files_measured": MIN_FILES_MEASURED,
+                "ignored_suffixes": list(IGNORED_SUFFIXES),
+                "deleted_before_jtmetrics": list(DTS_SUFFIXES),
                 "seed": seed, "workers": WORKERS, "jtmetrics_version": "1.1.0",
                 "node_max_old_space_mb": NODE_MAX_MB, "wall_seconds": wall_seconds,
                 "attempts": int(len(attempts)), "in_sample": int(attempts["in_sample"].sum())}
@@ -406,8 +418,7 @@ def extract(population, output_dir, seed, run_info):
 # Packages with Fan-In > 0 and their stratum
 def load_population(edges):
     population = pd.read_parquet(str(INPUT), columns=COLS)
-    population = population[population["fan_in"] > 0].reset_index(drop=True)
-    population["tramo"] = np.searchsorted(np.array(edges), population["fan_in"].values, side="right")
+    population["tramo"] = np.searchsorted(np.array(edges), population[FAN_IN].values, side="right")
     return population
 
 
@@ -416,8 +427,8 @@ def main():
     edges = load_edges()
     print(f"Strata ({STRATA_CONFIG}): {edges}", flush=True)
     population = load_population(edges)
-    run_info = {"input": INPUT.relative_to(BASE).as_posix(), "population": "fan_in > 0",
-                "strata_config": STRATA_CONFIG, "edges": edges}
+    run_info = {"input": INPUT.relative_to(BASE).as_posix(), "population": f"{FAN_IN} > 0",
+                "strata_config": STRATA_CONFIG, "edges": edges, "sampling_limits": "max 1 per scope per stratum"}
     extract(population, OUTPUT_DIR, SEED, run_info)
 
 

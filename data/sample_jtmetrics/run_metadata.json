@@ -1,37 +1,44 @@
 {
-  "executed_at": "2026-11-27 14:54:10",
+  "executed_at": "2026-12-08 15:50:01",
   "input": "data/fanin_population/fanin_population.parquet",
-  "population": "fan_in > 0",
+  "population": "fan_in_external > 0",
   "strata_config": "6 tramos, con pico",
   "edges": [
     1,
     4,
-    13,
-    50,
-    164,
-    454
+    19,
+    70,
+    207,
+    502
   ],
+  "sampling_limits": "max 1 per scope per stratum",
   "allocation": "finite population formula per stratum",
   "K": 2,
   "p": 0.5,
   "e": 0.05,
   "targets": {
     "1": 400,
-    "2": 399,
-    "3": 396,
-    "4": 386,
-    "5": 366,
-    "6": 365
+    "2": 398,
+    "3": 392,
+    "4": 378,
+    "5": 356,
+    "6": 360
   },
   "coverage_min": 0.25,
+  "min_files_measured": 1,
   "ignored_suffixes": [
     ".min.js"
+  ],
+  "deleted_before_jtmetrics": [
+    ".d.ts",
+    ".d.cts",
+    ".d.mts"
   ],
   "seed": 2028,
   "workers": 4,
   "jtmetrics_version": "1.1.0",
   "node_max_old_space_mb": 8192,
-  "wall_seconds": 2698.1710662000114,
-  "attempts": 2957,
-  "in_sample": 2312
+  "wall_seconds": 2055.0051684000064,
+  "attempts": 2920,
+  "in_sample": 2284
 }
