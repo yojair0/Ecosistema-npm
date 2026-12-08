@@ -1,19 +1,30 @@
 {
-  "executed_at": "2026-11-19 14:22:37",
-  "input": "C:\\Users\\mvqui\\Desktop\\Ecosistema-npm\\data\\fanin_population\\fanin_population.parquet",
+  "executed_at": "2026-12-07 17:03:02",
+  "elapsed_seconds": 3.1,
+  "input": "data/fanin_population/fanin_population.parquet",
   "strata_config": "6 tramos, con pico",
   "edges": [
     1,
     4,
-    13,
-    50,
-    164,
-    454
+    19,
+    70,
+    207,
+    502
   ],
-  "n_packages": 680373,
+  "fan_in_variable": "fan_in_external",
+  "packages": 402326,
+  "packages_per_stratum": {
+    "1": 296427,
+    "2": 73499,
+    "3": 18827,
+    "4": 6830,
+    "5": 3197,
+    "6": 3546
+  },
   "snapshot_date": "2026-09-18",
+  "family": "scope_size >= 2",
   "numeric": [
-    "fan_in",
+    "fan_in_external",
     "n_versions",
     "n_maintainers",
     "age_years",

@@ -1,0 +1,32 @@
+{
+  "executed_at": "2026-12-07 17:01:57",
+  "elapsed_seconds": 11.8,
+  "input": "data/07_inclusion_packages/population_with_families.parquet",
+  "outputs": {
+    "positive": "data/fanin_population/fanin_population.parquet",
+    "zero": "data/fanin_population/fanin_population_zero.parquet"
+  },
+  "fan_in_variable": "fan_in_external",
+  "filters": {
+    "positive": "fan_in_external > 0",
+    "zero": "fan_in_external = 0"
+  },
+  "excluded_columns": [
+    "self_deps",
+    "file_count",
+    "unpacked"
+  ],
+  "counts": {
+    "population": 4080297,
+    "fan_in_positive": 402326,
+    "fan_in_zero": 3677971,
+    "fan_in_zero_with_only_family_dependents": 278047
+  },
+  "checks": {
+    "all_packages_read": true,
+    "groups_cover_population": true,
+    "fan_in_parts_add_up": true,
+    "internal_fan_in_only_in_families": true,
+    "unique_names": true
+  }
+}

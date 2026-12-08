@@ -1,55 +1,60 @@
 {
-  "executed_at": "2026-11-12 11:54:47",
-  "input": "C:\\Users\\mvqui\\Desktop\\Ecosistema-npm\\data\\fanin_population\\fanin_population.parquet",
-  "n_packages": 680373,
-  "n_strata": [
+  "executed_at": "2026-12-07 17:02:50",
+  "elapsed_seconds": 0.4,
+  "input": "data/fanin_population/fanin_population.parquet",
+  "fan_in_variable": "fan_in_external",
+  "packages": 402326,
+  "max_fan_in": 195952,
+  "strata_counts": [
+    4,
+    5,
     6,
-    7
+    7,
+    8
   ],
   "fine_classes": "1..1000, then doubling",
-  "peak": {
-    "value": 9,
-    "observed": 11433.0,
-    "expected": 6731.931372199215,
-    "rule": "sqrt(f(v-1) * f(v+1))"
-  },
-  "sampling_limits": "max 1 per scope, max 1 per non-empty dep_hash, per stratum",
+  "peak_value": 9,
   "family": "scope_size >= 2",
-  "seed": 42,
   "edges": {
+    "4 tramos, con pico": [
+      1,
+      9,
+      70,
+      327
+    ],
+    "5 tramos, con pico": [
+      1,
+      6,
+      34,
+      136,
+      425
+    ],
     "6 tramos, con pico": [
       1,
       4,
-      13,
-      50,
-      164,
-      454
-    ],
-    "6 tramos, sin pico": [
-      1,
-      4,
-      13,
-      51,
-      165,
-      456
+      19,
+      70,
+      207,
+      502
     ],
     "7 tramos, con pico": [
       1,
-      3,
-      9,
-      29,
-      85,
-      225,
-      514
+      4,
+      13,
+      42,
+      114,
+      271,
+      562
     ],
-    "7 tramos, sin pico": [
+    "8 tramos, con pico": [
       1,
       3,
       9,
-      29,
-      86,
-      226,
-      515
+      28,
+      70,
+      159,
+      327,
+      612
     ]
   }
 }
