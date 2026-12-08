@@ -1,0 +1,14 @@
+{
+  "executed_at": "2026-12-08 16:28:10",
+  "packages": 2284,
+  "missing_raw": 0,
+  "packages_without_covered_functions": 753,
+  "definitions": {
+    "file_fan_in": "sum over files of the distinct package files that import each file",
+    "class_fan_in": "sum over classes of the distinct classes that depend on each class (fanInClasses), only classes in files where class-coupling did not fail",
+    "function_fan_in": "sum over functions of the distinct functions that call each function (fanInFunctions), only functions in files where function-coupling did not fail",
+    "classes_covered / functions_covered": "classes or functions inside files where the coupling metric did not fail",
+    "missing value": "the package has classes or functions but none of them is covered",
+    "limitation": "JTMetrics stores callers by name, so different classes or functions with the same name count once and class_fan_in or function_fan_in can be lower than the real value"
+  }
+}

@@ -1,0 +1,57 @@
+condition,label,column,packages,n,pct
+single_file,Single file,T1 (1 to 3),91,400,22.750000000000007
+has_internal_imports,Has internal imports,T1 (1 to 3),233,400,58.249999999999986
+has_functions,Has functions,T1 (1 to 3),337,400,84.25
+uses_classes,Uses classes,T1 (1 to 3),127,400,31.75
+has_cycles,Has import cycles,T1 (1 to 3),28,400,7.000000000000001
+max_lines,35 lines or fewer,T1 (1 to 3),60,400,14.999999999999996
+max_functions,1 function or fewer,T1 (1 to 3),101,400,25.250000000000007
+single_file,Single file,T2 (4 to 18),71,398,17.839195979899497
+has_internal_imports,Has internal imports,T2 (4 to 18),257,398,64.57286432160802
+has_functions,Has functions,T2 (4 to 18),334,398,83.91959798994975
+uses_classes,Uses classes,T2 (4 to 18),131,398,32.914572864321606
+has_cycles,Has import cycles,T2 (4 to 18),22,398,5.527638190954774
+max_lines,35 lines or fewer,T2 (4 to 18),46,398,11.557788944723617
+max_functions,1 function or fewer,T2 (4 to 18),94,398,23.618090452261306
+single_file,Single file,T3 (19 to 69),106,392,27.040816326530614
+has_internal_imports,Has internal imports,T3 (19 to 69),222,392,56.63265306122449
+has_functions,Has functions,T3 (19 to 69),333,392,84.94897959183675
+uses_classes,Uses classes,T3 (19 to 69),113,392,28.8265306122449
+has_cycles,Has import cycles,T3 (19 to 69),19,392,4.846938775510203
+max_lines,35 lines or fewer,T3 (19 to 69),51,392,13.01020408163265
+max_functions,1 function or fewer,T3 (19 to 69),95,392,24.234693877551017
+single_file,Single file,T4 (70 to 206),91,378,24.074074074074073
+has_internal_imports,Has internal imports,T4 (70 to 206),220,378,58.2010582010582
+has_functions,Has functions,T4 (70 to 206),342,378,90.47619047619047
+uses_classes,Uses classes,T4 (70 to 206),112,378,29.629629629629633
+has_cycles,Has import cycles,T4 (70 to 206),29,378,7.671957671957675
+max_lines,35 lines or fewer,T4 (70 to 206),55,378,14.550264550264556
+max_functions,1 function or fewer,T4 (70 to 206),76,378,20.1058201058201
+single_file,Single file,T5 (207 to 501),101,356,28.370786516853936
+has_internal_imports,Has internal imports,T5 (207 to 501),185,356,51.96629213483146
+has_functions,Has functions,T5 (207 to 501),327,356,91.85393258426966
+uses_classes,Uses classes,T5 (207 to 501),95,356,26.685393258426966
+has_cycles,Has import cycles,T5 (207 to 501),21,356,5.89887640449438
+max_lines,35 lines or fewer,T5 (207 to 501),53,356,14.887640449438205
+max_functions,1 function or fewer,T5 (207 to 501),68,356,19.10112359550562
+single_file,Single file,T6 (502 or more),115,360,31.94444444444444
+has_internal_imports,Has internal imports,T6 (502 or more),190,360,52.777777777777786
+has_functions,Has functions,T6 (502 or more),319,360,88.61111111111111
+uses_classes,Uses classes,T6 (502 or more),91,360,25.27777777777778
+has_cycles,Has import cycles,T6 (502 or more),28,360,7.7777777777777795
+max_lines,35 lines or fewer,T6 (502 or more),54,360,15.000000000000005
+max_functions,1 function or fewer,T6 (502 or more),76,360,21.111111111111118
+single_file,Single file,Fan-In > 0 (weighted),575,2284,22.201839042782556
+has_internal_imports,Has internal imports,Fan-In > 0 (weighted),1307,2284,59.23041545270708
+has_functions,Has functions,Fan-In > 0 (weighted),1992,2284,84.42690784305042
+uses_classes,Uses classes,Fan-In > 0 (weighted),669,2284,31.692659945937052
+has_cycles,Has import cycles,Fan-In > 0 (weighted),147,2284,6.639780611961828
+max_lines,35 lines or fewer,Fan-In > 0 (weighted),319,2284,14.269518090524354
+max_functions,1 function or fewer,Fan-In > 0 (weighted),510,2284,24.731693714154666
+single_file,Single file,Fan-In = 0,92,400,22.999999999999993
+has_internal_imports,Has internal imports,Fan-In = 0,218,400,54.49999999999999
+has_functions,Has functions,Fan-In = 0,323,400,80.75
+uses_classes,Uses classes,Fan-In = 0,144,400,35.99999999999999
+has_cycles,Has import cycles,Fan-In = 0,15,400,3.75
+max_lines,35 lines or fewer,Fan-In = 0,80,400,19.999999999999996
+max_functions,1 function or fewer,Fan-In = 0,120,400,30.0

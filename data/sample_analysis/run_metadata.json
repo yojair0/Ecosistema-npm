@@ -1,0 +1,55 @@
+{
+  "executed_at": "2026-12-08 16:28:19",
+  "samples": {
+    "positive": {
+      "packages": 2284,
+      "without_metrics": 0,
+      "population": 402326
+    },
+    "zero": {
+      "packages": 400,
+      "without_metrics": 0,
+      "population": 3677971
+    }
+  },
+  "edges": [
+    1,
+    4,
+    19,
+    70,
+    207,
+    502
+  ],
+  "metrics": [
+    "n_files",
+    "loc",
+    "loc_file_mean",
+    "n_functions",
+    "func_length_median",
+    "params_mean",
+    "edges_per_file",
+    "coupled_files_pct",
+    "instability_mean",
+    "centrality_median",
+    "func_fan_in_mean",
+    "class_fan_in_mean"
+  ],
+  "conditions": {
+    "single_file": "1 file",
+    "has_internal_imports": "at least one import between files of the package",
+    "has_functions": "at least one function",
+    "uses_classes": "at least one class",
+    "has_cycles": "at least one file inside an import cycle",
+    "max_lines": "≤ 35 lines of code; trivial package (Abdalkareem et al., 2017) without the cyclomatic complexity criterion, which JTMetrics does not measure",
+    "max_functions": "≤ 1 function in the whole package; micro-package (Kula et al., 2017), which counts only the entry file"
+  },
+  "alpha": 0.05,
+  "outputs": [
+    "conditions.csv",
+    "coverage.csv",
+    "metrics.csv",
+    "strata_tests.csv",
+    "results.md",
+    "figures/metrics"
+  ]
+}
