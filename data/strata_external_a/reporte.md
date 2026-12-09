@@ -42,7 +42,7 @@ La lista por paquete está en `muestra_paquetes.csv`.
 |---|---|---|---|---|---|---|---|---|
 | @beisen/beisen-scroll-bar | 72 | 5 | 67 | 72 | 3 | 69 | 3 → 3 | `@beisen/Transfer`, `@beisen/Tree` |
 
-Su 05 cuenta `fan_in_internal` sobre todos los registros de su scope, también los que no están en A, pero esos registros no están en su `fan_in`. Por eso su `fan_in_external` (= `fan_in` − `fan_in_internal`) queda por debajo en esos paquetes. Se informa y no se corrige.
+Esos dependientes tienen otro registro con el mismo nombre en minúsculas (por eso quedan fuera de A, por nombre repetido). Su 05 cuenta `fan_in_internal` con el primer registro de cada nombre que tiene dependencias, y su `fan_in` sale del 03, que usa el último. Aquí el primero depende del paquete y el último no, así que su `fan_in_external` (= `fan_in` − `fan_in_internal`) queda por debajo. La revisión completa está en `revision_05/reporte.md`. Se informa y no se corrige.
 
 ## Verificaciones propias
 
