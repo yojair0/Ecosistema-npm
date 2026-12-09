@@ -11,8 +11,9 @@ which is 0 when the package is not in x3 with families (clean Fan-In 0). For her
 (2.284), per stratum: how many would have external-in-A 0 (they would move to the no-Fan-In group),
 and how many would change stratum.
 
-Packages whose external-in-A exceeds fan_in_external are listed with the cause, read from pass 2:
-05 counts fan_in_internal over every registry record of the same scope, also those outside A.
+Packages whose external-in-A exceeds fan_in_external are listed with their family dependents outside
+A, read from pass 2. The cause is in review_05_internal.py: 05 counts fan_in_internal with the first
+record of each lower-case name that has deps, and fan_in comes from 03, which keeps the last one.
 
 Input : <partner>/data/strata_definition/{strata.csv,run_metadata.json},
         <partner>/data/sample_jtmetrics/{sample,attempts}.csv,
@@ -293,9 +294,11 @@ def main():
                          f"{int(r['tramo'])} → {int(r['tramo_externo_A'])}",
                          ", ".join(f"`{x}`" for x in str(r["dependientes_familia_fuera_de_A"]).split()) or "—"]
                         for _, r in exc.iterrows()]),
-              "Su 05 cuenta `fan_in_internal` sobre todos los registros de su scope, también los que no están en A, "
-              "pero esos registros no están en su `fan_in`. Por eso su `fan_in_external` (= `fan_in` − "
-              "`fan_in_internal`) queda por debajo en esos paquetes. Se informa y no se corrige.\n"]
+              "Esos dependientes tienen otro registro con el mismo nombre en minúsculas (por eso quedan fuera de A, por "
+              "nombre repetido). Su 05 cuenta `fan_in_internal` con el primer registro de cada nombre que tiene "
+              "dependencias, y su `fan_in` sale del 03, que usa el último. Aquí el primero depende del paquete y el "
+              "último no, así que su `fan_in_external` (= `fan_in` − `fan_in_internal`) queda por debajo. La revisión "
+              "completa está en `revision_05/reporte.md`. Se informa y no se corrige.\n"]
     else:
         L += ["Ninguno.\n"]
     L += [run.checks_md()]
