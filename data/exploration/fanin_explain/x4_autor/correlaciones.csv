@@ -1,0 +1,43 @@
+poblacion,subconjunto,variable,etiqueta,n,rho,tipo,ic_bajo,ic_alto,abs_ic_bajo,abs_ic_alto,metodo
+principal,completa,n_versions,Versiones,141232,0.15922888786895362,,,,,,
+principal,completa,age_years,Edad,141232,0.08712575477992551,,,,,,
+principal,completa,n_maintainers,Mantenedores,141232,0.12849560511666602,,,,,,
+principal,completa,has_github,En GitHub,141232,0.09632925953660205,,,,,,
+principal,completa,n_keywords,Palabras clave,141232,0.05902228379121978,,,,,,
+principal,completa,fan_in_dev,Dependientes de desarrollo,141232,0.44981650760463465,,,,,,
+principal,completa,fan_out_dev,Dependencias de desarrollo,141232,0.10047310536725026,,,,,,
+principal,completa,fan_out,Fan-Out,141232,0.07940191350132966,,,,,,
+secundaria,completa,n_versions,Versiones,295069,0.22737603875074924,,,,,,
+secundaria,completa,age_years,Edad,295069,0.15581744453247184,,,,,,
+secundaria,completa,n_maintainers,Mantenedores,295069,0.18438192538031217,,,,,,
+secundaria,completa,has_github,En GitHub,295069,0.15412105762997702,,,,,,
+secundaria,completa,n_keywords,Palabras clave,295069,0.11305555560129896,,,,,,
+secundaria,completa,fan_in_dev,Dependientes de desarrollo,295069,0.41199175999061666,,,,,,
+secundaria,completa,fan_out_dev,Dependencias de desarrollo,295069,0.12658342522395824,,,,,,
+secundaria,completa,fan_out,Fan-Out,295069,0.05467705602368853,,,,,,
+principal,comparacion,n_versions,Versiones,101133,0.1446093491849027,perfil,0.10885071873181641,0.1828538702155993,0.10885071873181641,0.1828538702155993,bootstrap por cuenta
+principal,comparacion,age_years,Edad,101133,0.03907158827132366,perfil,0.00110391145379841,0.08391082260783662,0.003376762997948506,0.08391082260783662,bootstrap por cuenta
+principal,comparacion,n_maintainers,Mantenedores,101133,0.12009815954045963,mantenedores,0.08742696900337643,0.15144771355389297,0.08742696900337643,0.15144771355389297,bootstrap por cuenta
+principal,comparacion,has_github,En GitHub,101133,0.054499635826731084,perfil,0.031175195508790218,0.07944888070005894,0.031175195508790218,0.07944888070005894,bootstrap por cuenta
+principal,comparacion,n_keywords,Palabras clave,101133,0.05281952905943615,perfil,0.029263346800380934,0.081006811808776,0.029263346800380934,0.081006811808776,bootstrap por cuenta
+principal,comparacion,fan_in_dev,Dependientes de desarrollo,101133,0.44762440358235694,perfil,0.4138505211061172,0.48431857635856307,0.4138505211061172,0.48431857635856307,bootstrap por cuenta
+principal,comparacion,fan_out_dev,Dependencias de desarrollo,101133,0.10500592466077506,perfil,0.08451246642874549,0.12324144157796046,0.08451246642874549,0.12324144157796046,bootstrap por cuenta
+principal,comparacion,fan_out,Fan-Out,101133,0.08604852544482719,perfil,0.06313552027545505,0.10889136308557049,0.06313552027545505,0.10889136308557049,bootstrap por cuenta
+principal,comparacion,loo_cuenta,Medida 1: los demás paquetes de la cuenta,101133,0.41271954343966416,cuenta,0.35240249596334144,0.4417765773651038,0.35240249596334144,0.4417765773651038,bootstrap por cuenta
+principal,comparacion,loo_cuenta_anio,Medida 1 por año (misma cuenta y año),79892,0.483630143208986,cuenta,0.46763196748693325,0.49951122956531674,0.46763196748693325,0.49951122956531674,bootstrap por cuenta
+principal,comparacion,tamano_cuenta_3c,Paquetes de la cuenta en 3c,101133,0.1249210197699386,cuenta,0.09660015846343274,0.1527923170179842,0.09660015846343274,0.1527923170179842,bootstrap por cuenta
+principal,comparacion,antiguedad_cuenta,Antigüedad de la cuenta,101133,0.04494160431447771,cuenta,0.0036691984722005177,0.08177168181595912,0.005982123215229548,0.08177168181595912,bootstrap por cuenta
+principal,comparacion,n_maintainers_manifest,Mantenedores (manifiesto),101133,0.14912918920484855,mantenedores,0.11821469082011027,0.17861231539994,0.11821469082011027,0.17861231539994,bootstrap por cuenta
+secundaria,comparacion,n_versions,Versiones,229210,0.2252155729002008,perfil,0.1951068745194899,0.2590884022359437,0.1951068745194899,0.2590884022359437,bootstrap por cuenta
+secundaria,comparacion,age_years,Edad,229210,0.12199464036690882,perfil,0.10257490700574456,0.1450924977834186,0.10257490700574456,0.1450924977834186,bootstrap por cuenta
+secundaria,comparacion,n_maintainers,Mantenedores,229210,0.18586590842178327,mantenedores,0.1622168558681647,0.20836167192325705,0.1622168558681647,0.20836167192325705,bootstrap por cuenta
+secundaria,comparacion,has_github,En GitHub,229210,0.1389637828160055,perfil,0.1249627952506792,0.15294929141309582,0.1249627952506792,0.15294929141309582,bootstrap por cuenta
+secundaria,comparacion,n_keywords,Palabras clave,229210,0.11129013999452268,perfil,0.09398190399032898,0.13074060779909102,0.09398190399032898,0.13074060779909102,bootstrap por cuenta
+secundaria,comparacion,fan_in_dev,Dependientes de desarrollo,229210,0.4092745791742033,perfil,0.3807807619092075,0.4413992545494446,0.3807807619092075,0.4413992545494446,bootstrap por cuenta
+secundaria,comparacion,fan_out_dev,Dependencias de desarrollo,229210,0.13936583602703784,perfil,0.1215287686197334,0.157301240771434,0.1215287686197334,0.157301240771434,bootstrap por cuenta
+secundaria,comparacion,fan_out,Fan-Out,229210,0.054544809397794554,perfil,0.038011267858053734,0.0695457611654464,0.038011267858053734,0.0695457611654464,bootstrap por cuenta
+secundaria,comparacion,loo_cuenta,Medida 1: los demás paquetes de la cuenta,229210,0.4410460621602272,cuenta,0.41087395972995394,0.45848700863534453,0.41087395972995394,0.45848700863534453,bootstrap por cuenta
+secundaria,comparacion,loo_cuenta_anio,Medida 1 por año (misma cuenta y año),194788,0.48797534380813895,cuenta,0.46971036849761993,0.5050985196548959,0.46971036849761993,0.5050985196548959,bootstrap por cuenta
+secundaria,comparacion,tamano_cuenta_3c,Paquetes de la cuenta en 3c,229210,0.18327084644751107,cuenta,0.14743431856708555,0.21116762590922747,0.14743431856708555,0.21116762590922747,bootstrap por cuenta
+secundaria,comparacion,antiguedad_cuenta,Antigüedad de la cuenta,229210,0.14688573171641053,cuenta,0.11470172600438004,0.1772933716733102,0.11470172600438004,0.1772933716733102,bootstrap por cuenta
+secundaria,comparacion,n_maintainers_manifest,Mantenedores (manifiesto),229210,0.20335303923773165,mantenedores,0.18018510401292906,0.22584886222136774,0.18018510401292906,0.22584886222136774,bootstrap por cuenta

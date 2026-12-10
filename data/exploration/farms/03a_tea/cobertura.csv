@@ -1,0 +1,6 @@
+pass,status,paquetes
+final,not_found,1
+final,ok,1205
+main,corrupt,1
+main,not_found,170
+main,ok,293692
