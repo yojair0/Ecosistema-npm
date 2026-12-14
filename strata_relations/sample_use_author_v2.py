@@ -24,7 +24,14 @@ data/strata_sample_use/ are not touched. Only what the new samples force changes
 Stage y1 (diagnostic) compares the use groups on NO metric. It writes the composition per stratum, the
 single-file packages per group and stratum, the distribution of instability_mean and centrality_median by
 package type with the default-value criteria of plan Y2.4 (compared with v1's result), the .d.ts of the tarball,
-and the sampling attempts. Stages congelar and y2 are added after the stop P2.
+and the sampling attempts.
+
+Stage congelar writes lecturas_fijadas.md: v1's frozen text (sha256 2ce52a0c...) with only the changes of the
+table, each replacement checked to occur exactly once. Before freezing it checks that v1's text is the frozen
+one, that y1 v2 gives the same default-value criteria as v1, and that every figure the text quotes (2024 share
+of the discarded and accepted attempts, interno / externo of stratum 1, zero-sample packages used only by their
+family, the cuts) is what the data give. Stage y2 refuses to run if the frozen text changed; it runs v1's
+comparisons (v1's helpers, imported) without the .d.ts robustness and with the new groups.
 
 Input : <partner>/data/sample_jtmetrics{,_zero}/{sample,attempts,package_metrics}.csv,
         <partner>/jtmetrics/sample_metrics.py,
@@ -34,11 +41,19 @@ Input : <partner>/data/sample_jtmetrics{,_zero}/{sample,attempts,package_metrics
         account files of 3c, 2c, data/strata_sample_use/npm_user_zero/ and data/strata_sample_use_v2/npm_user_v2/,
         data/strata_relations_v2/muestra_alineacion.csv,
         data/strata_sample_use/y1_diagnostico/{inestabilidad,centralidad}.csv (v1, read only, for the comparison)
-Output: data/strata_sample_use_v2/y1_diagnostico/ (diagnostico.md, CSVs, run_metadata.json)
+        data/exploration/fanin_explain/cuentas_internas.csv (x3's cuenta A, compared in memory only)
+Output: data/strata_sample_use_v2/y1_diagnostico/ (diagnostico.md, CSVs, run_metadata.json);
+        data/strata_sample_use_v2/lecturas_fijadas.{md,sha256};
+        data/strata_sample_use_v2/ (y2: reporte.md, CSVs, 2 PNG, paquetes.parquet, run_metadata.json)
 
     python strata_relations/sample_use_author_v2.py --etapa y1 --entrada-companera ..\\Ecosistema-npm-revision
+    python strata_relations/sample_use_author_v2.py --etapa congelar --entrada-companera ..\\Ecosistema-npm-revision
+    python strata_relations/sample_use_author_v2.py --etapa y2 --entrada-companera ..\\Ecosistema-npm-revision
 """
 import argparse
+import hashlib
+import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -139,10 +154,10 @@ def same_defaults(v2, v1):
     return None if v1 is None else v2 == v1
 
 
-def read_v1_defaults(root):
+def read_v1_defaults(root, folder=V1_Y1):
     frames = []
     for f, metric in (("inestabilidad.csv", "instability_mean"), ("centralidad.csv", "centrality_median")):
-        p = Path(root) / V1_Y1 / f
+        p = Path(root) / folder / f
         if not p.exists():
             return None
         frames.append(pd.read_csv(p, keep_default_na=False).assign(metrica=metric))
@@ -416,14 +431,478 @@ def report_y1(res, run, partner_commit):
     return "\n".join(L)
 
 
+# ── readings frozen before y2 (v1's text with only the changes of the table) ──
+V1_READINGS_SHA = SUA.OUT_SUB / "lecturas_fijadas.sha256"
+X3_INTERNAL = Path("data") / "exploration" / "fanin_explain" / "cuentas_internas.csv"
+FACTS = {"descartados_2024": "65,0%", "aceptados_2024": "9,2%", "tramo1_interno": 232, "tramo1_externo": 154,
+         "sin_fanin_solo_familia": 32, "cortes": [1, 4, 19, 70, 207, 502]}
+
+
+def reading_edits(f):
+    cuts = ", ".join(str(c) for c in f["cortes"][:-1]) + f" y {f['cortes'][-1]}"
+    return (
+        ("# Y2-2: lecturas fijadas antes de correr\n",
+         "# Y2 v2: lecturas fijadas antes de correr (muestras finales de la compañera, commit 8d2c652)\n\n"
+         "Son las lecturas de la versión anterior (huella `2ce52a0c…`) con solo los cambios de la tabla del plan (AA.5, "
+         "4c, filas 1 a 8), listados al final.\n"),
+        ("**Las dos muestras exigen código** (cobertura mínima del 25%), y eso dejó fuera sobre todo paquetes de 2024: en la\n"
+         "muestra con Fan-In > 0, el 47,6% de los intentos descartados es de 2024, frente al 8,4% de los aceptados (Y2-1). Los\n"
+         "resultados describen **paquetes con código**.",
+         "**Las dos muestras exigen código** (el 25% de las líneas en `.js`, `.cjs` o `.ts`) **y que JTMetrics haya medido\n"
+         f"al menos un archivo**, y eso dejó fuera sobre todo paquetes de 2024: en la muestra con Fan-In > 0, el "
+         f"{f['descartados_2024']} de\nlos intentos descartados es de 2024, frente al {f['aceptados_2024']} de los "
+         "aceptados (y1 v2). Los resultados describen **paquetes\ncon código**."),
+        ("- **Interno:** `solo_familia_o_autor` = sí (x3 con familias), es decir, solo lo usan su familia o su propia cuenta.\n"
+         "  **Externo:** = no, lo usa alguien más. \"No se sabe\" y \"Fan-In limpio 0\" van aparte, como dato.\n"
+         "- **Sin Fan-In y con código:** la muestra de la compañera con Fan-In 0 en el registro (commit 3e35e2c).\n"
+         "- **Tramo:** el de la compañera (su diseño).",
+         "- Los grupos se miden **sin el uso por la familia**, porque su Fan-In (`fan_in_external`) ya no la cuenta: con los\n"
+         "  dependientes de A que están fuera de la familia del paquete (externo en A = `f − misma_familia`, x3 con familias).\n"
+         "  **Interno:** externo en A ≥ 1 y todos esos dependientes son de su propia cuenta (`solo_familia_o_autor` = sí).\n"
+         "  **Externo:** al menos uno es de otra cuenta (`otros` ≥ 1). \"No se sabe\" y \"externo en A = 0\" van aparte, como\n"
+         "  dato. En la versión anterior, \"interno\" incluía el uso por la familia.\n"
+         "- **Sin Fan-In y con código:** la muestra de la compañera con `fan_in_external` = 0 (commit 8d2c652), que es como se\n"
+         f"  sorteó; {f['sin_fanin_solo_familia']} de sus paquetes tienen `fan_in` > 0 (solo los usa su familia).\n"
+         f"- **Tramo:** el de la compañera (su diseño), con sus cortes finales ({cuts})."),
+        ("(Y2-1 la mostró como valor por defecto)",
+         "(Y2-1 la mostró como valor por defecto, y la y1 de v2 da lo mismo)"),
+        ("## L-0: sin Fan-In y con código, dentro del tramo 1\n",
+         "## L-0: sin Fan-In y con código, dentro del tramo 1\n"
+         f"En la muestra nueva, el tramo 1 tiene {f['tramo1_interno']} internos y {f['tramo1_externo']} externos antes de "
+         "los filtros de cada métrica (en la\nanterior, 309 y 83).\n"),
+        ("**Dato:** la comparación con todos los grupos juntos (Fan-In > 0 ponderado con N_h/n_h).",
+         "**Dato:** la comparación con todos los grupos juntos (Fan-In > 0 ponderado con N_h/n_h, con el N_h de su\n"
+         "`allocation.csv` final)."),
+        ("- `loc` y `n_files` sin los `.d.ts` (`loc` − `lines_dts` y `n_files` − `dts_files`, sin bajar de 0), en (a), (b) y\n"
+         "  L-0. JTMetrics los incluye; las métricas de acoplamiento no se pueden corregir sin los JSON crudos.\n",
+         "- Sale la robustez de `loc` y `n_files` sin los `.d.ts`: desde el commit 8d2c652 los `.d.ts` se borran antes de\n"
+         "  medir, así que JTMetrics ya no los cuenta.\n"),
+        ("(f) peso de los `.d.ts`\npor grupo de uso;",
+         "(f) los `.d.ts` del\ntarball (no medidos) por grupo de uso;"),
+    )
+
+
+CHANGES_TEXT = """
+## Cambios respecto de la versión anterior (plan AA.5, tabla de 4c)
+1. Muestras finales: 2.284 paquetes con Fan-In > 0 (400, 398, 392, 378, 356 y 360) y 400 sin Fan-In; N_h de su
+   `allocation.csv` final, con los pesos N_h/n_h de siempre.
+2. "Sin Fan-In" significa `fan_in_external` = 0, que es como se sorteó su muestra.
+3. La muestra sin Fan-In se verifica con `fan_in_external` = 0 en `sample.csv` y en `population_with_families`.
+4. Validez: código (25% de las líneas) y al menos un archivo medido por JTMetrics.
+5. Sale la robustez sin `.d.ts`; los `.d.ts` se describen solo desde el tarball, rotulados "no medidos".
+6. Las columnas que ella sacó no se usan; `instability_mean` y `centrality_median` no cambiaron de código.
+7. Los grupos se leen de `data/strata_relations_v2/muestra_alineacion.csv`.
+8. Nuevo significado de interno y externo (sin el uso por la familia, solo la propia cuenta) y las cifras nuevas del
+   tramo 1 en L-0.
+"""
+
+
+def reading_text(facts=None):
+    f = FACTS if facts is None else facts
+    text = SUA.READING
+    for old, new in reading_edits(f):
+        if text.count(old) != 1:
+            raise ValueError(f"v1's frozen text must contain this exactly once: {old[:70]!r}")
+        text = text.replace(old, new)
+    return text + CHANGES_TEXT
+
+
+def readings_path(root):
+    return Path(root) / OUT_SUB / "lecturas_fijadas.md"
+
+
+def reading_facts(root, partner):
+    """The figures the frozen text quotes, recomputed from the data (y1 v2, the v2 alignment, her files)."""
+    r = Path(root)
+    disc = pd.read_csv(r / OUT_SUB / "y1_diagnostico" / "descartados.csv")
+    d = disc[disc["muestra"] == POSITIVE].set_index("intentos")
+    share = (lambda k: p_es(d.loc[k, "creados_2024"] / d.loc[k, "paquetes"]))
+    al = pd.read_csv(r / PATHS["alignment"], keep_default_na=False, dtype=str)
+    t1 = al.loc[al["tramo"] == "1", "grupo"].value_counts()
+    pop = pd.read_parquet(r / PATHS["population"], columns=["name", "fan_in"]).set_index("name")["fan_in"]
+    zs = SUA.load_partner_sample(partner, True)[0]
+    st = pd.read_csv(Path(partner) / "data" / "strata_definition" / "strata.csv")
+    st = st[st["configuracion"] == SR.STRATA_CONFIG].sort_values("tramo")
+    return {"descartados_2024": share("descartados"), "aceptados_2024": share("aceptados (en la muestra)"),
+            "tramo1_interno": int(t1.get("interno", 0)), "tramo1_externo": int(t1.get("externo", 0)),
+            "sin_fanin_solo_familia": int((zs["name"].map(pop) > 0).sum()),
+            "cortes": [int(x) for x in st["desde"]]}
+
+
+def freeze_readings(root, partner, facts=None):
+    """Writes lecturas_fijadas.md and its sha256 after checking the base text, y1 v2 and every quoted figure."""
+    f = FACTS if facts is None else facts
+    problems = []
+    v1_sha = (Path(root) / V1_READINGS_SHA).read_text(encoding="utf-8").strip() if (Path(root) / V1_READINGS_SHA).exists() else None
+    if v1_sha != hashlib.sha256(SUA.READING.encode("utf-8")).hexdigest():
+        problems.append("el texto de la versión anterior no es el congelado (huella distinta o ausente)")
+    v1d, v2d = read_v1_defaults(root), read_v1_defaults(root, OUT_SUB / "y1_diagnostico")
+    if v1d is None or v2d is None:
+        problems.append("falta el diagnóstico y1 de la versión anterior o de v2")
+    elif v1d != v2d:
+        problems.append("los criterios de valor por defecto de y1 v2 no dan lo mismo que en la versión anterior")
+    if v2d is not None:
+        got = reading_facts(root, partner)
+        problems += [f"la cifra {k} del texto es {f[k]!r} y los datos dan {got[k]!r}" for k in FACTS if got[k] != f[k]]
+    if problems:
+        sys.exit("No se congela: " + "; ".join(problems))
+    text = reading_text(f)
+    p = readings_path(root)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    if p.exists():
+        if p.read_text(encoding="utf-8") != text:
+            sys.exit("lecturas_fijadas.md ya existe y es distinto: las lecturas no se cambian.")
+        return "ya estaban congeladas"
+    atomic_write_text(p, text)
+    atomic_write_text(p.with_suffix(".sha256"), hashlib.sha256(text.encode("utf-8")).hexdigest() + "\n")
+    return "congeladas ahora"
+
+
+def verify_readings(root, facts=None):
+    p = readings_path(root)
+    if not p.exists():
+        sys.exit("Faltan las lecturas fijadas: corre antes --etapa congelar.")
+    text = p.read_text(encoding="utf-8")
+    sha = p.with_suffix(".sha256").read_text(encoding="utf-8").strip()
+    if text != reading_text(facts) or hashlib.sha256(text.encode("utf-8")).hexdigest() != sha:
+        sys.exit("Las lecturas fijadas cambiaron: el script no corre.")
+    return sha
+
+
+# ── stage y2 ────────────────────────────────────────────────────────────
+MAIN = SUA.MAIN_METRICS
+DESC_GROUPS = (("interno", "interno"), ("externo", "externo"), ("externo en A = 0 (dato)", "externo_A_0"),
+               ("no se sabe (dato)", "no_se_sabe"))
+
+
+def stage_y2(root, partner, run, rng_for):
+    x4 = SUA.load_script_x4()
+    ours = load_ours(root)
+    samples = load_samples(partner, ours)
+    pos = SUA.add_derived(samples[POSITIVE]["s"]).reset_index(drop=True)
+    zer = SUA.add_derived(samples[ZERO]["s"]).reset_index(drop=True)
+    for d in (pos, zer):
+        d["publisher"] = d["name"].map(ours["publisher"])
+    run.check("Fan-In > 0: solo los grupos de v2 (interno, externo, externo en A = 0, no se sabe)",
+              set(pos["grupo"]) <= set(GROUPS), ", ".join(f"{k} {n_es(v)}" for k, v in pos["grupo"].value_counts().items()))
+    internal = pd.read_csv(Path(root) / X3_INTERNAL, keep_default_na=False)
+    acc_a = internal.loc[internal["cuenta"] == "cuenta A", "publisher"].iloc[0]
+    largest = pos["publisher"].value_counts()
+    run.check("La cuenta más grande de la muestra con Fan-In > 0 es la cuenta A de x3 (comparado en memoria)",
+              largest.index[0] == acc_a,
+              f"{n_es(int(largest.iloc[0]))} paquetes; la segunda cuenta, {n_es(int(largest.iloc[1]))}")
+    for d in (pos, zer):
+        d["es_cuenta_a"] = (d["publisher"] == acc_a).to_numpy()
+    alloc = pd.read_csv(SR.partner_sample_dir(partner) / "allocation.csv")
+    nh = dict(zip(alloc["tramo"].astype(int), alloc["N_h"].astype(float)))
+    n_in = pos["tramo"].value_counts().to_dict()
+    run.check("allocation.csv: n_h de cada tramo = paquetes de la muestra",
+              {int(t): int(n) for t, n in zip(alloc["tramo"], alloc["n_h"])} == {int(k): int(v) for k, v in n_in.items()},
+              "; ".join(f"tramo {int(t)}: N_h {n_es(int(nh[t]))}, n_h {n_es(n_in.get(t, 0))}" for t in sorted(nh)))
+    pos["peso_diseno"] = pos["tramo"].map(lambda t: nh[t] / n_in[t])
+    n_acc = np.array(pos.groupby("publisher")["name"].transform("size").fillna(1), dtype=float)
+    n_acc[pos["publisher"].isna().to_numpy()] = 1
+    res = {"pos": pos, "zer": zer}
+
+    # (b) L-U1 per metric, main and variants; each variant draws from its own generator
+    variants = {"principal": (pos, np.ones(len(pos))), "sin la cuenta A": (pos[~pos["es_cuenta_a"]], None),
+                "cuentas con igual peso": (pos, 1 / n_acc), "solo sin familia": (pos[pos["familia"] == 0], None)}
+    within, rows = {}, []
+
+    def cells_text(r):
+        return "; ".join(f"tramo {k}: {n_es(a)}/{n_es(b)}, δ {d_es(dl)}" for k, a, b, dl in r["celdas"])
+    for vi, (vname, (d, w)) in enumerate(variants.items()):
+        d = d.reset_index(drop=True)
+        w = np.ones(len(d)) if w is None else w
+        codes = SUA.cluster_codes(d["publisher"])
+        within[vname] = {}
+        for mi, metric in enumerate(MAIN):
+            r = SUA.within_block(d, metric, w, codes, rng_for(1, vi, mi))
+            within[vname][metric] = r
+            rows.append({"variante": vname, "metrica": metric, **{k: v for k, v in r.items() if k != "celdas"},
+                         "celdas": cells_text(r)})
+    cz = SUA.within_block(pos, "centrality_median", np.ones(len(pos)), SUA.cluster_codes(pos["publisher"]),
+                          rng_for(1, 9, 0))
+    rows.append({"variante": "dato: centrality_median", "metrica": "centrality_median",
+                 **{k: v for k, v in cz.items() if k != "celdas"}, "celdas": cells_text(cz)})
+    res["within_rows"] = pd.DataFrame(rows)
+
+    def lu_global(v):
+        k = sum(1 for m in MAIN if within[v][m]["lectura"] == "difiere dentro de los tramos")
+        return SUA.global_reading(k, "el uso solo interno se asocia con otra estructura interna", "no se asocia"), k
+    g_main, k_main = lu_global("principal")
+    g_noa, k_noa = lu_global("sin la cuenta A")
+    res["lu"] = {"principal": (g_main, k_main), "sin la cuenta A": (g_noa, k_noa),
+                 "final": SUA.with_account_a(g_main, g_noa)}
+    robust = []
+    for v in ("cuentas con igual peso", "solo sin familia"):
+        g, k = lu_global(v)
+        robust.append({"lectura": "L-U", "variante": v, "global": g, "difieren": k,
+                       "frente_a_la_principal": "se sostiene" if g == g_main else "cambia"})
+
+    # (c) ICC by account (Fan-In > 0), by scope (families), with and without account A
+    icc_rows = {}
+    fam = pos[pos["familia"] == 1]
+    for vi, (vname, d, gcol) in enumerate((("cuenta", pos, "publisher"),
+                                           ("cuenta, sin la cuenta A", pos[~pos["es_cuenta_a"]], "publisher"),
+                                           ("scope", fam, "scope"), ("scope, sin la cuenta A", fam[~fam["es_cuenta_a"]], "scope"),
+                                           ("cuenta, muestra sin Fan-In (dato)", zer, "publisher"))):
+        for mi, metric in enumerate(MAIN):
+            icc_rows[(vname, metric)] = SUA.icc_block(d.reset_index(drop=True), metric, gcol, "tramo", rng_for(2, vi, mi), x4)
+    res["icc"] = pd.DataFrame([{"agrupacion": v, "metrica": m, **r} for (v, m), r in icc_rows.items()])
+    res["icc_pairs"] = {m: SUA.icc_pairs(pos, m, "publisher", "tramo", rng_for(3, 0, mi), x4) for mi, m in enumerate(MAIN)}
+
+    def lk(v, positive):
+        k = sum(1 for m in MAIN if icc_rows[(v, m)]["se_agrupa"])
+        return SUA.global_reading(k, positive, "no se agrupa"), k
+    pk_, ps_ = "la estructura interna se agrupa por cuenta", "la estructura interna se agrupa por scope"
+    lk_main, lk_noa = lk("cuenta", pk_), lk("cuenta, sin la cuenta A", pk_)
+    ls_main, ls_noa = lk("scope", ps_), lk("scope, sin la cuenta A", ps_)
+    res["lk"] = {"principal": lk_main, "sin la cuenta A": lk_noa, "final": SUA.with_account_a(lk_main[0], lk_noa[0])}
+    res["ls"] = {"principal": ls_main, "sin la cuenta A": ls_noa, "final": SUA.with_account_a(ls_main[0], ls_noa[0])}
+
+    # L-0 inside stratum 1, its variants, and the pooled comparison as data
+    l0, l0_rows = {}, []
+    l0_variants = {"principal": (zer, pos, 1, None),
+                   "sin la cuenta A": (zer[~zer["es_cuenta_a"]], pos[~pos["es_cuenta_a"]], 1, None),
+                   "solo sin familia": (zer[zer["familia"] == 0], pos[pos["familia"] == 0], 1, None),
+                   "dato: todos los grupos juntos": (zer, pos, None, "peso_diseno")}
+    for vi, (vname, (z, p, tramo, wcol)) in enumerate(l0_variants.items()):
+        z, p = z.reset_index(drop=True), p.reset_index(drop=True)
+        l0[vname] = {}
+        for mi, metric in enumerate(MAIN):
+            b = SUA.l0_block(z, p, metric, np.ones(len(z)), np.ones(len(p)), SUA.cluster_codes(z["publisher"]),
+                             SUA.cluster_codes(p["publisher"]), rng_for(4, vi, mi), tramo=tramo,
+                             weights_all=None if wcol is None else p[wcol].to_numpy(float))
+            l0[vname][metric] = b
+            l0_rows.append({"variante": vname, "metrica": metric, **b})
+    res["l0_rows"] = pd.DataFrame(l0_rows)
+    l0_main, k0 = SUA.l0_reading(l0["principal"])
+    l0_noa, k0a = SUA.l0_reading(l0["sin la cuenta A"])
+    res["l0"] = {"principal": (l0_main, k0), "sin la cuenta A": (l0_noa, k0a),
+                 "final": SUA.with_account_a(l0_main, l0_noa)}
+    g, k = SUA.l0_reading(l0["solo sin familia"])
+    robust.append({"lectura": "L-0", "variante": "solo sin familia", "global": g, "difieren": k,
+                   "frente_a_la_principal": "se sostiene" if g == l0_main else "cambia"})
+    res["robust"] = pd.DataFrame(robust)
+
+    # (a) descriptives per group, with cluster-bootstrap intervals of the median
+    desc = []
+    groups = [(lab, pos, pos["grupo"] == key, "peso_diseno") for lab, key in DESC_GROUPS[:2]] + \
+             [("sin Fan-In y con código", zer, pd.Series(True, index=zer.index), None)] + \
+             [(lab, pos, pos["grupo"] == key, "peso_diseno") for lab, key in DESC_GROUPS[2:]]
+    for gi, (gname, d, sel, wcol) in enumerate(groups):
+        codes = SUA.cluster_codes(d["publisher"])
+        w_design = np.ones(len(d)) if wcol is None else d[wcol].to_numpy(float)
+        rng = rng_for(5, gi, 0)
+        mults = [SUA.boot_multiplicity(codes, rng) for _ in range(SUA.N_BOOT)] if sel.sum() >= SUA.MIN_GROUP else []
+        for metric in MAIN + ("centrality_median",):
+            m = (sel & SUA.metric_mask(d, metric)).to_numpy()
+            x, w = d[metric].to_numpy(float)[m], w_design[m]
+            desc.append({"grupo": gname, "metrica": metric, "paquetes": int(m.sum()),
+                         "mediana": SUA.wquantile(x, w, 0.5), "q1": SUA.wquantile(x, w, 0.25),
+                         "q3": SUA.wquantile(x, w, 0.75), "mediana_sin_ponderar": float(np.median(x)) if x.size else np.nan,
+                         "ic_mediana": SUA.ci([SUA.wquantile(x, w * mu[m], 0.5) for mu in mults]) if mults else (np.nan, np.nan)})
+        for cname, cond in (("un solo archivo", d["n_files"] == 1), ("35 líneas o menos", d["loc"] <= 35),
+                            ("1 función o menos", d["n_functions"] <= 1), ("con ciclos", d["cyclic_files_pct"] > 0)):
+            s = sel.to_numpy()
+            c, w = cond.to_numpy()[s].astype(float), w_design[s]
+            val = float((c * w).sum() / w.sum()) if w.sum() > 0 else np.nan
+            ic = SUA.ci([float((c * w * mu[s]).sum() / (w * mu[s]).sum()) if (w * mu[s]).sum() > 0 else np.nan
+                         for mu in mults]) if mults else (np.nan, np.nan)
+            desc.append({"grupo": gname, "metrica": f"% {cname}", "paquetes": int(s.sum()), "mediana": val,
+                         "q1": np.nan, "q3": np.nan, "mediana_sin_ponderar": float(c.mean()) if c.size else np.nan,
+                         "ic_mediana": ic})
+    res["desc"] = pd.DataFrame(desc)
+
+    # (f) .d.ts of the tarball (not measured) per use group; size control as data
+    dts = []
+    for gname, d, sel in (("interno", pos, pos["grupo"] == "interno"), ("externo", pos, pos["grupo"] == "externo"),
+                          ("sin Fan-In y con código", zer, pd.Series(True, index=zer.index))):
+        x = d[sel]
+        dts.append({"grupo": gname, "paquetes": len(x), "pct_con_dts": float((x["dts_files"] > 0).mean()),
+                    "parte_archivos_tarball_agregada": float(x["dts_files"].sum() / x["files_in_tarball"].sum()),
+                    "parte_lineas_agregada": float(x["lines_dts"].sum() / (x["lines_supported"] + x["lines_dts"]).sum())})
+    res["dts"] = pd.DataFrame(dts)
+    size = []
+    for metric in SUA.STRUCTURE:
+        d = pos[SUA.metric_mask(pos, metric)].copy()
+        d["tercil"] = d.groupby("tramo")["loc"].transform(
+            lambda s: pd.qcut(s.rank(method="first"), 3, labels=False) if len(s) >= 3 else pd.Series(0, index=s.index))
+        d["celda"] = d["tramo"].astype(str) + "-" + d["tercil"].astype(str)
+        d = d.reset_index(drop=True)
+        r = SUA.within_block(d, metric, np.ones(len(d)), SUA.cluster_codes(d["publisher"]), rng_for(6, 0, 0),
+                             cell_col="celda", min_n=SUA.MIN_CELL, n_boot=0) if len(d) else None
+        size.append({"metrica": metric, "celdas": len(r["celdas"]) if r else 0,
+                     "delta_n": r["delta_n"] if r else np.nan, "delta_igual": r["delta_igual"] if r else np.nan})
+    res["size"] = pd.DataFrame(size)
+
+    # checks and counts
+    w_ = res["within_rows"]
+    dv = pd.to_numeric(pd.concat([w_["delta_n"], w_["delta_igual"], res["l0_rows"]["delta_interno"],
+                                  res["l0_rows"]["delta_externo"]]), errors="coerce").dropna()
+    run.check("Todos los δ están entre −1 y 1", bool(dv.between(-1 - 1e-9, 1 + 1e-9).all()),
+              f"{n_es(len(dv))} valores; mínimo {d_es(dv.min())}, máximo {d_es(dv.max())}")
+    run.check("ICC: SST = SSB + SSW en todas las agrupaciones",
+              bool(res["icc"]["sst_ok"].dropna().astype(bool).all()) if "sst_ok" in res["icc"] else True, "")
+    a_by_t = pos[pos["es_cuenta_a"]].groupby("tramo").size()
+    res["cuenta_a"] = pd.DataFrame({"tramo": sorted(pos["tramo"].unique())})
+    res["cuenta_a"]["muestra"] = res["cuenta_a"]["tramo"].map(pos["tramo"].value_counts())
+    res["cuenta_a"]["cuenta_a"] = res["cuenta_a"]["tramo"].map(a_by_t).fillna(0).astype(int)
+    for g in ("interno", "externo"):
+        res["cuenta_a"][f"cuenta_a_{g}"] = res["cuenta_a"]["tramo"].map(
+            pos[pos["es_cuenta_a"] & (pos["grupo"] == g)].groupby("tramo").size()).fillna(0).astype(int)
+    cover = {label: (int(d["publisher"].notna().sum()), len(d)) for label, d in ((POSITIVE, pos), (ZERO, zer))}
+    res["cover"], res["sources"] = cover, ours["sources"]
+    run.counts = {"lu": res["lu"], "lk": res["lk"], "ls": res["ls"], "l0": res["l0"],
+                  "cuenta_a": {POSITIVE: int(pos["es_cuenta_a"].sum()), ZERO: int(zer["es_cuenta_a"].sum())},
+                  "cuenta_a_por_tramo": {int(t): int(n) for t, n in a_by_t.items()},
+                  "cuentas": cover, "fuentes_de_cuentas": ours["sources"]}
+    return res
+
+
+def report_y2(res, run, sha, commit, facts=None):
+    F = FACTS if facts is None else facts
+    w, l0, icc = res["within_rows"], res["l0_rows"], res["icc"]
+    fmt_ci, ML = SUA.fmt_ci, SUA.METRIC_LABEL
+    commit = (commit or "?")[:7]
+    reading_row = (lambda lab, key, suffix="de 5": [lab, f"{res[key]['principal'][0]} ({res[key]['principal'][1]} {suffix})",
+                                                     f"{res[key]['sin la cuenta A'][0]} ({res[key]['sin la cuenta A'][1]} de 5)",
+                                                     f"**{res[key]['final']}**"])
+    L = ["# Y2 v2: las dos muestras finales de JTMetrics según quién las usa y quién las publica\n",
+         f"**{LABEL}** Lecturas fijadas antes de correr en `lecturas_fijadas.md` (huella `{sha[:16]}…`, verificada): son "
+         "las de la versión anterior con solo los cambios de la tabla del plan. Muestras de la compañera del commit "
+         f"{commit}. La versión anterior (con su 3e35e2c) queda en `data/strata_sample_use/` y no se toca.\n",
+         f"**Validez:** {VALIDITY}, y eso dejó fuera sobre todo paquetes de 2024 (en la muestra con Fan-In > 0, el "
+         f"{F['descartados_2024']} de los descartados es de 2024, frente al {F['aceptados_2024']} de los aceptados). "
+         "**Los resultados describen paquetes con código.** Es una asociación descriptiva: no dice por qué. Que no "
+         "aparezca ninguna diferencia también es un hallazgo.\n",
+         "**Grupos (nuevo significado):** se miden con los dependientes de A que están **fuera de la familia** del paquete. "
+         "Interno: todos de su propia cuenta; externo: al menos uno de otra cuenta. En la versión anterior, \"interno\" "
+         "incluía el uso por la familia.\n",
+         "## Lecturas\n",
+         md_table(["Lectura", "Con todas las cuentas", "Sin la cuenta A", "Lectura final (ajuste 1)"],
+                  [reading_row("L-U: interno frente a externo, dentro de los tramos", "lu"),
+                   reading_row("L-K: agrupación por cuenta", "lk"),
+                   reading_row("L-S: agrupación por scope (familias)", "ls"),
+                   reading_row("L-0: sin Fan-In y con código, dentro del tramo 1", "l0", "de 5 más cerca del interno")]),
+         "`centrality_median` va como dato (ajuste 7). `instability_mean` se compara solo en paquetes con "
+         "`edges_per_file` > 0; JTMetrics cuenta también las importaciones externas, así que mide la dependencia de los "
+         "archivos en general, no solo el acoplamiento interno.\n",
+         "## Cuentas y cuenta A\n",
+         md_table(["Muestra", "Paquetes", "Con cuenta observada", "Cobertura"],
+                  [[k, n_es(b), n_es(a), SUA.pct(a, b)] for k, (a, b) in res["cover"].items()]),
+         "Fuentes: " + ", ".join(res["sources"]) + ". La cuenta A es la de más paquetes en la muestra con Fan-In > 0 y "
+         "coincide con la cuenta A de x3 (comparado en memoria; su nombre no se escribe). Paquetes por tramo:\n",
+         md_table(["Tramo", "Muestra", "Cuenta A", "%", "De ellos, internos", "Externos"],
+                  [[str(r.tramo), n_es(r.muestra), n_es(r.cuenta_a), SUA.pct(r.cuenta_a, r.muestra),
+                    n_es(r.cuenta_a_interno), n_es(r.cuenta_a_externo)] for r in res["cuenta_a"].itertuples()]),
+         "## (b) Interno frente a externo, dentro de los tramos (L-U1)\n",
+         "δ de Cliff = P(interno > externo) − P(interno < externo). Por tramo evaluable: paquetes del grupo interno / "
+         "externo después del filtro de cada métrica, y su δ.\n"]
+    L.append(md_table(["Variante", "Métrica", "Tramos evaluables (interno/externo, δ)", "δ ponderado por n", "IC",
+                       "δ con tramos iguales", "IC", "Lectura"],
+                      [[r["variante"], ML.get(r["metrica"], r["metrica"]), r.get("celdas", "") or "—", d_es(r["delta_n"]),
+                        fmt_ci(r["ic_n"]), d_es(r["delta_igual"]), fmt_ci(r["ic_igual"]),
+                        r["lectura"] + (f" (el interno tiene {r['sentido']})" if r["sentido"] else "")]
+                       for _, r in w.iterrows()]))
+    L.append("![Interno frente a externo](y2_dentro_tramos.png)\n")
+    L += ["## Robustez rotulada (no cambia la lectura principal)\n",
+          md_table(["Lectura", "Variante", "Lectura global", "Métricas", "Frente a la principal"],
+                   [[r.lectura, r.variante, r["global"], n_es(r.difieren), r.frente_a_la_principal]
+                    for _, r in res["robust"].iterrows()]),
+          "La robustez de `loc` y `n_files` sin los `.d.ts` sale: desde su 8d2c652 los `.d.ts` se borran antes de medir.\n",
+          "## (c) Agrupación por cuenta y por scope (L-K, L-S)\n",
+          md_table(["Agrupación", "Métrica", "Paquetes", "Grupos", "ICC", "Permutación: media / P99,9 / máx.", "Se agrupa"],
+                   [[r["agrupacion"], ML[r["metrica"]], n_es(r["N"]), n_es(r["k"]), d_es(r["icc"]),
+                     f"{d_es(r.get('perm_media', np.nan))} / {d_es(r.get('perm_p999', np.nan))} / {d_es(r['perm_max'])}",
+                     "sí" if r["se_agrupa"] else "no"] for _, r in icc.iterrows()]),
+          "Dato: cada cuenta pesando igual (2 paquetes por cuenta, 200 repeticiones): "
+          + "; ".join(f"{ML[m]} ICC {d_es(p['icc_media'])} (permutación: media {d_es(p['perm_media'])}, máx. "
+                      f"{d_es(p['perm_max'])})" for m, p in res["icc_pairs"].items()) + ".\n",
+          "## L-0: sin Fan-In y con código, dentro del tramo 1\n",
+          "δ = P(sin Fan-In > grupo) − P(sin Fan-In < grupo). El tramo 1 tiene "
+          f"{n_es(F['tramo1_interno'])} internos y {n_es(F['tramo1_externo'])} externos antes de los filtros.\n",
+          md_table(["Variante", "Métrica", "Sin Fan-In / interno / externo", "δ frente al interno", "IC",
+                    "δ frente al externo", "IC", "Más cerca de"],
+                   [[r["variante"], ML.get(r["metrica"], r["metrica"]),
+                     f"{n_es(r['n_sin_fanin'])} / {n_es(r['n_interno'])} / {n_es(r['n_externo'])}",
+                     d_es(r["delta_interno"]), fmt_ci(r["ic_interno"]), d_es(r["delta_externo"]), fmt_ci(r["ic_externo"]),
+                     r["mas_cerca"]] for _, r in l0.iterrows()]),
+          "![Sin Fan-In frente al tramo 1](y2_sin_fanin.png)\n",
+          "## (a) Descriptivos por grupo\n",
+          "Los grupos con Fan-In > 0 se ponderan con N_h/n_h, con el N_h de su `allocation.csv` final (salvedad: su "
+          "sorteo deja uno por scope dentro de cada tramo); la muestra sin Fan-In va sin ponderar. Intervalo de la "
+          "mediana por bootstrap por cuenta. Las métricas de estructura van con sus filtros.\n"]
+    dec = {"loc": 0, "n_files": 0, "coupled_files_pct": 1}
+    isp = (lambda r: str(r["metrica"]).startswith("%"))
+    L.append(md_table(["Grupo", "Métrica", "Paquetes", "Mediana (o %)", "IC", "Q1 a Q3", "Sin ponderar"],
+                      [[r["grupo"], ML.get(r["metrica"], r["metrica"]), n_es(r["paquetes"]),
+                        p_es(r["mediana"]) if isp(r) else d_es(r["mediana"], dec.get(r["metrica"], 3)),
+                        (f"[{p_es(r['ic_mediana'][0])}; {p_es(r['ic_mediana'][1])}]" if isp(r) and not np.isnan(r["ic_mediana"][0])
+                         else fmt_ci(r["ic_mediana"], dec.get(r["metrica"], 3))),
+                        "" if isp(r) else f"{d_es(r['q1'], dec.get(r['metrica'], 3))} a {d_es(r['q3'], dec.get(r['metrica'], 3))}",
+                        p_es(r["mediana_sin_ponderar"]) if isp(r) else d_es(r["mediana_sin_ponderar"], dec.get(r["metrica"], 3))]
+                       for _, r in res["desc"].iterrows()]))
+    L += ["## (f) `.d.ts` del tarball (no medidos) por grupo de uso\n",
+          md_table(["Grupo", "Paquetes", "% con .d.ts", "Parte de los archivos del tarball (agregada)",
+                    "Parte de las líneas (agregada)"],
+                   [[r.grupo, n_es(r.paquetes), p_es(r.pct_con_dts), p_es(r.parte_archivos_tarball_agregada),
+                     p_es(r.parte_lineas_agregada)] for r in res["dts"].itertuples()]),
+          "## Dato: control de tamaño\n",
+          "δ interno frente a externo dentro de cada tramo y tercil de `loc` (celdas con al menos 10 por grupo), combinado:\n",
+          md_table(["Métrica", "Celdas evaluables", "δ ponderado por n", "δ con celdas iguales"],
+                   [[ML[r.metrica], n_es(r.celdas), d_es(r.delta_n), d_es(r.delta_igual)] for r in res["size"].itertuples()]),
+          run.checks_md()]
+    return "\n".join(L)
+
+
+def run_y2(root, partner, commit, facts):
+    sha = verify_readings(root, facts)
+    out = root / OUT_SUB
+    run = Run("sample_use_author_v2_y2", __file__, out, {},
+              params={"etapa": "y2", "partner_dir": str(Path(partner).resolve()), "partner_commit": commit,
+                      "seed": SUA.SEED, "n_boot": SUA.N_BOOT, "n_perm": SUA.N_PERM, "min_group": SUA.MIN_GROUP,
+                      "readings_sha256": sha},
+              inputs={k: input_info(root / v) for k, v in PATHS.items() if (root / v).exists()})
+    run.check("Las lecturas fijadas no cambiaron (huella)", True, sha[:16])
+    res = stage_y2(root, partner, run, lambda *k: np.random.default_rng([SUA.SEED, *k]))
+    res["within_rows"].to_csv(out / "dentro_tramos.csv", index=False, encoding="utf-8")
+    res["icc"].to_csv(out / "icc.csv", index=False, encoding="utf-8")
+    res["l0_rows"].to_csv(out / "sin_fanin_tramo1.csv", index=False, encoding="utf-8")
+    res["robust"].to_csv(out / "robustez.csv", index=False, encoding="utf-8")
+    res["desc"].to_csv(out / "grupos.csv", index=False, encoding="utf-8")
+    res["dts"].to_csv(out / "dts_grupos.csv", index=False, encoding="utf-8")
+    res["size"].to_csv(out / "tamano.csv", index=False, encoding="utf-8")
+    res["cuenta_a"].to_csv(out / "cuenta_a_por_tramo.csv", index=False, encoding="utf-8")
+    pk = pd.concat([res["pos"].assign(muestra=POSITIVE), res["zer"].assign(muestra=ZERO)], ignore_index=True)
+    pk["cuenta_id"] = SUA.cluster_codes(pk["publisher"])
+    pk[["name", "muestra", "tramo", "grupo", "familia", "tipo", "scope", "cuenta_id", "es_cuenta_a"]].to_parquet(
+        out / "paquetes.parquet", index=False)
+    SUA.draw_charts_y2(res, out)
+    names = set(pk["publisher"].dropna())
+    report = report_y2(res, run, sha, commit, facts)
+    leaked = [n for n in names if len(n) > 3 and re.search(r"(?<![\w@./-])" + re.escape(n) + r"(?![\w./-])", report)]
+    run.check("El reporte no contiene nombres de cuentas", not leaked, f"{len(leaked)} encontrados")
+    csv_text = "".join((out / f).read_text(encoding="utf-8") for f in
+                       ("dentro_tramos.csv", "icc.csv", "sin_fanin_tramo1.csv", "robustez.csv", "grupos.csv",
+                        "dts_grupos.csv", "tamano.csv", "cuenta_a_por_tramo.csv"))
+    leaked_csv = [n for n in names if len(n) > 3 and re.search(r"(?<![\w@./-])" + re.escape(n) + r"(?![\w./-])", csv_text)]
+    run.check("Los CSV no contienen nombres de cuentas", not leaked_csv, f"{len(leaked_csv)} encontrados")
+    atomic_write_text(out / "reporte.md", report_y2(res, run, sha, commit, facts))
+    finish(run)
+
+
 # ── main ───────────────────────────────────────────────────────────────
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--etapa", required=True, choices=["y1"])
+    parser.add_argument("--etapa", required=True, choices=["y1", "congelar", "y2"])
     parser.add_argument("--entrada-companera", required=True, help="checkout of the partner's version (read only)")
     parser.add_argument("--root", help="folder that holds data/ (default: the repository root)")
     parser.add_argument("--commit-esperado", default=PARTNER_COMMIT,
                         help="commit her checkout must be at ('-' skips the check, for hand-made data)")
+    parser.add_argument("--cifras-prueba", help="only for hand-made data: JSON with the figures the frozen text quotes "
+                                                "(congelar still checks them against the data)")
     args = parser.parse_args()
     root = Path(args.root).resolve() if args.root else HERE.parent
     if not (root / "data" / "07_inclusion_packages").is_dir():
@@ -433,6 +912,16 @@ def main():
                                 text=True, check=True).stdout.strip()
     except Exception:  # noqa: BLE001
         commit = None
+    if args.etapa in ("congelar", "y2") and args.commit_esperado != "-" and \
+            not (commit or "").startswith(args.commit_esperado):
+        sys.exit(f"Lo de tu compañera no está en el commit esperado: {(commit or '?')[:7]} (esperado {args.commit_esperado})")
+    facts = json.loads(args.cifras_prueba) if args.cifras_prueba else None
+    if args.etapa == "congelar":
+        print(f"Lecturas: {freeze_readings(root, args.entrada_companera, facts)} en {readings_path(root)}")
+        return
+    if args.etapa == "y2":
+        run_y2(root, args.entrada_companera, commit, facts)
+        return
     out = root / OUT_SUB / "y1_diagnostico"
     out.mkdir(parents=True, exist_ok=True)
     run = Run("sample_use_author_v2_y1", __file__, out, {},
