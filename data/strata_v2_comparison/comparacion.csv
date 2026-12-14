@@ -1,0 +1,1253 @@
+seccion,elemento,v1,v2,estado
+1. Población y cortes,población de la compañera,Fan-In del registro > 0 (fan_in),Fan-In externo > 0 (fan_in_external),cambia
+1. Población y cortes,"cortes (6 tramos, con pico)","1, 4, 13, 50, 164, 454","1, 4, 19, 70, 207, 502",cambia
+1. Población y cortes,tramo 1: rango de Fan-In,1 a 3,1 a 3,igual
+1. Población y cortes,"tramo 1: paquetes de su población (G1, base)",516849,296427,cambia
+1. Población y cortes,"tramo 1: paquetes de G3 (a), los mismos en las dos versiones",217127,217127,igual
+1. Población y cortes,tramo 2: rango de Fan-In,4 a 12,4 a 18,cambia
+1. Población y cortes,"tramo 2: paquetes de su población (G1, base)",109911,73499,cambia
+1. Población y cortes,"tramo 2: paquetes de G3 (a), los mismos en las dos versiones",48191,54941,cambia
+1. Población y cortes,tramo 3: rango de Fan-In,13 a 49,19 a 69,cambia
+1. Población y cortes,"tramo 3: paquetes de su población (G1, base)",34367,18827,cambia
+1. Población y cortes,"tramo 3: paquetes de G3 (a), los mismos en las dos versiones",17269,12991,cambia
+1. Población y cortes,tramo 4: rango de Fan-In,50 a 163,70 a 206,cambia
+1. Población y cortes,"tramo 4: paquetes de su población (G1, base)",10975,6830,cambia
+1. Población y cortes,"tramo 4: paquetes de G3 (a), los mismos en las dos versiones",6638,4859,cambia
+1. Población y cortes,tramo 5: rango de Fan-In,164 a 453,207 a 501,cambia
+1. Población y cortes,"tramo 5: paquetes de su población (G1, base)",4179,3197,cambia
+1. Población y cortes,"tramo 5: paquetes de G3 (a), los mismos en las dos versiones",2751,2388,cambia
+1. Población y cortes,tramo 6: rango de Fan-In,454 o más,502 o más,cambia
+1. Población y cortes,"tramo 6: paquetes de su población (G1, base)",4092,3546,cambia
+1. Población y cortes,"tramo 6: paquetes de G3 (a), los mismos en las dos versiones",3093,2763,cambia
+2. Columnas de alineación,G1 a: paquetes,668424,394250,cambia
+2. Columnas de alineación,G1 b: paquetes,201786,201786,igual
+2. Columnas de alineación,G1 base: paquetes,680373,402326,cambia
+2. Columnas de alineación,G1 c: paquetes,193729,193729,igual
+2. Columnas de alineación,G1 c_sin_b: paquetes,656621,,solo en v1
+2. Columnas de alineación,G3 a: paquetes,295069,295069,igual
+2. Columnas de alineación,G3 b: paquetes,143023,143023,igual
+2. Columnas de alineación,G3 base: paquetes,300348,300348,igual
+2. Columnas de alineación,G3 c: paquetes,135204,135204,igual
+2. Columnas de alineación,P2 a: paquetes,373355,99181,cambia
+2. Columnas de alineación,P2 b: paquetes,58763,58763,igual
+2. Columnas de alineación,P2 base: paquetes,380025,101978,cambia
+2. Columnas de alineación,P2 c: paquetes,58525,58525,igual
+2. Columnas de alineación,P2 c_sin_b: paquetes,372232,,solo en v1
+2. Columnas de alineación,G1 a: salen,11949,8076,cambia
+2. Columnas de alineación,G1 b: salen,466638,192464,cambia
+2. Columnas de alineación,G1 c: salen,8057,8057,igual
+2. Columnas de alineación,G1 c_sin_b: salen,11803,,solo en v1
+2. Columnas de alineación,G3 a: salen,5279,5279,igual
+2. Columnas de alineación,G3 b: salen,152046,152046,igual
+2. Columnas de alineación,G3 c: salen,7819,7819,igual
+2. Columnas de alineación,P2 a: salen,6670,2797,cambia
+2. Columnas de alineación,P2 b: salen,314592,40418,cambia
+2. Columnas de alineación,P2 c: salen,238,238,igual
+2. Columnas de alineación,P2 c_sin_b: salen,1123,,solo en v1
+2. Columnas de alineación,G1 a: cambian_de_tramo,4857,3549,cambia
+2. Columnas de alineación,G1 b: cambian_de_tramo,0,0,igual
+2. Columnas de alineación,G1 c: cambian_de_tramo,0,0,igual
+2. Columnas de alineación,G1 c_sin_b: cambian_de_tramo,0,,solo en v1
+2. Columnas de alineación,G3 a: cambian_de_tramo,2833,2717,cambia
+2. Columnas de alineación,G3 b: cambian_de_tramo,0,0,igual
+2. Columnas de alineación,G3 c: cambian_de_tramo,0,0,igual
+2. Columnas de alineación,P2 a: cambian_de_tramo,2024,832,cambia
+2. Columnas de alineación,P2 b: cambian_de_tramo,0,0,igual
+2. Columnas de alineación,P2 c: cambian_de_tramo,0,0,igual
+2. Columnas de alineación,P2 c_sin_b: cambian_de_tramo,0,,solo en v1
+2. Columnas de alineación,G1 a: suben,0,0,igual
+2. Columnas de alineación,G1 b: suben,0,0,igual
+2. Columnas de alineación,G1 c: suben,0,0,igual
+2. Columnas de alineación,G1 c_sin_b: suben,0,,solo en v1
+2. Columnas de alineación,G3 a: suben,0,0,igual
+2. Columnas de alineación,G3 b: suben,0,0,igual
+2. Columnas de alineación,G3 c: suben,0,0,igual
+2. Columnas de alineación,P2 a: suben,0,0,igual
+2. Columnas de alineación,P2 b: suben,0,0,igual
+2. Columnas de alineación,P2 c: suben,0,0,igual
+2. Columnas de alineación,P2 c_sin_b: suben,0,,solo en v1
+3. Muestras,"Fan-In > 0, tramo 1",400,400,igual
+3. Muestras,"Fan-In > 0, tramo 2",399,398,cambia
+3. Muestras,"Fan-In > 0, tramo 3",396,392,cambia
+3. Muestras,"Fan-In > 0, tramo 4",386,378,cambia
+3. Muestras,"Fan-In > 0, tramo 5",366,356,cambia
+3. Muestras,"Fan-In > 0, tramo 6",365,360,cambia
+3. Muestras,"Fan-In > 0, total",2312,2284,cambia
+3. Muestras,"Fan-In > 0, paquetes que están en las dos versiones",125,125,dato
+3. Muestras,"sin Fan-In y con código, total",400,400,igual
+3. Muestras,"sin Fan-In y con código, paquetes que están en las dos versiones",0,0,dato
+4. Sensibilidad (a),población G1: salen (v1: Fan-In limpio 0; v2: externo en A = 0),11949,8076,cambia
+4. Sensibilidad (a),población G1: bajan de tramo,4857,3549,cambia
+4. Sensibilidad (a),"muestra, tramo 1: salen",8,13,cambia
+4. Sensibilidad (a),"muestra, tramo 1: bajan",0,0,igual
+4. Sensibilidad (a),"muestra, tramo 2: salen",0,1,cambia
+4. Sensibilidad (a),"muestra, tramo 2: bajan",14,5,cambia
+4. Sensibilidad (a),"muestra, tramo 3: salen",0,4,cambia
+4. Sensibilidad (a),"muestra, tramo 3: bajan",18,28,cambia
+4. Sensibilidad (a),"muestra, tramo 4: salen",11,5,cambia
+4. Sensibilidad (a),"muestra, tramo 4: bajan",24,20,cambia
+4. Sensibilidad (a),"muestra, tramo 5: salen",1,2,cambia
+4. Sensibilidad (a),"muestra, tramo 5: bajan",25,27,cambia
+4. Sensibilidad (a),"muestra, tramo 6: salen",1,0,cambia
+4. Sensibilidad (a),"muestra, tramo 6: bajan",9,21,cambia
+4. Sensibilidad (a),muestra: salen,21,25,cambia
+4. Sensibilidad (a),muestra: bajan,90,101,cambia
+5. Grupos de uso (y1),tramo 1: Interno,309,232,cambia
+5. Grupos de uso (y1),tramo 1: Externo,83,154,cambia
+5. Grupos de uso (y1),tramo 1: No se sabe,0,1,cambia
+5. Grupos de uso (y1),tramo 1: Fuera (v1: Fan-In limpio 0; v2: externo en A = 0),8,13,cambia
+5. Grupos de uso (y1),tramo 2: Interno,187,79,cambia
+5. Grupos de uso (y1),tramo 2: Externo,212,318,cambia
+5. Grupos de uso (y1),tramo 2: No se sabe,0,0,igual
+5. Grupos de uso (y1),tramo 2: Fuera (v1: Fan-In limpio 0; v2: externo en A = 0),0,1,cambia
+5. Grupos de uso (y1),tramo 3: Interno,100,17,cambia
+5. Grupos de uso (y1),tramo 3: Externo,295,369,cambia
+5. Grupos de uso (y1),tramo 3: No se sabe,1,2,cambia
+5. Grupos de uso (y1),tramo 3: Fuera (v1: Fan-In limpio 0; v2: externo en A = 0),0,4,cambia
+5. Grupos de uso (y1),tramo 4: Interno,30,3,cambia
+5. Grupos de uso (y1),tramo 4: Externo,344,370,cambia
+5. Grupos de uso (y1),tramo 4: No se sabe,1,0,cambia
+5. Grupos de uso (y1),tramo 4: Fuera (v1: Fan-In limpio 0; v2: externo en A = 0),11,5,cambia
+5. Grupos de uso (y1),tramo 5: Interno,4,0,cambia
+5. Grupos de uso (y1),tramo 5: Externo,359,354,cambia
+5. Grupos de uso (y1),tramo 5: No se sabe,2,0,cambia
+5. Grupos de uso (y1),tramo 5: Fuera (v1: Fan-In limpio 0; v2: externo en A = 0),1,2,cambia
+5. Grupos de uso (y1),tramo 6: Interno,0,1,cambia
+5. Grupos de uso (y1),tramo 6: Externo,364,358,cambia
+5. Grupos de uso (y1),tramo 6: No se sabe,0,1,cambia
+5. Grupos de uso (y1),tramo 6: Fuera (v1: Fan-In limpio 0; v2: externo en A = 0),1,0,cambia
+5. Grupos de uso (y1),total: Interno,630,332,cambia
+5. Grupos de uso (y1),total: Externo,1657,1923,cambia
+5. Grupos de uso (y1),total: No se sabe,4,4,igual
+5. Grupos de uso (y1),total: Fuera (v1: Fan-In limpio 0; v2: externo en A = 0),21,25,cambia
+6. Cuentas y C2,Fan-In > 0: paquetes con cuenta,2299,2281,cambia
+6. Cuentas y C2,sin Fan-In y con código: paquetes con cuenta,400,400,igual
+6. Cuentas y C2,cuenta A: paquetes en la muestra con Fan-In > 0,282,278,cambia
+6. Cuentas y C2,cuenta A: paquetes en la muestra sin Fan-In,13,18,cambia
+6. Cuentas y C2,cuenta A: paquetes en el tramo 1,25,19,cambia
+6. Cuentas y C2,cuenta A: paquetes en el tramo 2,36,36,igual
+6. Cuentas y C2,cuenta A: paquetes en el tramo 3,45,43,cambia
+6. Cuentas y C2,cuenta A: paquetes en el tramo 4,48,67,cambia
+6. Cuentas y C2,cuenta A: paquetes en el tramo 5,52,55,cambia
+6. Cuentas y C2,cuenta A: paquetes en el tramo 6,76,58,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 1: con_cuenta",395,394,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 2: con_cuenta",399,397,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 3: con_cuenta",396,389,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 4: con_cuenta",380,378,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 5: con_cuenta",364,356,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 6: con_cuenta",365,359,cambia
+6. Cuentas y C2,"C2 (3c y 2c), muestra entera: con_cuenta",2299,2273,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 1: sin_cuenta",5,6,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 2: sin_cuenta",0,1,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 3: sin_cuenta",0,3,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 4: sin_cuenta",6,0,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 5: sin_cuenta",2,0,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 6: sin_cuenta",0,1,cambia
+6. Cuentas y C2,"C2 (3c y 2c), muestra entera: sin_cuenta",13,11,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 1: cuentas",370,370,igual
+6. Cuentas y C2,"C2 (3c y 2c), 2: cuentas",358,349,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 3: cuentas",341,317,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 4: cuentas",314,280,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 5: cuentas",257,245,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 6: cuentas",202,199,cambia
+6. Cuentas y C2,"C2 (3c y 2c), muestra entera: cuentas",1644,1564,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 1: cuentas_con_2_o_mas",2,7,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 2: cuentas_con_2_o_mas",7,12,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 3: cuentas_con_2_o_mas",10,20,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 4: cuentas_con_2_o_mas",13,20,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 5: cuentas_con_2_o_mas",29,28,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 6: cuentas_con_2_o_mas",30,38,cambia
+6. Cuentas y C2,"C2 (3c y 2c), muestra entera: cuentas_con_2_o_mas",176,179,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 1: paquetes_en_esas_cuentas",27,31,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 2: paquetes_en_esas_cuentas",48,60,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 3: paquetes_en_esas_cuentas",65,92,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 4: paquetes_en_esas_cuentas",79,118,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 5: paquetes_en_esas_cuentas",136,139,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 6: paquetes_en_esas_cuentas",193,198,cambia
+6. Cuentas y C2,"C2 (3c y 2c), muestra entera: paquetes_en_esas_cuentas",831,888,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 1: max_paquetes_por_cuenta",25,19,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 2: max_paquetes_por_cuenta",36,36,igual
+6. Cuentas y C2,"C2 (3c y 2c), 3: max_paquetes_por_cuenta",45,43,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 4: max_paquetes_por_cuenta",48,67,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 5: max_paquetes_por_cuenta",52,55,cambia
+6. Cuentas y C2,"C2 (3c y 2c), 6: max_paquetes_por_cuenta",76,58,cambia
+6. Cuentas y C2,"C2 (3c y 2c), muestra entera: max_paquetes_por_cuenta",282,278,cambia
+6. Cuentas y C2,"C2 (3c y 2c), muestra entera: cuentas_en_mas_de_un_tramo",147,139,cambia
+6. Cuentas y C2,"C2 con las descargas, muestra entera: con_cuenta",,2281,solo en v2
+6. Cuentas y C2,"C2 con las descargas, muestra entera: sin_cuenta",,3,solo en v2
+6. Cuentas y C2,"C2 con las descargas, muestra entera: cuentas",,1571,solo en v2
+6. Cuentas y C2,"C2 con las descargas, muestra entera: cuentas_con_2_o_mas",,180,solo en v2
+6. Cuentas y C2,"C2 con las descargas, muestra entera: paquetes_en_esas_cuentas",,890,solo en v2
+6. Cuentas y C2,"C2 con las descargas, muestra entera: max_paquetes_por_cuenta",,278,solo en v2
+6. Cuentas y C2,"C2 con las descargas, muestra entera: cuentas_en_mas_de_un_tramo",,140,solo en v2
+7. Lecturas por tramo (strata_relations),L-A G1 a → b: importa,True,True,igual
+7. Lecturas por tramo (strata_relations),L-A G1 a → c_sin_b: importa,True,,solo en v1
+7. Lecturas por tramo (strata_relations),L-A G1 b → c: importa,True,True,igual
+7. Lecturas por tramo (strata_relations),L-A G1 base → a: importa,True,False,cambia
+7. Lecturas por tramo (strata_relations),L-A G3 a → b: importa,True,True,igual
+7. Lecturas por tramo (strata_relations),L-A G3 b → c: importa,True,True,igual
+7. Lecturas por tramo (strata_relations),L-A G3 base → a: importa,False,True,cambia
+7. Lecturas por tramo (strata_relations),L-A P2 a → b: importa,True,True,igual
+7. Lecturas por tramo (strata_relations),L-A P2 a → c_sin_b: importa,True,,solo en v1
+7. Lecturas por tramo (strata_relations),L-A P2 b → c: importa,True,False,cambia
+7. Lecturas por tramo (strata_relations),L-A P2 base → a: importa,True,False,cambia
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 a, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 a, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 a, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 a, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 a, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 a, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 a, Mantenedores",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 a, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 b, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 b, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 b, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 b, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 b, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 b, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 b, Mantenedores",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 b, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 base, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 base, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 base, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 base, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 base, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 base, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 base, Mantenedores",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 base, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c, Mantenedores",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c_sin_b, Edad (años)",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c_sin_b, Dependientes de desarrollo",más que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c_sin_b, Fan-Out",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c_sin_b, Dependencias de desarrollo",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c_sin_b, En GitHub",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c_sin_b, Palabras clave",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c_sin_b, Mantenedores",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G1 c_sin_b, Versiones",referencia,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 a, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 a, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 a, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 a, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 a, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 a, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 a, Mantenedores",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 a, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 b, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 b, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 b, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 b, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 b, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 b, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 b, Mantenedores",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 b, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 base, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 base, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 base, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 base, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 base, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 base, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 base, Mantenedores",menos que Versiones,igual que Versiones,cambia
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 base, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 c, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 c, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 c, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 c, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 c, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 c, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 c, Mantenedores",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: G3 c, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 a, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 a, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 a, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 a, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 a, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 a, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 a, Mantenedores",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 a, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 b, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 b, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 b, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 b, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 b, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 b, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 b, Mantenedores",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 b, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 base, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 base, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 base, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 base, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 base, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 base, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 base, Mantenedores",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 base, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c, Edad (años)",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c, Dependientes de desarrollo",más que Versiones,más que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c, Fan-Out",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c, Dependencias de desarrollo",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c, En GitHub",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c, Palabras clave",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c, Mantenedores",menos que Versiones,menos que Versiones,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c, Versiones",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c_sin_b, Edad (años)",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c_sin_b, Dependientes de desarrollo",más que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c_sin_b, Fan-Out",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c_sin_b, Dependencias de desarrollo",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c_sin_b, En GitHub",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c_sin_b, Palabras clave",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c_sin_b, Mantenedores",menos que Versiones,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Versiones: P2 c_sin_b, Versiones",referencia,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 a, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 a, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 a, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 a, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 a, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 a, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 a, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 a, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 b, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 b, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 b, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 b, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 b, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 b, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 b, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 b, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 base, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 base, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 base, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 base, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 base, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 base, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 base, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 base, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c_sin_b, Edad (años)",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c_sin_b, Dependientes de desarrollo",referencia,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c_sin_b, Fan-Out",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c_sin_b, Dependencias de desarrollo",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c_sin_b, En GitHub",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c_sin_b, Palabras clave",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c_sin_b, Mantenedores",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G1 c_sin_b, Versiones",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 a, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 a, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 a, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 a, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 a, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 a, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 a, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 a, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 b, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 b, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 b, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 b, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 b, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 b, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 b, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 b, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 base, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 base, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 base, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 base, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 base, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 base, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 base, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 base, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 c, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 c, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 c, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 c, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 c, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 c, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 c, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: G3 c, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 a, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 a, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 a, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 a, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 a, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 a, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 a, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 a, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 b, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 b, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 b, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 b, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 b, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 b, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 b, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 b, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 base, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 base, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 base, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 base, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 base, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 base, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 base, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 base, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c, Edad (años)",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c, Dependientes de desarrollo",referencia,referencia,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c, Fan-Out",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c, Dependencias de desarrollo",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c, En GitHub",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c, Palabras clave",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c, Mantenedores",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c, Versiones",menos que Dependientes de desarrollo,menos que Dependientes de desarrollo,igual
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c_sin_b, Edad (años)",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c_sin_b, Dependientes de desarrollo",referencia,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c_sin_b, Fan-Out",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c_sin_b, Dependencias de desarrollo",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c_sin_b, En GitHub",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c_sin_b, Palabras clave",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c_sin_b, Mantenedores",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-B frente a Dependientes de desarrollo: P2 c_sin_b, Versiones",menos que Dependientes de desarrollo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: G1 a, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 a, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 a, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 a, Dependencias de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 a, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 a, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 a, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 a, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 b, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 b, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 b, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 b, Dependencias de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 b, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 b, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 b, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 b, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 base, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 base, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 base, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 base, Dependencias de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 base, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 base, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 base, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 base, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 c, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 c, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 c, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 c, Dependencias de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 c, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 c, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 c, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 c, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G1 c_sin_b, Edad (años)",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: G1 c_sin_b, Dependientes de desarrollo",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: G1 c_sin_b, Fan-Out",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: G1 c_sin_b, Dependencias de desarrollo",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: G1 c_sin_b, En GitHub",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: G1 c_sin_b, Palabras clave",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: G1 c_sin_b, Mantenedores",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: G1 c_sin_b, Versiones",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: G3 a, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 a, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 a, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 a, Dependencias de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 a, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 a, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 a, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 a, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 b, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 b, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 b, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 b, Dependencias de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 b, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 b, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 b, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 b, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 base, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 base, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 base, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 base, Dependencias de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 base, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 base, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 base, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 base, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 c, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 c, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 c, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 c, Dependencias de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 c, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 c, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 c, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: G3 c, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 a, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 a, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 a, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 a, Dependencias de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 a, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 a, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 a, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 a, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 b, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 b, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 b, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 b, Dependencias de desarrollo",sin tendencia,sube con el tramo,cambia
+7. Lecturas por tramo (strata_relations),"L-C: P2 b, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 b, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 b, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 b, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 base, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 base, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 base, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 base, Dependencias de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 base, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 base, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 base, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 base, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 c, Edad (años)",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 c, Dependientes de desarrollo",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 c, Fan-Out",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 c, Dependencias de desarrollo",sin tendencia,sube con el tramo,cambia
+7. Lecturas por tramo (strata_relations),"L-C: P2 c, En GitHub",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 c, Palabras clave",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 c, Mantenedores",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 c, Versiones",sube con el tramo,sube con el tramo,igual
+7. Lecturas por tramo (strata_relations),"L-C: P2 c_sin_b, Edad (años)",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: P2 c_sin_b, Dependientes de desarrollo",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: P2 c_sin_b, Fan-Out",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: P2 c_sin_b, Dependencias de desarrollo",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: P2 c_sin_b, En GitHub",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: P2 c_sin_b, Palabras clave",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: P2 c_sin_b, Mantenedores",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-C: P2 c_sin_b, Versiones",sube con el tramo,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Edad (años) con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Fan-Out con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, En GitHub con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Palabras clave con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Mantenedores con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Edad (años) con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Dependientes de desarrollo con Fan-Out",aparece solo dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, En GitHub con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Palabras clave con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Mantenedores con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 a, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Edad (años) con Fan-In",depende del peso de los tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Fan-Out con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, En GitHub con Fan-In",depende del peso de los tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Palabras clave con Fan-In",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Mantenedores con Fan-In",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Edad (años) con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Dependientes de desarrollo con Fan-Out",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, En GitHub con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Palabras clave con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Mantenedores con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 b, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Edad (años) con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Fan-Out con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, En GitHub con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Palabras clave con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Mantenedores con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Edad (años) con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Dependientes de desarrollo con Fan-Out",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, En GitHub con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Palabras clave con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Mantenedores con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 base, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Edad (años) con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Fan-Out con Fan-In",se mantiene dentro de los tramos,la relación es entre tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, En GitHub con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Palabras clave con Fan-In",la relación es entre tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Mantenedores con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Edad (años) con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Dependientes de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, En GitHub con Fan-Out",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Palabras clave con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Mantenedores con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Edad (años) con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Fan-Out con Fan-In",depende del peso de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, En GitHub con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Palabras clave con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Mantenedores con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Versiones con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Edad (años) con Fan-Out",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Dependientes de desarrollo con Fan-Out",depende del peso de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, En GitHub con Fan-Out",depende del peso de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Palabras clave con Fan-Out",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Mantenedores con Fan-Out",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G1 c_sin_b, Versiones con Fan-Out",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Edad (años) con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Fan-Out con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, En GitHub con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Palabras clave con Fan-In",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Mantenedores con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Edad (años) con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Dependientes de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, En GitHub con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Palabras clave con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Mantenedores con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 a, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Edad (años) con Fan-In",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Fan-Out con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, En GitHub con Fan-In",la relación es entre tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Palabras clave con Fan-In",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Mantenedores con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Edad (años) con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Dependientes de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, En GitHub con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Palabras clave con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Mantenedores con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 b, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Edad (años) con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Fan-Out con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, En GitHub con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Palabras clave con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Mantenedores con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Edad (años) con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Dependientes de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, En GitHub con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Palabras clave con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Mantenedores con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 base, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Edad (años) con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Fan-Out con Fan-In",depende del peso de los tramos,la relación es entre tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, En GitHub con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Palabras clave con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Mantenedores con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Edad (años) con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Dependientes de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, En GitHub con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Palabras clave con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Mantenedores con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: G3 c, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Edad (años) con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Fan-Out con Fan-In",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, En GitHub con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Palabras clave con Fan-In",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Mantenedores con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Edad (años) con Fan-Out",depende del peso de los tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Dependientes de desarrollo con Fan-Out",depende del peso de los tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, En GitHub con Fan-Out",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Palabras clave con Fan-Out",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Mantenedores con Fan-Out",depende del peso de los tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 a, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Edad (años) con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Fan-Out con Fan-In",depende del peso de los tramos,la relación es entre tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Dependencias de desarrollo con Fan-In",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, En GitHub con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Palabras clave con Fan-In",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Mantenedores con Fan-In",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Edad (años) con Fan-Out",la relación es entre tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Dependientes de desarrollo con Fan-Out",depende del peso de los tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, En GitHub con Fan-Out",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Palabras clave con Fan-Out",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Mantenedores con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 b, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Edad (años) con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Fan-Out con Fan-In",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, En GitHub con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Palabras clave con Fan-In",la relación es entre tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Mantenedores con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Edad (años) con Fan-Out",depende del peso de los tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Dependientes de desarrollo con Fan-Out",cambia de signo dentro de los tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, En GitHub con Fan-Out",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Palabras clave con Fan-Out",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Mantenedores con Fan-Out",depende del peso de los tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 base, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Edad (años) con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Fan-Out con Fan-In",depende del peso de los tramos,la relación es entre tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Dependencias de desarrollo con Fan-In",sin relación,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, En GitHub con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Palabras clave con Fan-In",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Mantenedores con Fan-In",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Versiones con Fan-In",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Edad (años) con Fan-Out",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Dependientes de desarrollo con Fan-Out",depende del peso de los tramos,se mantiene dentro de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, En GitHub con Fan-Out",depende del peso de los tramos,depende del peso de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Palabras clave con Fan-Out",se mantiene dentro de los tramos,depende del peso de los tramos,cambia
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Mantenedores con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 c, Versiones con Fan-Out",se mantiene dentro de los tramos,se mantiene dentro de los tramos,igual
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Edad (años) con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Dependientes de desarrollo con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Fan-Out con Fan-In",depende del peso de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Dependencias de desarrollo con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, En GitHub con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Palabras clave con Fan-In",depende del peso de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Mantenedores con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Versiones con Fan-In",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Edad (años) con Fan-Out",depende del peso de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Dependientes de desarrollo con Fan-Out",depende del peso de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Dependencias de desarrollo con Fan-Out",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, En GitHub con Fan-Out",depende del peso de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Palabras clave con Fan-Out",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Mantenedores con Fan-Out",se mantiene dentro de los tramos,,solo en v1
+7. Lecturas por tramo (strata_relations),"L-D: P2 c_sin_b, Versiones con Fan-Out",se mantiene dentro de los tramos,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: G1 a, Edad (años)",0.0240091890737749,0.0213339191759052,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 a, Dependientes de desarrollo",0.1716510644460324,0.2349023314365094,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 a, Fan-Out",0.0031587859800253,0.0045000315762745,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 a, Dependencias de desarrollo",0.0044707109251821,0.0103199588822202,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 a, En GitHub",0.0180033330843146,0.0230737778944986,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 a, Palabras clave",0.0066847090551426,0.0092898545850007,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 a, Mantenedores",0.0189656015275647,0.0334158756314842,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 a, Versiones",0.0440031772284451,0.0471805363175045,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 b, Edad (años)",0.0143073539739865,0.0164689098869402,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 b, Dependientes de desarrollo",0.2510337067152557,0.2472128573093634,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 b, Fan-Out",0.0127135446837883,0.0083720479409965,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 b, Dependencias de desarrollo",0.004216789046214,0.0054718095901106,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 b, En GitHub",0.0177720627392383,0.0177356614200404,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 b, Palabras clave",0.0039017440969687,0.0043137276378978,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 b, Mantenedores",0.0193757730857465,0.0086167449522064,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 b, Versiones",0.0569481275703614,0.034974971069204,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 base, Edad (años)",0.0222262044845904,0.018624329494293,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 base, Dependientes de desarrollo",0.165152613623105,0.2265033549235375,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 base, Fan-Out",0.0031838050277214,0.0041167454894231,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 base, Dependencias de desarrollo",0.0040671962109592,0.009866543602102,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 base, En GitHub",0.0188485253062063,0.0238704379387129,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 base, Palabras clave",0.0072384290311788,0.0098919317101066,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 base, Mantenedores",0.0184671717603705,0.0313328734095517,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 base, Versiones",0.0420041074785469,0.0420955814090153,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 c, Edad (años)",0.0150408822251383,0.025910978683465,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 c, Dependientes de desarrollo",0.2790371750205466,0.2806046076314032,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 c, Fan-Out",0.0025211875718605,0.0004602554072459,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 c, Dependencias de desarrollo",0.0042048419061998,0.0051779960070481,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 c, En GitHub",0.0192526815329781,0.0243996797537858,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 c, Palabras clave",0.0038029677607732,0.0064418670736217,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 c, Mantenedores",0.0244891037481582,0.0117338899715509,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 c, Versiones",0.0796783133690964,0.0537129149094837,dato
+7b. Cifras por tramo (dato),"épsilon²: G1 c_sin_b, Edad (años)",0.0283077851915769,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: G1 c_sin_b, Dependientes de desarrollo",0.1850456276694115,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: G1 c_sin_b, Fan-Out",0.0006332120155101,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: G1 c_sin_b, Dependencias de desarrollo",0.0045470016736042,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: G1 c_sin_b, En GitHub",0.0192935324905748,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: G1 c_sin_b, Palabras clave",0.0080794793734498,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: G1 c_sin_b, Mantenedores",0.0220565918051,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: G1 c_sin_b, Versiones",0.0566670368097215,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: G3 a, Edad (años)",0.0255373704521795,0.0239827939993432,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 a, Dependientes de desarrollo",0.2430156839937813,0.2360992098353029,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 a, Fan-Out",0.0065866213360634,0.0059346738256193,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 a, Dependencias de desarrollo",0.0138044686623778,0.0138746702340389,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 a, En GitHub",0.0239424981545311,0.0226740575938616,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 a, Palabras clave",0.0127688024625661,0.0120429439928536,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 a, Mantenedores",0.0411215895431548,0.0401409194858257,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 a, Versiones",0.0460247456612568,0.0436599382487749,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 b, Edad (años)",0.019908670309677,0.0173371135918495,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 b, Dependientes de desarrollo",0.2537187225611037,0.2451333765604564,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 b, Fan-Out",0.0158074148675185,0.0142436766041264,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 b, Dependencias de desarrollo",0.0084328719021529,0.0086164582078788,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 b, En GitHub",0.020866374588326,0.017532510438581,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 b, Palabras clave",0.0062853277514266,0.0051062461178248,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 b, Mantenedores",0.0239210386445029,0.0228274261786002,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 b, Versiones",0.0507175588448484,0.0454173568833184,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 base, Edad (años)",0.0215814561388119,0.0196611235733816,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 base, Dependientes de desarrollo",0.2325269762712886,0.2253119893713487,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 base, Fan-Out",0.0060730550420941,0.0052990465347919,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 base, Dependencias de desarrollo",0.0130422344432685,0.0131213799529453,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 base, En GitHub",0.0249130489630299,0.0237707330310981,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 base, Palabras clave",0.0131376458206492,0.0125942115921064,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 base, Mantenedores",0.0385291119171006,0.037335071741301,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 base, Versiones",0.040923284035441,0.0380125660215695,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 c, Edad (años)",0.0270968628753441,0.0269759303091306,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 c, Dependientes de desarrollo",0.2915723488701279,0.2866745228853812,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 c, Fan-Out",0.0004457533192137,0.0004368667012868,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 c, Dependencias de desarrollo",0.0084226527093568,0.0081760700244113,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 c, En GitHub",0.023920147154794,0.0237971432006211,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 c, Palabras clave",0.00798191634558,0.0078891385177751,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 c, Mantenedores",0.029031440032798,0.0286470871673873,dato
+7b. Cifras por tramo (dato),"épsilon²: G3 c, Versiones",0.0739664209091848,0.0725540370469666,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 a, Edad (años)",0.0144070371110781,0.0400235905664403,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 a, Dependientes de desarrollo",0.1009446321831059,0.2509293899331518,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 a, Fan-Out",0.0035843345292185,0.0023997412177701,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 a, Dependencias de desarrollo",0.0001703027543504,0.0027330130596285,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 a, En GitHub",0.0107809317692416,0.0256877826189761,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 a, Palabras clave",0.0009615219167344,0.0036356897177028,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 a, Mantenedores",0.0217108418318814,0.0461983508044352,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 a, Versiones",0.0550421231478617,0.0878225658042294,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 b, Edad (años)",0.0203445973246161,0.0256912257568329,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 b, Dependientes de desarrollo",0.2454811969657249,0.2766080226112216,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 b, Fan-Out",0.0068600328283219,0.0021814577051818,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 b, Dependencias de desarrollo",8.326957322361631e-05,0.0004554061333841,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 b, En GitHub",0.0158151817827946,0.0236992296917517,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 b, Palabras clave",0.0010546697909056,0.0019824337922778,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 b, Mantenedores",0.0119596050048094,0.0076046986066359,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 b, Versiones",0.0869919713350028,0.0647430074598462,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 base, Edad (años)",0.0142680617862941,0.0387933646725746,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 base, Dependientes de desarrollo",0.0984234329352326,0.2497994748612403,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 base, Fan-Out",0.0039257531378775,0.0022809219362442,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 base, Dependencias de desarrollo",0.0001620994312141,0.002917448335918,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 base, En GitHub",0.0113201955818224,0.0254733959868418,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 base, Palabras clave",0.0011819024066372,0.0041822283231933,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 base, Mantenedores",0.0220497164412524,0.0457337416199923,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 base, Versiones",0.0549285295775097,0.0837727821071384,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 c, Edad (años)",0.0209731690911968,0.0263857243528534,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 c, Dependientes de desarrollo",0.2489099061405248,0.2790809015808222,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 c, Fan-Out",0.0065933476111522,0.0021119669749116,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 c, Dependencias de desarrollo",4.325535143888646e-05,0.000502885174269,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 c, En GitHub",0.0156175148823818,0.0235792068542093,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 c, Palabras clave",0.0009716899464968,0.0020101377740331,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 c, Mantenedores",0.0115034847770484,0.0074975132753535,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 c, Versiones",0.0879050728389122,0.0649777697232144,dato
+7b. Cifras por tramo (dato),"épsilon²: P2 c_sin_b, Edad (años)",0.01470165096409,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: P2 c_sin_b, Dependientes de desarrollo",0.1037350249021729,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: P2 c_sin_b, Fan-Out",0.0030663094105961,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: P2 c_sin_b, Dependencias de desarrollo",0.0003482018998224,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: P2 c_sin_b, En GitHub",0.0105639774182245,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: P2 c_sin_b, Palabras clave",0.00111098956536,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: P2 c_sin_b, Mantenedores",0.0217985713419868,,solo en v1
+7b. Cifras por tramo (dato),"épsilon²: P2 c_sin_b, Versiones",0.0560277452833959,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Edad (años) con Fan-In",0.0187695918690725,0.0742790209268298,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Dependientes de desarrollo con Fan-In",0.103664816052802,0.1451064172181832,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Fan-Out con Fan-In",0.0337253831953624,0.0184166349131174,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Dependencias de desarrollo con Fan-In",0.0319936338841731,0.0560206940296908,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, En GitHub con Fan-In",0.040518790694086,0.0603966327966571,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Palabras clave con Fan-In",0.0123703288300902,0.0408888591916124,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Mantenedores con Fan-In",0.0567670460580199,0.0684171030563565,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Versiones con Fan-In",0.0992911121177605,0.1076826460525559,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Edad (años) con Fan-Out",-0.0474195023755112,-0.1104670072703895,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Dependientes de desarrollo con Fan-Out",-0.0042866950693702,0.0113171619392993,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Dependencias de desarrollo con Fan-Out",0.1485875684442319,0.1715327611183319,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, En GitHub con Fan-Out",-0.0119975152128662,-0.0195458157096263,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Palabras clave con Fan-Out",-0.064141475116376,-0.0732940525840366,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Mantenedores con Fan-Out",0.1269222367615867,0.1198665242746104,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 a, Versiones con Fan-Out",0.1932553906564022,0.1909500808908068,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Edad (años) con Fan-In",-0.0164071132068538,0.0337519460011083,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Dependientes de desarrollo con Fan-In",0.1153530568921588,0.1344752637305107,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Fan-Out con Fan-In",0.0654193027229865,0.0283375923008415,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Dependencias de desarrollo con Fan-In",0.0348392150601058,0.0359616617493597,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, En GitHub con Fan-In",0.0018155440790329,0.0319274088231981,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Palabras clave con Fan-In",-0.0181683858647039,0.0134364574114629,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Mantenedores con Fan-In",0.0357541419997999,0.0098250565549582,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Versiones con Fan-In",0.0535809997769752,0.0455187099834995,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Edad (años) con Fan-Out",-0.1843164633469854,-0.1882240013018273,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Dependientes de desarrollo con Fan-Out",-0.0077873616748241,0.0010863843653897,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Dependencias de desarrollo con Fan-Out",0.1650460794059702,0.1652776700795341,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, En GitHub con Fan-Out",-0.0738257111414881,-0.0771854377060299,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Palabras clave con Fan-Out",-0.0947354047078751,-0.0973976598268595,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Mantenedores con Fan-Out",0.148748805518119,0.1547424152759638,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 b, Versiones con Fan-Out",0.1973482485684655,0.2018690010424843,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Edad (años) con Fan-In",0.0201764535605884,0.0750644841028569,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Dependientes de desarrollo con Fan-In",0.1001400651044051,0.1428176833397051,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Fan-Out con Fan-In",0.0344998310184329,0.018039177464101,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Dependencias de desarrollo con Fan-In",0.0310964090654759,0.0557702542002995,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, En GitHub con Fan-In",0.0425039831477683,0.0602198660162714,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Palabras clave con Fan-In",0.0137320130195335,0.0395130194245328,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Mantenedores con Fan-In",0.0574467369780292,0.0684067090117141,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Versiones con Fan-In",0.1002090902820322,0.1070971183366905,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Edad (años) con Fan-Out",-0.0479695051674985,-0.1107366410242362,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Dependientes de desarrollo con Fan-Out",-0.0093034890745566,0.0102109689720677,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Dependencias de desarrollo con Fan-Out",0.150379471812594,0.1728817158335138,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, En GitHub con Fan-Out",-0.0108519961188519,-0.0181259222543304,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Palabras clave con Fan-Out",-0.062203013570083,-0.0713440221809505,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Mantenedores con Fan-Out",0.1265698917979617,0.1189606230015524,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 base, Versiones con Fan-Out",0.1929626693397735,0.1913023931078857,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Edad (años) con Fan-In",0.0193852221717165,0.060561640968477,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Dependientes de desarrollo con Fan-In",0.1421892944291394,0.1547572046400638,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Fan-Out con Fan-In",0.0201208109495073,-0.0002287928708523,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Dependencias de desarrollo con Fan-In",0.019728794524848,0.0283297800321096,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, En GitHub con Fan-In",0.0410822427885103,0.0578670985876926,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Palabras clave con Fan-In",-0.0012012363731595,0.0243051476858019,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Mantenedores con Fan-In",0.0578740862810082,0.022381854234917,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Versiones con Fan-In",0.0996392460284781,0.0759522253110007,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Edad (años) con Fan-Out",-0.121945337558332,-0.1223220173670143,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Dependientes de desarrollo con Fan-Out",0.0412675366986603,0.0541436337853777,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Dependencias de desarrollo con Fan-Out",0.1592285187484517,0.1602073060987348,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, En GitHub con Fan-Out",-0.0159584533922637,-0.0120899014148455,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Palabras clave con Fan-Out",-0.0667443780413023,-0.066635312429008,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Mantenedores con Fan-Out",0.2008893448032297,0.2057166401020103,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c, Versiones con Fan-Out",0.3039523219679495,0.3076260453847308,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Edad (años) con Fan-In",0.0249728213254853,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Dependientes de desarrollo con Fan-In",0.1106847531499479,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Fan-Out con Fan-In",0.0180946131146034,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Dependencias de desarrollo con Fan-In",0.0224682532292325,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, En GitHub con Fan-In",0.0510419442507411,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Palabras clave con Fan-In",0.0177099549772915,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Mantenedores con Fan-In",0.0628143592039326,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Versiones con Fan-In",0.1132734979499785,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Edad (años) con Fan-Out",-0.0348077151928139,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Dependientes de desarrollo con Fan-Out",0.0090131369508314,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Dependencias de desarrollo con Fan-Out",0.1471856819113407,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, En GitHub con Fan-Out",0.000253644206189,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Palabras clave con Fan-Out",-0.0570179230289407,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Mantenedores con Fan-Out",0.1428038414740571,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G1 c_sin_b, Versiones con Fan-Out",0.2293506659361009,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Edad (años) con Fan-In",0.0597930358531574,0.0684979717246538,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Dependientes de desarrollo con Fan-In",0.1282887412158969,0.1401785730975743,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Fan-Out con Fan-In",0.0342477722924727,0.0208057654440876,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Dependencias de desarrollo con Fan-In",0.0596480700016958,0.0586841796274232,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, En GitHub con Fan-In",0.0477641676450734,0.0589764591127586,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Palabras clave con Fan-In",0.0388195512509659,0.0464157703783693,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Mantenedores con Fan-In",0.0622531429798177,0.067678408897726,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Versiones con Fan-In",0.097644637101613,0.1095525080307799,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Edad (años) con Fan-Out",-0.1061740818132867,-0.106922257189226,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Dependientes de desarrollo con Fan-Out",-0.0064927247605015,-0.0079686263314513,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Dependencias de desarrollo con Fan-Out",0.1846155342756328,0.1843526373369412,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, En GitHub con Fan-Out",-0.023120607409164,-0.0251962102409358,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Palabras clave con Fan-Out",-0.0728295738557223,-0.0735758021715008,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Mantenedores con Fan-Out",0.0881425138030844,0.0874133791203744,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 a, Versiones con Fan-Out",0.1346304355451859,0.1337147871357289,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Edad (años) con Fan-In",-0.0038103337202465,0.0153411655085739,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Dependientes de desarrollo con Fan-In",0.1036839305800469,0.1261472610688287,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Fan-Out con Fan-In",0.0716467524746594,0.0423699082645718,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Dependencias de desarrollo con Fan-In",0.0434761453542218,0.0411422446878572,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, En GitHub con Fan-In",-0.002420875165799,0.0218040017836808,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Palabras clave con Fan-In",-0.009770748410881,0.0066599192713014,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Mantenedores con Fan-In",0.021730986670241,0.0321461065697216,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Versiones con Fan-In",0.02827813039377,0.0533661055821848,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Edad (años) con Fan-Out",-0.1762862854469958,-0.1775289847137715,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Dependientes de desarrollo con Fan-Out",-0.0205816945314314,-0.0238641225978801,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Dependencias de desarrollo con Fan-Out",0.1759744054614206,0.1758400081845165,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, En GitHub con Fan-Out",-0.0827263910490121,-0.0879956472604042,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Palabras clave con Fan-Out",-0.0901448285280838,-0.0918565146387881,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Mantenedores con Fan-Out",0.1134291951536614,0.1120580384734903,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 b, Versiones con Fan-Out",0.1193568336579868,0.1171469208582469,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Edad (años) con Fan-In",0.0613032714781676,0.0711000041529342,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Dependientes de desarrollo con Fan-In",0.1253981777245094,0.1379064852572565,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Fan-Out con Fan-In",0.0346731391688923,0.0207377169051373,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Dependencias de desarrollo con Fan-In",0.0596718868678123,0.060057599797959,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, En GitHub con Fan-In",0.0469792571750806,0.0574600846081911,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Palabras clave con Fan-In",0.0390173807296826,0.0463797579898679,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Mantenedores con Fan-In",0.0612135423881887,0.0671682574977315,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Versiones con Fan-In",0.0958909297558622,0.109513529708666,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Edad (años) con Fan-Out",-0.1062119592724112,-0.1069045339639199,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Dependientes de desarrollo con Fan-Out",-0.0072500763292601,-0.0089602972777586,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Dependencias de desarrollo con Fan-Out",0.1856234663848687,0.1853558558598828,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, En GitHub con Fan-Out",-0.022120924422966,-0.0241391573410317,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Palabras clave con Fan-Out",-0.0706751647527087,-0.0713763217480787,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Mantenedores con Fan-Out",0.0867951946110233,0.0859738365161302,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 base, Versiones con Fan-Out",0.1352683263616742,0.134135504890951,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Edad (años) con Fan-In",0.0552876092172986,0.0548993081840198,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Dependientes de desarrollo con Fan-In",0.1406597395925738,0.1524593420250338,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Fan-Out con Fan-In",0.0075393248209312,0.0028935711014872,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Dependencias de desarrollo con Fan-In",0.0248913498511916,0.03108503947827,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, En GitHub con Fan-In",0.0545131501593166,0.0569513264051749,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Palabras clave con Fan-In",0.0200153872845572,0.0240460755309673,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Mantenedores con Fan-In",0.0435434150580609,0.0469013501542291,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Versiones con Fan-In",0.0890942397413868,0.0957161223245588,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Edad (años) con Fan-Out",-0.0700984403504373,-0.0702878581120751,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Dependientes de desarrollo con Fan-Out",0.0482607402893659,0.0473917142718933,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Dependencias de desarrollo con Fan-Out",0.1721413587574451,0.1719243901798474,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, En GitHub con Fan-Out",0.0056723090930579,0.0055291147115886,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Palabras clave con Fan-Out",-0.0388308584952249,-0.0389240628054445,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Mantenedores con Fan-Out",0.1684654680759158,0.1681645095848488,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): G3 c, Versiones con Fan-Out",0.2564909312907502,0.2560882612181897,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Edad (años) con Fan-In",0.0171548644505103,0.1035839962717901,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Dependientes de desarrollo con Fan-In",0.0827521334967532,0.1738592541600945,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Fan-Out con Fan-In",0.0266246744693535,0.0175426280084488,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Dependencias de desarrollo con Fan-In",0.0065128716006996,0.0494723754248813,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, En GitHub con Fan-In",0.0390471694310102,0.0643917794696844,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Palabras clave con Fan-In",-0.0042523100848398,0.0199096088341164,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Mantenedores con Fan-In",0.0523179139184137,0.1138461644877266,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Versiones con Fan-In",0.1040048549052513,0.1460626559347331,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Edad (años) con Fan-Out",0.0882880895938836,0.0260113423286211,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Dependientes de desarrollo con Fan-Out",0.0048313780139726,0.0334639166993944,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Dependencias de desarrollo con Fan-Out",0.1281977729873558,0.1384945336569528,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, En GitHub con Fan-Out",0.0125089651726563,0.0076120747607908,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Palabras clave con Fan-Out",-0.0365166222784249,-0.0483169937660473,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Mantenedores con Fan-Out",0.1264822487405212,0.126344574804903,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 a, Versiones con Fan-Out",0.2230210140595605,0.2917791536786167,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Edad (años) con Fan-In",0.0363319150953353,0.0505227593145349,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Dependientes de desarrollo con Fan-In",0.1429827177334432,0.1700794807721477,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Fan-Out con Fan-In",0.0290850930329711,0.0067821072139686,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Dependencias de desarrollo con Fan-In",0.0101478118522465,0.0217338433469426,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, En GitHub con Fan-In",0.0260074974488638,0.053244533731026,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Palabras clave con Fan-In",-0.0254625334409275,0.0143759122165496,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Mantenedores con Fan-In",0.0287740771038449,0.0233176667809745,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Versiones con Fan-In",0.0950940751676737,0.0852852613592885,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Edad (años) con Fan-Out",-0.0018491811991017,0.0017199858878631,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Dependientes de desarrollo con Fan-Out",0.0132230948623159,0.0310965091857816,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Dependencias de desarrollo con Fan-Out",0.152897704953721,0.15135412461572,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, En GitHub con Fan-Out",-0.0176200748331488,-0.0136719277020409,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Palabras clave con Fan-Out",-0.05344434458497,-0.053865343786437,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Mantenedores con Fan-Out",0.1318382204815692,0.1366031923552233,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 b, Versiones con Fan-Out",0.3042229561577469,0.3123545325450817,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Edad (años) con Fan-In",0.0177375603178896,0.1015294181133727,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Dependientes de desarrollo con Fan-In",0.078514991539221,0.170526677327699,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Fan-Out con Fan-In",0.027675027172101,0.0160171985739804,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Dependencias de desarrollo con Fan-In",0.0043660489052013,0.0447075436152713,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, En GitHub con Fan-In",0.0424324338953716,0.0678895568507692,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Palabras clave con Fan-In",-0.0023110064037303,0.0143834075793865,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Mantenedores con Fan-In",0.0547199505487915,0.1123326776321668,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Versiones con Fan-In",0.1073005831471272,0.1424805856804083,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Edad (años) con Fan-Out",0.0873484079106101,0.025360384872646,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Dependientes de desarrollo con Fan-Out",-0.0042224794606539,0.0320187152688404,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Dependencias de desarrollo con Fan-Out",0.1300763064455828,0.1410509461539544,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, En GitHub con Fan-Out",0.0133857538968715,0.0086285155188892,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Palabras clave con Fan-Out",-0.0343477246912258,-0.0460632294212122,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Mantenedores con Fan-Out",0.126650867581362,0.1245516497876555,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 base, Versiones con Fan-Out",0.2217683052751689,0.2883138932964644,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Edad (años) con Fan-In",0.0341759367223186,0.0508121217399859,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Dependientes de desarrollo con Fan-In",0.1412111219646832,0.1708179032835498,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Fan-Out con Fan-In",0.0292235735512935,0.0066105388415802,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Dependencias de desarrollo con Fan-In",0.0075283126556451,0.0215931330098214,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, En GitHub con Fan-In",0.0267567066866605,0.0534516214823298,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Palabras clave con Fan-In",-0.0258549249271432,0.0136042308353289,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Mantenedores con Fan-In",0.0286087997819103,0.0221142593189682,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Versiones con Fan-In",0.0928188614268219,0.0850067678756181,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Edad (años) con Fan-Out",-0.0015347059080332,0.0021923252347893,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Dependientes de desarrollo con Fan-Out",0.0138869233811163,0.0314615895597568,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Dependencias de desarrollo con Fan-Out",0.1547191733349868,0.1534255901925645,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, En GitHub con Fan-Out",-0.0179439329719667,-0.0141395103884185,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Palabras clave con Fan-Out",-0.0545427188787959,-0.0551761571797569,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Mantenedores con Fan-Out",0.1328607815237182,0.1372870576151887,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c, Versiones con Fan-Out",0.3066207242434493,0.3143478920083221,dato
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Edad (años) con Fan-In",0.0153762990638015,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Dependientes de desarrollo con Fan-In",0.082507557922416,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Fan-Out con Fan-In",0.0254182341799239,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Dependencias de desarrollo con Fan-In",0.005367395741853,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, En GitHub con Fan-In",0.0398354792997862,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Palabras clave con Fan-In",-0.0032708029941391,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Mantenedores con Fan-In",0.0518420278657292,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Versiones con Fan-In",0.1026676486179723,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Edad (años) con Fan-Out",0.0867027568093757,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Dependientes de desarrollo con Fan-Out",0.00546685563485,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Dependencias de desarrollo con Fan-Out",0.1284417673086719,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, En GitHub con Fan-Out",0.013600717698152,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Palabras clave con Fan-Out",-0.0340857516139374,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Mantenedores con Fan-Out",0.1266393992905387,,solo en v1
+7b. Cifras por tramo (dato),"ρ combinado (n − 3): P2 c_sin_b, Versiones con Fan-Out",0.2227517170378783,,solo en v1
+8. Lecturas de la caracterización (y2),"L-U, principal: lectura",no se asocia,no se asocia,igual
+8. Lecturas de la caracterización (y2),"L-U, principal: métricas",2,0,cambia
+8. Lecturas de la caracterización (y2),"L-U, sin la cuenta A: lectura",no se asocia,no se asocia,igual
+8. Lecturas de la caracterización (y2),"L-U, sin la cuenta A: métricas",2,0,cambia
+8. Lecturas de la caracterización (y2),L-U: lectura final,no se asocia,no se asocia,igual
+8. Lecturas de la caracterización (y2),"L-K, principal: lectura",la estructura interna se agrupa por cuenta,mixto,cambia
+8. Lecturas de la caracterización (y2),"L-K, principal: métricas",5,3,cambia
+8. Lecturas de la caracterización (y2),"L-K, sin la cuenta A: lectura",la estructura interna se agrupa por cuenta,la estructura interna se agrupa por cuenta,igual
+8. Lecturas de la caracterización (y2),"L-K, sin la cuenta A: métricas",5,5,igual
+8. Lecturas de la caracterización (y2),L-K: lectura final,la estructura interna se agrupa por cuenta,depende de la cuenta A,cambia
+8. Lecturas de la caracterización (y2),"L-S, principal: lectura",no se agrupa,mixto,cambia
+8. Lecturas de la caracterización (y2),"L-S, principal: métricas",0,3,cambia
+8. Lecturas de la caracterización (y2),"L-S, sin la cuenta A: lectura",no se agrupa,no se agrupa,igual
+8. Lecturas de la caracterización (y2),"L-S, sin la cuenta A: métricas",1,0,cambia
+8. Lecturas de la caracterización (y2),L-S: lectura final,no se agrupa,depende de la cuenta A,cambia
+8. Lecturas de la caracterización (y2),"L-0, principal: lectura",se parecen más a los usados por otros,se parecen más a los de uso solo interno,cambia
+8. Lecturas de la caracterización (y2),"L-0, principal: métricas",1,4,cambia
+8. Lecturas de la caracterización (y2),"L-0, sin la cuenta A: lectura",se parecen más a los usados por otros,se parecen más a los de uso solo interno,cambia
+8. Lecturas de la caracterización (y2),"L-0, sin la cuenta A: métricas",2,5,cambia
+8. Lecturas de la caracterización (y2),L-0: lectura final,se parecen más a los usados por otros,se parecen más a los de uso solo interno,cambia
+8. Lecturas de la caracterización (y2),"robustez L-0, loc y n_files sin .d.ts: lectura",se parecen más a los usados por otros,,solo en v1
+8. Lecturas de la caracterización (y2),"robustez L-0, solo sin familia: lectura",se parecen más a los usados por otros,se parecen más a los de uso solo interno,cambia
+8. Lecturas de la caracterización (y2),"robustez L-U, cuentas con igual peso: lectura",no se asocia,no se asocia,igual
+8. Lecturas de la caracterización (y2),"robustez L-U, loc y n_files sin .d.ts: lectura",no se asocia,,solo en v1
+8. Lecturas de la caracterización (y2),"robustez L-U, solo sin familia: lectura",no se asocia,no se asocia,igual
+8. Lecturas de la caracterización (y2),"robustez L-0, loc y n_files sin .d.ts: frente a la principal",se sostiene,,solo en v1
+8. Lecturas de la caracterización (y2),"robustez L-0, solo sin familia: frente a la principal",se sostiene,se sostiene,igual
+8. Lecturas de la caracterización (y2),"robustez L-U, cuentas con igual peso: frente a la principal",se sostiene,se sostiene,igual
+8. Lecturas de la caracterización (y2),"robustez L-U, loc y n_files sin .d.ts: frente a la principal",se sostiene,,solo en v1
+8. Lecturas de la caracterización (y2),"robustez L-U, solo sin familia: frente a la principal",se sostiene,se sostiene,igual
+8b. Por métrica (y2),"L-U1 cuentas con igual peso, % de archivos conectados",difiere dentro de los tramos,no difiere,cambia
+8b. Por métrica (y2),"L-U1 cuentas con igual peso, Importaciones internas por archivo",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 cuentas con igual peso, Inestabilidad media",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 cuentas con igual peso, Líneas de código (loc)",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 cuentas con igual peso, Archivos (n_files)",difiere dentro de los tramos,no difiere,cambia
+8b. Por métrica (y2),"L-U1 dato: centrality_median, Centralidad, mediana (dato)",difiere dentro de los tramos,no difiere,cambia
+8b. Por métrica (y2),"L-U1 loc y n_files sin .d.ts, loc sin .d.ts",no difiere,,solo en v1
+8b. Por métrica (y2),"L-U1 loc y n_files sin .d.ts, n_files sin .d.ts",difiere dentro de los tramos,,solo en v1
+8b. Por métrica (y2),"L-U1 principal, % de archivos conectados",difiere dentro de los tramos,no difiere,cambia
+8b. Por métrica (y2),"L-U1 principal, Importaciones internas por archivo",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 principal, Inestabilidad media",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 principal, Líneas de código (loc)",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 principal, Archivos (n_files)",difiere dentro de los tramos,no difiere,cambia
+8b. Por métrica (y2),"L-U1 sin la cuenta A, % de archivos conectados",difiere dentro de los tramos,no difiere,cambia
+8b. Por métrica (y2),"L-U1 sin la cuenta A, Importaciones internas por archivo",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 sin la cuenta A, Inestabilidad media",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 sin la cuenta A, Líneas de código (loc)",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 sin la cuenta A, Archivos (n_files)",difiere dentro de los tramos,no difiere,cambia
+8b. Por métrica (y2),"L-U1 solo sin familia, % de archivos conectados",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 solo sin familia, Importaciones internas por archivo",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 solo sin familia, Inestabilidad media",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 solo sin familia, Líneas de código (loc)",no difiere,no difiere,igual
+8b. Por métrica (y2),"L-U1 solo sin familia, Archivos (n_files)",no difiere,no difiere,igual
+8b. Por métrica (y2),"ICC cuenta, % de archivos conectados: se agrupa",True,True,igual
+8b. Por métrica (y2),"ICC cuenta, Importaciones internas por archivo: se agrupa",True,False,cambia
+8b. Por métrica (y2),"ICC cuenta, Inestabilidad media: se agrupa",True,False,cambia
+8b. Por métrica (y2),"ICC cuenta, Líneas de código (loc): se agrupa",True,True,igual
+8b. Por métrica (y2),"ICC cuenta, Archivos (n_files): se agrupa",True,True,igual
+8b. Por métrica (y2),"ICC cuenta, muestra sin Fan-In (dato), % de archivos conectados: se agrupa",False,False,igual
+8b. Por métrica (y2),"ICC cuenta, muestra sin Fan-In (dato), Importaciones internas por archivo: se agrupa",False,False,igual
+8b. Por métrica (y2),"ICC cuenta, muestra sin Fan-In (dato), Inestabilidad media: se agrupa",False,False,igual
+8b. Por métrica (y2),"ICC cuenta, muestra sin Fan-In (dato), Líneas de código (loc): se agrupa",False,False,igual
+8b. Por métrica (y2),"ICC cuenta, muestra sin Fan-In (dato), Archivos (n_files): se agrupa",False,False,igual
+8b. Por métrica (y2),"ICC cuenta, sin la cuenta A, % de archivos conectados: se agrupa",True,True,igual
+8b. Por métrica (y2),"ICC cuenta, sin la cuenta A, Importaciones internas por archivo: se agrupa",True,True,igual
+8b. Por métrica (y2),"ICC cuenta, sin la cuenta A, Inestabilidad media: se agrupa",True,True,igual
+8b. Por métrica (y2),"ICC cuenta, sin la cuenta A, Líneas de código (loc): se agrupa",True,True,igual
+8b. Por métrica (y2),"ICC cuenta, sin la cuenta A, Archivos (n_files): se agrupa",True,True,igual
+8b. Por métrica (y2),"ICC scope, % de archivos conectados: se agrupa",False,True,cambia
+8b. Por métrica (y2),"ICC scope, Importaciones internas por archivo: se agrupa",False,True,cambia
+8b. Por métrica (y2),"ICC scope, Inestabilidad media: se agrupa",False,True,cambia
+8b. Por métrica (y2),"ICC scope, Líneas de código (loc): se agrupa",False,False,igual
+8b. Por métrica (y2),"ICC scope, Archivos (n_files): se agrupa",False,False,igual
+8b. Por métrica (y2),"ICC scope, sin la cuenta A, % de archivos conectados: se agrupa",False,False,igual
+8b. Por métrica (y2),"ICC scope, sin la cuenta A, Importaciones internas por archivo: se agrupa",False,False,igual
+8b. Por métrica (y2),"ICC scope, sin la cuenta A, Inestabilidad media: se agrupa",False,False,igual
+8b. Por métrica (y2),"ICC scope, sin la cuenta A, Líneas de código (loc): se agrupa",True,False,cambia
+8b. Por métrica (y2),"ICC scope, sin la cuenta A, Archivos (n_files): se agrupa",False,False,igual
+8b. Por métrica (y2),"L-0 dato: todos los grupos juntos, % de archivos conectados: más cerca de",interno,interno,igual
+8b. Por métrica (y2),"L-0 dato: todos los grupos juntos, Importaciones internas por archivo: más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 dato: todos los grupos juntos, Inestabilidad media: más cerca de",interno,interno,igual
+8b. Por métrica (y2),"L-0 dato: todos los grupos juntos, Líneas de código (loc): más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 dato: todos los grupos juntos, Archivos (n_files): más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 loc y n_files sin .d.ts, loc sin .d.ts: más cerca de",externo,,solo en v1
+8b. Por métrica (y2),"L-0 loc y n_files sin .d.ts, n_files sin .d.ts: más cerca de",externo,,solo en v1
+8b. Por métrica (y2),"L-0 principal, % de archivos conectados: más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 principal, Importaciones internas por archivo: más cerca de",externo,externo,igual
+8b. Por métrica (y2),"L-0 principal, Inestabilidad media: más cerca de",interno,interno,igual
+8b. Por métrica (y2),"L-0 principal, Líneas de código (loc): más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 principal, Archivos (n_files): más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 sin la cuenta A, % de archivos conectados: más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 sin la cuenta A, Importaciones internas por archivo: más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 sin la cuenta A, Inestabilidad media: más cerca de",interno,interno,igual
+8b. Por métrica (y2),"L-0 sin la cuenta A, Líneas de código (loc): más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 sin la cuenta A, Archivos (n_files): más cerca de",interno,interno,igual
+8b. Por métrica (y2),"L-0 solo sin familia, % de archivos conectados: más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 solo sin familia, Importaciones internas por archivo: más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 solo sin familia, Inestabilidad media: más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 solo sin familia, Líneas de código (loc): más cerca de",externo,interno,cambia
+8b. Por métrica (y2),"L-0 solo sin familia, Archivos (n_files): más cerca de",interno,interno,igual
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): cuentas con igual peso, % de archivos conectados",-0.1377517036188917,-0.0437874828203217,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): cuentas con igual peso, Importaciones internas por archivo",-0.0359031019793124,-0.026286370861304,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): cuentas con igual peso, Inestabilidad media",-0.0211421401976945,-0.0880544613803382,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): cuentas con igual peso, Líneas de código (loc)",0.0299984524538817,0.0082365611932843,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): cuentas con igual peso, Archivos (n_files)",0.163600526257677,0.0010491731316141,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): dato: centrality_median, Centralidad, mediana (dato)",-0.1556587392516868,-0.0296549743843717,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): loc y n_files sin .d.ts, loc sin .d.ts",-0.0015391017481084,,solo en v1
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): loc y n_files sin .d.ts, n_files sin .d.ts",0.093996887729163,,solo en v1
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): principal, % de archivos conectados",-0.11513666788922,-0.0283922780895934,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): principal, Importaciones internas por archivo",-0.0437061796731335,-0.0133101462398605,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): principal, Inestabilidad media",-0.0019413801545066,-0.1223575040645198,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): principal, Líneas de código (loc)",0.03223031733259,-0.0028789505514431,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): principal, Archivos (n_files)",0.1517524491194218,-0.0212254344466083,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): sin la cuenta A, % de archivos conectados",-0.1180180491479443,-0.0387199812850356,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): sin la cuenta A, Importaciones internas por archivo",-0.0301831609401253,-0.0173311264720781,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): sin la cuenta A, Inestabilidad media",-0.0106921572913449,-0.1071619763245291,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): sin la cuenta A, Líneas de código (loc)",0.0443655176949642,-0.0043073678022657,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): sin la cuenta A, Archivos (n_files)",0.1787414902287682,-0.018263812979276,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): solo sin familia, % de archivos conectados",-0.0201095613010762,-0.0668902150971351,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): solo sin familia, Importaciones internas por archivo",0.0211440074751128,-0.0493625680947065,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): solo sin familia, Inestabilidad media",-0.096009065730153,-0.1064051786027656,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): solo sin familia, Líneas de código (loc)",0.0788422126070268,0.0144117605757945,dato
+8c. Cifras por métrica (dato),"δ ponderado (L-U1): solo sin familia, Archivos (n_files)",0.1210025597241866,-0.0303858530161681,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, % de archivos conectados",0.2548116704328077,0.2715927843604298,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, Importaciones internas por archivo",0.1344582980909988,0.1176108221593353,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, Inestabilidad media",0.1977017630153453,0.1812646366798912,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, Líneas de código (loc)",0.4004917912610001,0.4186892094338868,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, Archivos (n_files)",0.323746977022785,0.2454230141988793,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, muestra sin Fan-In (dato), % de archivos conectados",0.070841617237174,0.388510663324832,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, muestra sin Fan-In (dato), Importaciones internas por archivo",0.0364003636867957,-0.3806899914991928,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, muestra sin Fan-In (dato), Inestabilidad media",,-0.4135985009388176,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, muestra sin Fan-In (dato), Líneas de código (loc)",0.4763485534181371,0.7079942453740691,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, muestra sin Fan-In (dato), Archivos (n_files)",-0.2557048426596234,0.1733230383302945,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, sin la cuenta A, % de archivos conectados",0.3941994424772799,0.4373577232795151,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, sin la cuenta A, Importaciones internas por archivo",0.3091862910390565,0.3430549563825801,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, sin la cuenta A, Inestabilidad media",0.2739941097018498,0.2973024285395014,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, sin la cuenta A, Líneas de código (loc)",0.4666146468408501,0.45201033394037,dato
+8c. Cifras por métrica (dato),"ICC: cuenta, sin la cuenta A, Archivos (n_files)",0.5049994323539394,0.4213362306259863,dato
+8c. Cifras por métrica (dato),"ICC: scope, % de archivos conectados",0.2842615123242279,0.5991691980252902,dato
+8c. Cifras por métrica (dato),"ICC: scope, Importaciones internas por archivo",0.1562862698203142,0.5176914763752709,dato
+8c. Cifras por métrica (dato),"ICC: scope, Inestabilidad media",0.2291979192739057,0.6879547477979032,dato
+8c. Cifras por métrica (dato),"ICC: scope, Líneas de código (loc)",0.2461943915882692,0.3539195993647722,dato
+8c. Cifras por métrica (dato),"ICC: scope, Archivos (n_files)",0.1863511649538516,0.267514855646471,dato
+8c. Cifras por métrica (dato),"ICC: scope, sin la cuenta A, % de archivos conectados",0.2791909421608262,0.5783082490367666,dato
+8c. Cifras por métrica (dato),"ICC: scope, sin la cuenta A, Importaciones internas por archivo",0.1317123100479869,0.4624235402186905,dato
+8c. Cifras por métrica (dato),"ICC: scope, sin la cuenta A, Inestabilidad media",0.305492275239663,0.7278057191604134,dato
+8c. Cifras por métrica (dato),"ICC: scope, sin la cuenta A, Líneas de código (loc)",0.346129198947545,0.3422052108111072,dato
+8c. Cifras por métrica (dato),"ICC: scope, sin la cuenta A, Archivos (n_files)",0.1412255181241122,0.0965613014213314,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): dato: todos los grupos juntos, % de archivos conectados",-0.0645542228020929,-0.0942012558491594,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): dato: todos los grupos juntos, Importaciones internas por archivo",-0.093734775858048,-0.0899865523759643,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): dato: todos los grupos juntos, Inestabilidad media",-0.0183265942236888,-0.0590452815417834,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): dato: todos los grupos juntos, Líneas de código (loc)",-0.1409524120445127,-0.020801910099089,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): dato: todos los grupos juntos, Archivos (n_files)",-0.1359928075784767,-0.0237925121270071,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): loc y n_files sin .d.ts, loc sin .d.ts",-0.1219174757281553,,solo en v1
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): loc y n_files sin .d.ts, n_files sin .d.ts",-0.1022249190938511,,solo en v1
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): principal, % de archivos conectados",-0.0797295012679628,-0.0957792207792207,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): principal, Importaciones internas por archivo",-0.1018315018315018,-0.0917846198745075,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): principal, Inestabilidad media",-0.013345402819087,-0.0689432551817872,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): principal, Líneas de código (loc)",-0.1436084142394822,-0.012478448275862,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): principal, Archivos (n_files)",-0.1239967637540453,-0.018125,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): sin la cuenta A, % de archivos conectados",-0.0769345238095238,-0.0879620070204418,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): sin la cuenta A, Importaciones internas por archivo",-0.0946676587301587,-0.0737972331199669,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): sin la cuenta A, Inestabilidad media",-0.0082171596962484,-0.093951690821256,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): sin la cuenta A, Líneas de código (loc)",-0.1303847651410569,-0.0104712041884816,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): sin la cuenta A, Archivos (n_files)",-0.105067077271601,-0.011554021894336,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): solo sin familia, % de archivos conectados",-0.1602261553588987,-0.0534181350571716,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): solo sin familia, Importaciones internas por archivo",-0.1501966568338249,-0.0716644076043513,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): solo sin familia, Inestabilidad media",0.0413337594545648,-0.0679738562091503,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): solo sin familia, Líneas de código (loc)",-0.0836010836010836,-0.0290325027496491,dato
+8c. Cifras por métrica (dato),"δ frente al interno (L-0): solo sin familia, Archivos (n_files)",-0.0216720216720216,-0.0200250312891113,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): dato: todos los grupos juntos, % de archivos conectados",-0.0892745555981536,-0.1072342332969162,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): dato: todos los grupos juntos, Importaciones internas por archivo",-0.0723571740088825,-0.0957152583602531,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): dato: todos los grupos juntos, Inestabilidad media",-0.0634390931155034,-0.1215414520209254,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): dato: todos los grupos juntos, Líneas de código (loc)",-0.0323454913214155,-0.0773370535400754,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): dato: todos los grupos juntos, Archivos (n_files)",0.0239971043315895,-0.0628612987969311,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): loc y n_files sin .d.ts, loc sin .d.ts",0.0070180722891566,,solo en v1
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): loc y n_files sin .d.ts, n_files sin .d.ts",0.0328614457831325,,solo en v1
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): principal, % de archivos conectados",-0.0705250305250305,-0.0978050874745089,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): principal, Importaciones internas por archivo",-0.0197313797313797,-0.0855962219598583,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): principal, Inestabilidad media",-0.1052631578947368,-0.1187175907459114,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): principal, Líneas de código (loc)",0.018433734939759,-0.0591883116883116,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): principal, Archivos (n_files)",0.1033132530120481,-0.0672564935064935,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): sin la cuenta A, % de archivos conectados",-0.0573160173160173,-0.1053539019963702,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): sin la cuenta A, Importaciones internas por archivo",0.015007215007215,-0.091167574107683,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): sin la cuenta A, Inestabilidad media",-0.1247899159663865,-0.1361083024379283,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): sin la cuenta A, Líneas de código (loc)",0.0311455641688199,-0.0754888342771663,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): sin la cuenta A, Archivos (n_files)",0.1562101636520241,-0.0646436585105246,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): solo sin familia, % de archivos conectados",-0.0927397507675636,-0.1354957441913963,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): solo sin familia, Importaciones internas por archivo",-0.0381072783095539,-0.1277317690361168,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): solo sin familia, Inestabilidad media",-0.0381711409395973,-0.0697492927519266,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): solo sin familia, Líneas de código (loc)",-0.0028077982623437,-0.0588780269631333,dato
+8c. Cifras por métrica (dato),"δ frente al externo (L-0): solo sin familia, Archivos (n_files)",0.1161262979444797,-0.0472174301961536,dato
