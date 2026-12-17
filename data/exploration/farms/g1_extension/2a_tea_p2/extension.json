@@ -1,0 +1,19 @@
+{
+  "label": "Extensión a G1 (población con familias), decidida después de ver los resultados de G3. Mismo protocolo y mismos umbrales; no cambia ninguna decisión de v1.",
+  "wrapper": "farms/g1_2a_tea_p2.py",
+  "wrapper_sha256": "a0c9e3aad36c2f418a0aa8992e27a60834248d13b9ae325c3b5b6a7bf54a2b9d",
+  "reused": "farms/03a_tea_census.py",
+  "reused_sha256": "a8a1da72e12e6ca14b72dfd96607ff63c813f936d65634cb22de28a8accb29ea",
+  "replaced_in_memory": [
+    "targets",
+    "stage_dir"
+  ],
+  "targets": "P2: scope_size >= 2 and fan_in_clean >= 1",
+  "packages": 373355,
+  "main_pass": 371938,
+  "final_pass": 1417,
+  "argv": [
+    "--workers",
+    "16"
+  ]
+}

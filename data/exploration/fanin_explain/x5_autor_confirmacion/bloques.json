@@ -1,0 +1,764 @@
+{
+  "bloques": {
+    "B": {
+      "principal": 141232,
+      "subconjunto": 101133,
+      "cuentas": 17867,
+      "B1": {
+        "paquetes": 101133,
+        "fuera_por_vacios": 0,
+        "r2_perfil": 0.21807763272955905,
+        "r2_con_cuenta": 0.31998619553611496,
+        "dr2": 0.10190856280655591,
+        "dr2_ic": [
+          0.0707630054480307,
+          0.12317697446699064
+        ],
+        "dr2_perm_media": 2.5173879724607053e-05,
+        "dr2_perm_max": 0.00026204831394649464,
+        "icc_crudo": 0.2614053581597934,
+        "icc_residual": 0.2653847340125821,
+        "perm_media": -1.4936023674069265e-05,
+        "perm_p999": 0.006300551175160718,
+        "perm_max": 0.006305136695093045,
+        "p": 0.000999000999000999,
+        "lectura": "el autor agrega algo más allá del perfil",
+        "se_cumple": true
+      },
+      "medidas": [
+        {
+          "variante": "x4, población principal (referencia)",
+          "paquetes": 101133,
+          "cuentas": 17867,
+          "rho_m1": 0.41271954343966416,
+          "rho_m1_ic": [
+            0.346593576986173,
+            0.4413188663277939
+          ],
+          "rho_versiones": 0.1446093491849027,
+          "dif_versiones_ic": [
+            0.16376923566601204,
+            0.32377043829524016
+          ],
+          "icc": 0.2614053581597934,
+          "perm_media": 1.4953076413349226e-05,
+          "perm_p999": 0.007122448828114858,
+          "perm_max": 0.007327759040425117,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": true
+        },
+        {
+          "variante": "B2: uso conjunto a nivel de cuenta",
+          "paquetes": 60712,
+          "cuentas": 13968,
+          "rho_m1": 0.21712548610513252,
+          "rho_m1_ic": [
+            0.1904590910865949,
+            0.23394541893911852
+          ],
+          "rho_versiones": 0.2862335397905169,
+          "dif_versiones_ic": [
+            -0.09291671774527767,
+            -0.05418449758104232
+          ],
+          "icc": 0.0915749335654632,
+          "perm_media": -0.00012663176840017103,
+          "perm_p999": 0.01157390067503179,
+          "perm_max": 0.013508843417241833,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": false,
+          "lectura": "x4 se sostiene en parte sin el uso conjunto (se cumple (i))",
+          "quedan_en_0": 38788,
+          "aristas_cuenta_no_observable": 28435
+        },
+        {
+          "variante": "B3: cuentas de 2 a 3 paquetes",
+          "paquetes": 27193,
+          "cuentas": 11985,
+          "rho_m1": 0.2959897037831684,
+          "rho_m1_ic": [
+            0.28054817663904896,
+            0.3121126753770538
+          ],
+          "rho_versiones": 0.16990461249255628,
+          "dif_versiones_ic": [
+            0.10442238533048927,
+            0.14825809980663934
+          ],
+          "icc": 0.3128019636228005,
+          "perm_media": -0.00037575063827870376,
+          "perm_p999": 0.022472940537489747,
+          "perm_max": 0.025861899643321938,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": true,
+          "lectura": "descriptivo"
+        },
+        {
+          "variante": "B3: cuentas de 4 a 10 paquetes",
+          "paquetes": 25265,
+          "cuentas": 4456,
+          "rho_m1": 0.3778947155404963,
+          "rho_m1_ic": [
+            0.35864419346240767,
+            0.3970642362388836
+          ],
+          "rho_versiones": 0.20482597438022387,
+          "dif_versiones_ic": [
+            0.14255048884481775,
+            0.20387902167811103
+          ],
+          "icc": 0.3129332893176883,
+          "perm_media": 5.508212267388815e-05,
+          "perm_p999": 0.0126222891045605,
+          "perm_max": 0.01357623874970488,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": true,
+          "lectura": "descriptivo"
+        },
+        {
+          "variante": "B3: cuentas de 11 a 100 paquetes",
+          "paquetes": 34447,
+          "cuentas": 1389,
+          "rho_m1": 0.4873973692149299,
+          "rho_m1_ic": [
+            0.46333020925300195,
+            0.508921987274529
+          ],
+          "rho_versiones": 0.04459770556836885,
+          "dif_versiones_ic": [
+            0.38703626059905283,
+            0.49073663638813125
+          ],
+          "icc": 0.2880515322549213,
+          "perm_media": -1.7249548088287314e-05,
+          "perm_p999": 0.004854006533229394,
+          "perm_max": 0.004948865072810985,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": true,
+          "lectura": "descriptivo"
+        },
+        {
+          "variante": "B3: cuentas de más de 100 paquetes",
+          "paquetes": 14228,
+          "cuentas": 37,
+          "rho_m1": 0.09061728124937092,
+          "rho_m1_ic": [
+            -0.4296700404955607,
+            0.49354738879361076
+          ],
+          "rho_versiones": 0.21766414576588206,
+          "dif_versiones_ic": [
+            -0.2373251982325446,
+            0.2541063778148468
+          ],
+          "icc": 0.2003183423359729,
+          "perm_media": 4.787386916283721e-07,
+          "perm_p999": 0.0023527590679230242,
+          "perm_max": 0.002973681720438356,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": false,
+          "lectura": "sin interpretar"
+        },
+        {
+          "variante": "B4: sin las cuentas en ráfaga",
+          "paquetes": 91889,
+          "cuentas": 17802,
+          "rho_m1": 0.4160022553917904,
+          "rho_m1_ic": [
+            0.4013459559880566,
+            0.42934638617669796
+          ],
+          "rho_versiones": 0.1237567167503527,
+          "dif_versiones_ic": [
+            0.2628520848040193,
+            0.3213567525373689
+          ],
+          "icc": 0.2801078017089575,
+          "perm_media": -7.625936452500506e-05,
+          "perm_p999": 0.008319920762775011,
+          "perm_max": 0.008441700163030735,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": true,
+          "lectura": "x4 se sostiene sin las cuentas en ráfaga",
+          "cuentas_en_rafaga_3c": 194,
+          "paquetes_principales_que_salen": 9281
+        },
+        {
+          "variante": "B4, dato: sin solo los paquetes en ráfaga",
+          "paquetes": 98926,
+          "cuentas": 17861,
+          "rho_m1": 0.409496155604813,
+          "rho_m1_ic": [
+            0.36372183604463204,
+            0.42988643475865707
+          ],
+          "rho_versiones": 0.1476958911613904,
+          "dif_versiones_ic": [
+            0.17535447183374364,
+            0.31621391938193566
+          ],
+          "icc": 0.2517419416102549,
+          "perm_media": 5.076781785772742e-05,
+          "perm_p999": 0.0067146119850113595,
+          "perm_max": 0.007765611723825321,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": true,
+          "lectura": "dato"
+        }
+      ]
+    },
+    "A2": {
+      "elegibles": 83227,
+      "principal_con_fecha": 141232,
+      "anios": 17,
+      "post_hoc": {
+        "sin_2024": {
+          "elegibles": 72152,
+          "filas": [
+            {
+              "ponderacion": "ponderado por n − 3",
+              "rho_pred": 0.35367680881380137,
+              "rho_pred_ic": [
+                0.32275723402773576,
+                0.3744437782206516
+              ],
+              "rho_versiones": 0.3073587220231444,
+              "rho_versiones_ic": [
+                0.27602609161233904,
+                0.33735619557878316
+              ],
+              "dif_versiones_ic": [
+                0.020524787676214216,
+                0.07124692099816847
+              ]
+            },
+            {
+              "ponderacion": "años con igual peso",
+              "rho_pred": 0.3378894546063685,
+              "rho_pred_ic": [
+                0.28051260270425504,
+                0.3938331426143426
+              ],
+              "rho_versiones": 0.30616939867183846,
+              "rho_versiones_ic": [
+                0.1995652342150875,
+                0.38816939931751177
+              ],
+              "dif_versiones_ic": [
+                -0.054515950662891895,
+                0.11828846488354677
+              ]
+            }
+          ]
+        },
+        "sin_marcados": {
+          "elegibles": 76434,
+          "filas": [
+            {
+              "ponderacion": "ponderado por n − 3",
+              "rho_pred": 0.3740436126832335,
+              "rho_pred_ic": [
+                0.3513503049201015,
+                0.39079997486765167
+              ],
+              "rho_versiones": 0.2822594201733894,
+              "rho_versiones_ic": [
+                0.25093382324449437,
+                0.31039084498943753
+              ],
+              "dif_versiones_ic": [
+                0.059292201098236914,
+                0.12270287263402563
+              ]
+            },
+            {
+              "ponderacion": "años con igual peso",
+              "rho_pred": 0.3611895268299859,
+              "rho_pred_ic": [
+                0.31600070832010163,
+                0.4168577629530941
+              ],
+              "rho_versiones": 0.28032413148824215,
+              "rho_versiones_ic": [
+                0.18035528371887977,
+                0.35944579166783036
+              ],
+              "dif_versiones_ic": [
+                0.004087055416874032,
+                0.17338711235002022
+              ]
+            }
+          ]
+        }
+      },
+      "anios_usados": 17,
+      "resumen": [
+        {
+          "ponderacion": "ponderado por n − 3",
+          "dif_versiones_ic": [
+            0.12443135506997002,
+            0.2182911753393182
+          ],
+          "dif_dev_ic": [
+            -0.11253039920678244,
+            -0.01017289166702643
+          ],
+          "lectura": "el autor predice más que el perfil del paquete",
+          "rho_pred": 0.41009124753699094,
+          "rho_pred_ic": [
+            0.38202907365365546,
+            0.4398268679831923
+          ],
+          "rho_versiones": 0.23649089018232483,
+          "rho_versiones_ic": [
+            0.20993292142664477,
+            0.26172325577662975
+          ],
+          "rho_dev": 0.4703900494313065,
+          "rho_dev_ic": [
+            0.43715033571209955,
+            0.5020981032126994
+          ],
+          "rho_pred_log1p": 0.40987654443166743,
+          "rho_pred_log1p_ic": [
+            0.38152067948100576,
+            0.4408621517633453
+          ],
+          "rho_pred_excl": 0.31604176816640595,
+          "rho_pred_excl_ic": [
+            0.28954087191478944,
+            0.3346710356384573
+          ]
+        },
+        {
+          "ponderacion": "años con igual peso",
+          "dif_versiones_ic": [
+            0.013136586381304745,
+            0.17578978439706044
+          ],
+          "dif_dev_ic": [
+            -0.24272574726859336,
+            -0.11106186816540403
+          ],
+          "lectura": "el autor predice más que el perfil del paquete",
+          "rho_pred": 0.3654100605428165,
+          "rho_pred_ic": [
+            0.3248163588296842,
+            0.42363654019420666
+          ],
+          "rho_versiones": 0.27522451658901004,
+          "rho_versiones_ic": [
+            0.17933384534792762,
+            0.350733447602339
+          ],
+          "rho_dev": 0.5685946020609663,
+          "rho_dev_ic": [
+            0.46690659985537164,
+            0.6206980872995974
+          ],
+          "rho_pred_log1p": 0.36598764082032254,
+          "rho_pred_log1p_ic": [
+            0.32761388246311307,
+            0.4241866926724095
+          ],
+          "rho_pred_excl": 0.3187686270310018,
+          "rho_pred_excl_ic": [
+            0.26762684515588475,
+            0.38678572248639115
+          ]
+        }
+      ],
+      "por_anio": [
+        {
+          "anio": 2010,
+          "n": 7,
+          "rho_pred": 0.5363636363636364,
+          "rho_versiones": 0.5046083923495819,
+          "rho_dev": 0.9629500128629352,
+          "rho_pred_log1p": 0.5363636363636364,
+          "rho_pred_excl": 0.5946187253790689
+        },
+        {
+          "anio": 2011,
+          "n": 658,
+          "rho_pred": 0.40154230399051577,
+          "rho_versiones": 0.4435352802624993,
+          "rho_dev": 0.8205331097800985,
+          "rho_pred_log1p": 0.4039766973167553,
+          "rho_pred_excl": 0.39478916388503255
+        },
+        {
+          "anio": 2012,
+          "n": 1974,
+          "rho_pred": 0.3309687823560041,
+          "rho_versiones": 0.3902459161696958,
+          "rho_dev": 0.6527405539148536,
+          "rho_pred_log1p": 0.3321507546083853,
+          "rho_pred_excl": 0.31909987973279497
+        },
+        {
+          "anio": 2013,
+          "n": 4902,
+          "rho_pred": 0.3431057526109575,
+          "rho_versiones": 0.40302425317371937,
+          "rho_dev": 0.6213285338820712,
+          "rho_pred_log1p": 0.3452819496508541,
+          "rho_pred_excl": 0.33590046410629487
+        },
+        {
+          "anio": 2014,
+          "n": 8201,
+          "rho_pred": 0.3769594922568755,
+          "rho_versiones": 0.32934041763311633,
+          "rho_dev": 0.5708534445390829,
+          "rho_pred_log1p": 0.37875694527293924,
+          "rho_pred_excl": 0.36322344762180364
+        },
+        {
+          "anio": 2015,
+          "n": 10746,
+          "rho_pred": 0.36152136249288375,
+          "rho_versiones": 0.33170325021335106,
+          "rho_dev": 0.5734024144862471,
+          "rho_pred_log1p": 0.36361883047372723,
+          "rho_pred_excl": 0.3370533280312678
+        },
+        {
+          "anio": 2016,
+          "n": 10818,
+          "rho_pred": 0.40129309364782695,
+          "rho_versiones": 0.3441693973160724,
+          "rho_dev": 0.5047211476007765,
+          "rho_pred_log1p": 0.4029514059401661,
+          "rho_pred_excl": 0.3829218039178548
+        },
+        {
+          "anio": 2017,
+          "n": 9045,
+          "rho_pred": 0.36983648762074917,
+          "rho_versiones": 0.28942485694386816,
+          "rho_dev": 0.5201019521564086,
+          "rho_pred_log1p": 0.37200067068032366,
+          "rho_pred_excl": 0.33610248122633507
+        },
+        {
+          "anio": 2018,
+          "n": 6612,
+          "rho_pred": 0.36592908507899685,
+          "rho_versiones": 0.2982053312362891,
+          "rho_dev": 0.5024697903325417,
+          "rho_pred_log1p": 0.3694679666428995,
+          "rho_pred_excl": 0.3298843221782798
+        },
+        {
+          "anio": 2019,
+          "n": 4863,
+          "rho_pred": 0.33656483316938646,
+          "rho_versiones": 0.2707233235707289,
+          "rho_dev": 0.4721538170379098,
+          "rho_pred_log1p": 0.33974977715506904,
+          "rho_pred_excl": 0.30934457511559205
+        },
+        {
+          "anio": 2020,
+          "n": 4111,
+          "rho_pred": 0.3173810523552206,
+          "rho_versiones": 0.22765482398687092,
+          "rho_dev": 0.4819487150763796,
+          "rho_pred_log1p": 0.3194526823145259,
+          "rho_pred_excl": 0.29926028464108634
+        },
+        {
+          "anio": 2021,
+          "n": 3198,
+          "rho_pred": 0.3365947766186678,
+          "rho_versiones": 0.2532224356271724,
+          "rho_dev": 0.5218200944951478,
+          "rho_pred_log1p": 0.33989134837459867,
+          "rho_pred_excl": 0.32686943469369106
+        },
+        {
+          "anio": 2022,
+          "n": 2464,
+          "rho_pred": 0.3269412315694197,
+          "rho_versiones": 0.2449596414676544,
+          "rho_dev": 0.47750210082860617,
+          "rho_pred_log1p": 0.3296715064481627,
+          "rho_pred_excl": 0.30860523445658
+        },
+        {
+          "anio": 2023,
+          "n": 2166,
+          "rho_pred": 0.2792529369821264,
+          "rho_versiones": 0.19919406581578863,
+          "rho_dev": 0.43395531170375357,
+          "rho_pred_log1p": 0.28462954560169357,
+          "rho_pred_excl": 0.24810905110121279
+        },
+        {
+          "anio": 2024,
+          "n": 11012,
+          "rho_pred": 0.7001923305484146,
+          "rho_versiones": -0.2547269457492564,
+          "rho_dev": -0.028955979947302382,
+          "rho_pred_log1p": 0.6908144255669992,
+          "rho_pred_excl": 0.20748675692797353
+        },
+        {
+          "anio": 2025,
+          "n": 1377,
+          "rho_pred": 0.24536790605722184,
+          "rho_versiones": 0.19265818149279765,
+          "rho_dev": 0.36092580173807476,
+          "rho_pred_log1p": 0.2394011771837851,
+          "rho_pred_excl": 0.22724827167757838
+        },
+        {
+          "anio": 2026,
+          "n": 1073,
+          "rho_pred": 0.040990806450813294,
+          "rho_versiones": 0.12462931056669303,
+          "rho_dev": 0.36716778454486176,
+          "rho_pred_log1p": 0.038515449937235366,
+          "rho_pred_excl": 0.02303037513214688
+        }
+      ],
+      "lectura": "el autor predice más que el perfil del paquete",
+      "lecturas_por_ponderacion": {
+        "n": "el autor predice más que el perfil del paquete",
+        "equal": "el autor predice más que el perfil del paquete"
+      },
+      "se_cumple": true
+    },
+    "C": {
+      "filas": [
+        {
+          "tramo": 1,
+          "muestra": 400,
+          "con_cuenta": 395,
+          "sin_cuenta": 5,
+          "cuentas": 370,
+          "cuentas_con_2_o_mas": 2,
+          "paquetes_en_esas_cuentas": 27,
+          "max_paquetes_por_cuenta": 25
+        },
+        {
+          "tramo": 2,
+          "muestra": 399,
+          "con_cuenta": 399,
+          "sin_cuenta": 0,
+          "cuentas": 358,
+          "cuentas_con_2_o_mas": 7,
+          "paquetes_en_esas_cuentas": 48,
+          "max_paquetes_por_cuenta": 36
+        },
+        {
+          "tramo": 3,
+          "muestra": 396,
+          "con_cuenta": 396,
+          "sin_cuenta": 0,
+          "cuentas": 341,
+          "cuentas_con_2_o_mas": 10,
+          "paquetes_en_esas_cuentas": 65,
+          "max_paquetes_por_cuenta": 45
+        },
+        {
+          "tramo": 4,
+          "muestra": 386,
+          "con_cuenta": 380,
+          "sin_cuenta": 6,
+          "cuentas": 314,
+          "cuentas_con_2_o_mas": 13,
+          "paquetes_en_esas_cuentas": 79,
+          "max_paquetes_por_cuenta": 48
+        },
+        {
+          "tramo": 5,
+          "muestra": 366,
+          "con_cuenta": 364,
+          "sin_cuenta": 2,
+          "cuentas": 257,
+          "cuentas_con_2_o_mas": 29,
+          "paquetes_en_esas_cuentas": 136,
+          "max_paquetes_por_cuenta": 52
+        },
+        {
+          "tramo": 6,
+          "muestra": 365,
+          "con_cuenta": 365,
+          "sin_cuenta": 0,
+          "cuentas": 202,
+          "cuentas_con_2_o_mas": 30,
+          "paquetes_en_esas_cuentas": 193,
+          "max_paquetes_por_cuenta": 76
+        },
+        {
+          "tramo": "muestra entera",
+          "muestra": 2312,
+          "con_cuenta": 2299,
+          "sin_cuenta": 13,
+          "cuentas": 1644,
+          "cuentas_con_2_o_mas": 176,
+          "paquetes_en_esas_cuentas": 831,
+          "max_paquetes_por_cuenta": 282,
+          "cuentas_en_mas_de_un_tramo": 147
+        }
+      ],
+      "fuentes": [
+        "2c",
+        "3c"
+      ],
+      "commit_companera": "3e35e2cd9f0697b59f994734f8f9e99cebd67bcc",
+      "carpeta_muestra": "data/sample_jtmetrics"
+    },
+    "A1": {
+      "poblacion": 58573,
+      "medidas": [
+        {
+          "variante": "A1: P2 por cuenta, Fan-In \"otros\" (lectura)",
+          "paquetes": 50560,
+          "cuentas": 5695,
+          "rho_m1": 0.39792447675141024,
+          "rho_m1_ic": [
+            0.06691887049752734,
+            0.5690261092033583
+          ],
+          "rho_versiones": 0.23887197197289384,
+          "dif_versiones_ic": [
+            -0.171343421238897,
+            0.3495495308488329
+          ],
+          "icc": 0.2460562343204749,
+          "perm_media": -5.631604634284423e-05,
+          "perm_p999": 0.007854258869992142,
+          "perm_max": 0.007940051386851806,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": false,
+          "lectura": "se replica en parte"
+        },
+        {
+          "variante": "Dato: P2 agrupando por scope en vez de por cuenta",
+          "paquetes": 51295,
+          "cuentas": 6739,
+          "rho_m1": 0.5784567161798169,
+          "rho_m1_ic": [
+            0.5562587523583788,
+            0.5983345370557991
+          ],
+          "rho_versiones": 0.23768924200800037,
+          "dif_versiones_ic": [
+            0.29836854073980434,
+            0.38482060204911506
+          ],
+          "icc": 0.39531689543414994,
+          "perm_media": 0.00010426026652653353,
+          "perm_p999": 0.007586729476354777,
+          "perm_max": 0.008163460667835732,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": true,
+          "lectura": "dato"
+        },
+        {
+          "variante": "Dato: P2 con la definición de B2, sin aristas de la misma familia",
+          "paquetes": 15389,
+          "cuentas": 3121,
+          "rho_m1": 0.20509514692193306,
+          "rho_m1_ic": [
+            0.006587836253618015,
+            0.29313653146290364
+          ],
+          "rho_versiones": 0.15843583319068943,
+          "dif_versiones_ic": [
+            -0.14567714286430308,
+            0.1420051088817636
+          ],
+          "icc": 0.10204790962740422,
+          "perm_media": -0.00024868905407744886,
+          "perm_p999": 0.0228770108739724,
+          "perm_max": 0.02411098669648124,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": false,
+          "lectura": "dato",
+          "quedan_en_0": 34159
+        }
+      ],
+      "superposicion": [
+        {
+          "grupo": "P2 (todos con cuenta observada)",
+          "paquetes": 372132,
+          "cuentas": 70341,
+          "cuentas_en_mas_de_un_scope": 9313,
+          "paquetes_de_esas_cuentas": 170081,
+          "scopes": 83939,
+          "scopes_con_mas_de_una_cuenta": 6612,
+          "paquetes_de_esos_scopes": 94167,
+          "pares_cuenta_scope": 94648
+        },
+        {
+          "grupo": "Población de A1 (P2 con Fan-In \"otros\" ≥ 1)",
+          "paquetes": 58573,
+          "cuentas": 13708,
+          "cuentas_en_mas_de_un_scope": 1364,
+          "paquetes_de_esas_cuentas": 28200,
+          "scopes": 14017,
+          "scopes_con_mas_de_una_cuenta": 2315,
+          "paquetes_de_esos_scopes": 28279,
+          "pares_cuenta_scope": 18196
+        }
+      ],
+      "lectura": "se replica en parte",
+      "se_cumple": false,
+      "aristas_cuenta_no_observable_b2": 6102,
+      "post_hoc": {
+        "subconjunto": 50560,
+        "paquetes": 12542,
+        "parte": 0.24806170886075948,
+        "siguiente_parte": 0.008761867088607595,
+        "scopes_subconjunto": 2598,
+        "loo_de": 5.805288080039454e-05,
+        "etiqueta_x3": "cuenta A",
+        "sin_la_cuenta": {
+          "paquetes": 38018,
+          "cuentas": 5694,
+          "rho_m1": 0.5527190245277721,
+          "rho_m1_ic": [
+            0.5267389744361864,
+            0.5747392181654538
+          ],
+          "rho_versiones": 0.22756473027739765,
+          "dif_versiones_ic": [
+            0.2858455799038191,
+            0.36042291005417026
+          ],
+          "icc": 0.3737652644691078,
+          "perm_media": 7.46991527346576e-05,
+          "perm_p999": 0.00979094446056491,
+          "perm_max": 0.011823902209916953,
+          "p": 0.000999000999000999,
+          "cond_i": true,
+          "cond_ii": true
+        },
+        "p2_paquetes": 42495,
+        "p2_scopes": 9466,
+        "p2_anios": 12,
+        "p2_anio_min": 2015,
+        "p2_anio_max": 2026,
+        "por_scope_mediana": 2.0,
+        "por_scope_max": 685
+      }
+    }
+  },
+  "sha": "499707144018887a95ef9837b3482739867d04cc218fee4af53b487185727ee6",
+  "sha_estado": "verificadas"
+}

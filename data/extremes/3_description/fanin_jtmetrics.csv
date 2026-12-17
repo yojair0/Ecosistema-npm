@@ -1,0 +1,85 @@
+metric,filter,group,stratum,n,median
+loc,all,extremes,all (weighted),1276,473.2197895557436
+loc,all,rest,all (weighted),1008,300.0
+loc,all,extremes,1,0,
+loc,all,rest,1,400,288.5
+loc,all,extremes,2,0,
+loc,all,rest,2,398,367.0
+loc,all,extremes,3,182,405.5
+loc,all,rest,3,210,443.5
+loc,all,extremes,4,378,570.5
+loc,all,rest,4,0,
+loc,all,extremes,5,356,476.5
+loc,all,rest,5,0,
+loc,all,extremes,6,360,501.0
+loc,all,rest,6,0,
+n_files,all,extremes,all (weighted),1276,3.0
+n_files,all,rest,all (weighted),1008,4.0
+n_files,all,extremes,1,0,
+n_files,all,rest,1,400,4.0
+n_files,all,extremes,2,0,
+n_files,all,rest,2,398,4.0
+n_files,all,extremes,3,182,3.0
+n_files,all,rest,3,210,4.0
+n_files,all,extremes,4,378,3.5
+n_files,all,rest,4,0,
+n_files,all,extremes,5,356,3.0
+n_files,all,rest,5,0,
+n_files,all,extremes,6,360,3.0
+n_files,all,rest,6,0,
+edges_per_file,2+,extremes,all (weighted),910,0.5645395452519005
+edges_per_file,2+,rest,all (weighted),799,0.5
+edges_per_file,2+,extremes,1,0,
+edges_per_file,2+,rest,1,309,0.5
+edges_per_file,2+,extremes,2,0,
+edges_per_file,2+,rest,2,327,0.5
+edges_per_file,2+,extremes,3,123,0.5
+edges_per_file,2+,rest,3,163,0.5
+edges_per_file,2+,extremes,4,287,0.6194690265486725
+edges_per_file,2+,rest,4,0,
+edges_per_file,2+,extremes,5,255,0.5
+edges_per_file,2+,rest,5,0,
+edges_per_file,2+,extremes,6,245,0.75
+edges_per_file,2+,rest,6,0,
+coupled_files_pct,2+,extremes,all (weighted),910,83.23908757366124
+coupled_files_pct,2+,rest,all (weighted),799,80.0
+coupled_files_pct,2+,extremes,1,0,
+coupled_files_pct,2+,rest,1,309,80.0
+coupled_files_pct,2+,extremes,2,0,
+coupled_files_pct,2+,rest,2,327,78.78787878787878
+coupled_files_pct,2+,extremes,3,123,81.25
+coupled_files_pct,2+,rest,3,163,80.0
+coupled_files_pct,2+,extremes,4,287,84.44444444444444
+coupled_files_pct,2+,rest,4,0,
+coupled_files_pct,2+,extremes,5,255,75.0
+coupled_files_pct,2+,rest,5,0,
+coupled_files_pct,2+,extremes,6,245,84.6079380445305
+coupled_files_pct,2+,rest,6,0,
+instability_mean,edges,extremes,all (weighted),690,0.5
+instability_mean,edges,rest,all (weighted),617,0.5
+instability_mean,edges,extremes,1,0,
+instability_mean,edges,rest,1,233,0.5
+instability_mean,edges,extremes,2,0,
+instability_mean,edges,rest,2,257,0.5
+instability_mean,edges,extremes,3,95,0.5
+instability_mean,edges,rest,3,127,0.5
+instability_mean,edges,extremes,4,220,0.5
+instability_mean,edges,rest,4,0,
+instability_mean,edges,extremes,5,185,0.5
+instability_mean,edges,rest,5,0,
+instability_mean,edges,extremes,6,190,0.5
+instability_mean,edges,rest,6,0,
+centrality_median,2+,extremes,all (weighted),910,0.036402333931774604
+centrality_median,2+,rest,all (weighted),799,0.0455
+centrality_median,2+,extremes,1,0,
+centrality_median,2+,rest,1,309,0.0441
+centrality_median,2+,extremes,2,0,
+centrality_median,2+,rest,2,327,0.05
+centrality_median,2+,extremes,3,123,0.0417
+centrality_median,2+,rest,3,163,0.0455
+centrality_median,2+,extremes,4,287,0.0357
+centrality_median,2+,rest,4,0,
+centrality_median,2+,extremes,5,255,0.0313
+centrality_median,2+,rest,5,0,
+centrality_median,2+,extremes,6,245,0.0349
+centrality_median,2+,rest,6,0,

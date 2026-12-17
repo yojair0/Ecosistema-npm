@@ -1,0 +1,8 @@
+muestra,tramo,intentos,validos,invalidos,n_h,invalidos_consumidos,tasa_reemplazo,motivo_download_error,motivo_low_coverage,motivo_no_code,motivo_no_files_measured,motivo_timeout,motivo_jtmetrics_error
+Fan-In > 0,1,512,468,44,400,42,0.105,1.0,18,24,1.0,0.0,0.0
+Fan-In > 0,2,509,473,36,398,35,0.08793969849246232,0.0,13,21,2.0,0.0,0.0
+Fan-In > 0,3,501,466,35,392,29,0.07397959183673469,0.0,20,13,0.0,2.0,0.0
+Fan-In > 0,4,483,449,34,378,29,0.07671957671957672,0.0,24,9,0.0,0.0,1.0
+Fan-In > 0,5,455,369,86,356,85,0.23876404494382023,0.0,47,38,0.0,0.0,1.0
+Fan-In > 0,6,460,401,59,360,50,0.1388888888888889,0.0,46,13,0.0,0.0,0.0
+sin Fan-In y con código,0,512,449,63,400,56,0.14,1.0,23,39,0.0,0.0,0.0

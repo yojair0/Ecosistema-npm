@@ -1,0 +1,849 @@
+measure,population,cut,is_xmin,deciles,n,pct_kept,n_until_next_cut,variable,rho
+fan_in,g1_reg,1,False,90% a 50% de arriba,680373,100.0,348087,n_versions,0.2238734262213607
+fan_in,g1_reg,1,False,90% a 50% de arriba,680373,100.0,348087,age_years,0.10595882714907127
+fan_in,g1_reg,1,False,90% a 50% de arriba,680373,100.0,348087,n_maintainers,0.13762700438456588
+fan_in,g1_reg,1,False,90% a 50% de arriba,680373,100.0,348087,has_github,0.12546278605199188
+fan_in,g1_reg,1,False,90% a 50% de arriba,680373,100.0,348087,n_keywords,0.06351666950060053
+fan_in,g1_reg,1,False,90% a 50% de arriba,680373,100.0,348087,fan_in_dev,0.32051195806691296
+fan_in,g1_reg,1,False,90% a 50% de arriba,680373,100.0,348087,fan_out_dev,0.06338522968531028
+fan_in,g1_reg,1,False,90% a 50% de arriba,680373,100.0,348087,fo,0.05674465144063025
+fan_in,g1_reg,2,False,40% de arriba,332286,48.84,115131,n_versions,0.17197643842417482
+fan_in,g1_reg,2,False,40% de arriba,332286,48.84,115131,age_years,0.15100774185640037
+fan_in,g1_reg,2,False,40% de arriba,332286,48.84,115131,n_maintainers,0.11496665266229102
+fan_in,g1_reg,2,False,40% de arriba,332286,48.84,115131,has_github,0.12973763255232354
+fan_in,g1_reg,2,False,40% de arriba,332286,48.84,115131,n_keywords,0.08108454901930424
+fan_in,g1_reg,2,False,40% de arriba,332286,48.84,115131,fan_in_dev,0.36457661607043435
+fan_in,g1_reg,2,False,40% de arriba,332286,48.84,115131,fan_out_dev,0.06637636578254161
+fan_in,g1_reg,2,False,40% de arriba,332286,48.84,115131,fo,0.05501833331843104
+fan_in,g1_reg,3,False,30% de arriba,217155,31.92,53631,n_versions,0.14056004859761298
+fan_in,g1_reg,3,False,30% de arriba,217155,31.92,53631,age_years,0.17748715991962538
+fan_in,g1_reg,3,False,30% de arriba,217155,31.92,53631,n_maintainers,0.09775460406876404
+fan_in,g1_reg,3,False,30% de arriba,217155,31.92,53631,has_github,0.13330997485861573
+fan_in,g1_reg,3,False,30% de arriba,217155,31.92,53631,n_keywords,0.09172566259263128
+fan_in,g1_reg,3,False,30% de arriba,217155,31.92,53631,fan_in_dev,0.38740933710581016
+fan_in,g1_reg,3,False,30% de arriba,217155,31.92,53631,fan_out_dev,0.06799783174727371
+fan_in,g1_reg,3,False,30% de arriba,217155,31.92,53631,fo,0.04829255910157478
+fan_in,g1_reg,4,False,20% de arriba,163524,24.03,31660,n_versions,0.12956343881812862
+fan_in,g1_reg,4,False,20% de arriba,163524,24.03,31660,age_years,0.18493012708091353
+fan_in,g1_reg,4,False,20% de arriba,163524,24.03,31660,n_maintainers,0.10151545108358301
+fan_in,g1_reg,4,False,20% de arriba,163524,24.03,31660,has_github,0.1435714060992451
+fan_in,g1_reg,4,False,20% de arriba,163524,24.03,31660,n_keywords,0.09584897590551496
+fan_in,g1_reg,4,False,20% de arriba,163524,24.03,31660,fan_in_dev,0.40159895463429707
+fan_in,g1_reg,4,False,20% de arriba,163524,24.03,31660,fan_out_dev,0.07143200266299622
+fan_in,g1_reg,4,False,20% de arriba,163524,24.03,31660,fo,0.03427967507639344
+fan_in,g1_reg,5,False,,131864,19.38,53519,n_versions,0.12567437425740505
+fan_in,g1_reg,5,False,,131864,19.38,53519,age_years,0.19655163138413007
+fan_in,g1_reg,5,False,,131864,19.38,53519,n_maintainers,0.10287890761527081
+fan_in,g1_reg,5,False,,131864,19.38,53519,has_github,0.16359650344894286
+fan_in,g1_reg,5,False,,131864,19.38,53519,n_keywords,0.1078376578648858
+fan_in,g1_reg,5,False,,131864,19.38,53519,fan_in_dev,0.41493046118245736
+fan_in,g1_reg,5,False,,131864,19.38,53519,fan_out_dev,0.06492823890373724
+fan_in,g1_reg,5,False,,131864,19.38,53519,fo,0.008624407413611476
+fan_in,g1_reg,9,False,10% de arriba,78345,11.52,11433,n_versions,0.19504753886146214
+fan_in,g1_reg,9,False,10% de arriba,78345,11.52,11433,age_years,0.2688180958722593
+fan_in,g1_reg,9,False,10% de arriba,78345,11.52,11433,n_maintainers,0.12669823463714724
+fan_in,g1_reg,9,False,10% de arriba,78345,11.52,11433,has_github,0.26909305975749653
+fan_in,g1_reg,9,False,10% de arriba,78345,11.52,11433,n_keywords,0.1479749383098515
+fan_in,g1_reg,9,False,10% de arriba,78345,11.52,11433,fan_in_dev,0.4654556272352374
+fan_in,g1_reg,9,False,10% de arriba,78345,11.52,11433,fan_out_dev,-0.0031794945475470296
+fan_in,g1_reg,9,False,10% de arriba,78345,11.52,11433,fo,-0.1369112241753374
+fan_in,g1_reg,10,False,,66912,9.83,13299,n_versions,0.048706556434944544
+fan_in,g1_reg,10,False,,66912,9.83,13299,age_years,0.16787018754312016
+fan_in,g1_reg,10,False,,66912,9.83,13299,n_maintainers,0.046952583353825766
+fan_in,g1_reg,10,False,,66912,9.83,13299,has_github,0.1729262806532565
+fan_in,g1_reg,10,False,,66912,9.83,13299,n_keywords,0.0996528572254625
+fan_in,g1_reg,10,False,,66912,9.83,13299,fan_in_dev,0.4174294653105756
+fan_in,g1_reg,10,False,,66912,9.83,13299,fan_out_dev,0.06030388637285644
+fan_in,g1_reg,10,False,,66912,9.83,13299,fo,0.012890740478209341
+fan_in,g1_reg,13,True,,53613,7.88,15739,n_versions,0.029499940916004334
+fan_in,g1_reg,13,True,,53613,7.88,15739,age_years,0.16025615934185236
+fan_in,g1_reg,13,True,,53613,7.88,15739,n_maintainers,0.030478418228305663
+fan_in,g1_reg,13,True,,53613,7.88,15739,has_github,0.1678773786297115
+fan_in,g1_reg,13,True,,53613,7.88,15739,n_keywords,0.08763456754666693
+fan_in,g1_reg,13,True,,53613,7.88,15739,fan_in_dev,0.4100149474967712
+fan_in,g1_reg,13,True,,53613,7.88,15739,fan_out_dev,0.05337046916626612
+fan_in,g1_reg,13,True,,53613,7.88,15739,fo,0.008212164672657086
+fan_in,g1_reg,20,False,,37874,5.57,18628,n_versions,0.022159545744460118
+fan_in,g1_reg,20,False,,37874,5.57,18628,age_years,0.14520056221054456
+fan_in,g1_reg,20,False,,37874,5.57,18628,n_maintainers,0.01798536371860026
+fan_in,g1_reg,20,False,,37874,5.57,18628,has_github,0.16477548094495903
+fan_in,g1_reg,20,False,,37874,5.57,18628,n_keywords,0.06767258264066857
+fan_in,g1_reg,20,False,,37874,5.57,18628,fan_in_dev,0.39290071052207615
+fan_in,g1_reg,20,False,,37874,5.57,18628,fan_out_dev,0.04837930832598538
+fan_in,g1_reg,20,False,,37874,5.57,18628,fo,-0.001016634977883645
+fan_in,g1_reg,50,False,,19246,2.83,7491,n_versions,0.04494529428001844
+fan_in,g1_reg,50,False,,19246,2.83,7491,age_years,0.13851319835486012
+fan_in,g1_reg,50,False,,19246,2.83,7491,n_maintainers,0.02058529605807916
+fan_in,g1_reg,50,False,,19246,2.83,7491,has_github,0.11223046741460005
+fan_in,g1_reg,50,False,,19246,2.83,7491,n_keywords,0.002495730542703376
+fan_in,g1_reg,50,False,,19246,2.83,7491,fan_in_dev,0.3504722096417543
+fan_in,g1_reg,50,False,,19246,2.83,7491,fan_out_dev,0.03558236680043704
+fan_in,g1_reg,50,False,,19246,2.83,7491,fo,-0.03193387536907894
+fan_in,g1_reg,100,False,,11755,1.73,4353,n_versions,0.04717912594808018
+fan_in,g1_reg,100,False,,11755,1.73,4353,age_years,0.11308327639237134
+fan_in,g1_reg,100,False,,11755,1.73,4353,n_maintainers,0.03070194298982424
+fan_in,g1_reg,100,False,,11755,1.73,4353,has_github,0.05471721154688621
+fan_in,g1_reg,100,False,,11755,1.73,4353,n_keywords,0.030744174299742008
+fan_in,g1_reg,100,False,,11755,1.73,4353,fan_in_dev,0.31183537029067276
+fan_in,g1_reg,100,False,,11755,1.73,4353,fan_out_dev,0.05174012759517435
+fan_in,g1_reg,100,False,,11755,1.73,4353,fo,-0.046965832994858785
+fan_in,g1_reg,200,False,,7402,1.09,3667,n_versions,0.0782669203660001
+fan_in,g1_reg,200,False,,7402,1.09,3667,age_years,0.12877579159809915
+fan_in,g1_reg,200,False,,7402,1.09,3667,n_maintainers,0.04016307878459306
+fan_in,g1_reg,200,False,,7402,1.09,3667,has_github,0.04606978878781439
+fan_in,g1_reg,200,False,,7402,1.09,3667,n_keywords,0.06754252389021848
+fan_in,g1_reg,200,False,,7402,1.09,3667,fan_in_dev,0.3097694496079152
+fan_in,g1_reg,200,False,,7402,1.09,3667,fan_out_dev,0.08091779556369401
+fan_in,g1_reg,200,False,,7402,1.09,3667,fo,-0.0036002078471492997
+fan_in,g1_reg,500,False,,3735,0.55,1714,n_versions,0.09659103396959984
+fan_in,g1_reg,500,False,,3735,0.55,1714,age_years,0.0931944007460413
+fan_in,g1_reg,500,False,,3735,0.55,1714,n_maintainers,0.02862285886961185
+fan_in,g1_reg,500,False,,3735,0.55,1714,has_github,0.038898719545395075
+fan_in,g1_reg,500,False,,3735,0.55,1714,n_keywords,0.01840934319228283
+fan_in,g1_reg,500,False,,3735,0.55,1714,fan_in_dev,0.3107625378635553
+fan_in,g1_reg,500,False,,3735,0.55,1714,fan_out_dev,0.038842499730435895
+fan_in,g1_reg,500,False,,3735,0.55,1714,fo,0.010353593457122244
+fan_in,g1_reg,1000,False,,2021,0.3,2021,n_versions,0.2186866386767629
+fan_in,g1_reg,1000,False,,2021,0.3,2021,age_years,0.1601436255900195
+fan_in,g1_reg,1000,False,,2021,0.3,2021,n_maintainers,0.11615733042329968
+fan_in,g1_reg,1000,False,,2021,0.3,2021,has_github,0.041768836343602865
+fan_in,g1_reg,1000,False,,2021,0.3,2021,n_keywords,0.08966226479537132
+fan_in,g1_reg,1000,False,,2021,0.3,2021,fan_in_dev,0.3711841882897464
+fan_in,g1_reg,1000,False,,2021,0.3,2021,fan_out_dev,0.08986549247801717
+fan_in,g1_reg,1000,False,,2021,0.3,2021,fo,0.025565055878199346
+fan_in,g1_clean,1,False,90% a 50% de arriba,668424,100.0,342030,n_versions,0.22512747482695344
+fan_in,g1_clean,1,False,90% a 50% de arriba,668424,100.0,342030,age_years,0.10557732871193957
+fan_in,g1_clean,1,False,90% a 50% de arriba,668424,100.0,342030,n_maintainers,0.1369013835296486
+fan_in,g1_clean,1,False,90% a 50% de arriba,668424,100.0,342030,has_github,0.12178072724564343
+fan_in,g1_clean,1,False,90% a 50% de arriba,668424,100.0,342030,n_keywords,0.0607256831436181
+fan_in,g1_clean,1,False,90% a 50% de arriba,668424,100.0,342030,fan_in_dev,0.32407589021326183
+fan_in,g1_clean,1,False,90% a 50% de arriba,668424,100.0,342030,fan_out_dev,0.06524506338723106
+fan_in,g1_clean,1,False,90% a 50% de arriba,668424,100.0,342030,fo,0.05563704411095162
+fan_in,g1_clean,2,True,40% de arriba,326394,48.83,113195,n_versions,0.17996342968079654
+fan_in,g1_clean,2,True,40% de arriba,326394,48.83,113195,age_years,0.15586276976445354
+fan_in,g1_clean,2,True,40% de arriba,326394,48.83,113195,n_maintainers,0.11737017226704292
+fan_in,g1_clean,2,True,40% de arriba,326394,48.83,113195,has_github,0.12627977705539473
+fan_in,g1_clean,2,True,40% de arriba,326394,48.83,113195,n_keywords,0.07635238893057064
+fan_in,g1_clean,2,True,40% de arriba,326394,48.83,113195,fan_in_dev,0.36784241049934374
+fan_in,g1_clean,2,True,40% de arriba,326394,48.83,113195,fan_out_dev,0.0679111950874916
+fan_in,g1_clean,2,True,40% de arriba,326394,48.83,113195,fo,0.05241784478238503
+fan_in,g1_clean,3,False,30% de arriba,213199,31.9,52937,n_versions,0.15331441648314384
+fan_in,g1_clean,3,False,30% de arriba,213199,31.9,52937,age_years,0.18494228088293335
+fan_in,g1_clean,3,False,30% de arriba,213199,31.9,52937,n_maintainers,0.1040053787023723
+fan_in,g1_clean,3,False,30% de arriba,213199,31.9,52937,has_github,0.12981421678490523
+fan_in,g1_clean,3,False,30% de arriba,213199,31.9,52937,n_keywords,0.08843706359105992
+fan_in,g1_clean,3,False,30% de arriba,213199,31.9,52937,fan_in_dev,0.39394660866782105
+fan_in,g1_clean,3,False,30% de arriba,213199,31.9,52937,fan_out_dev,0.07212527912138714
+fan_in,g1_clean,3,False,30% de arriba,213199,31.9,52937,fo,0.04332002802071987
+fan_in,g1_clean,4,False,20% de arriba,160262,23.98,31366,n_versions,0.1469981133954927
+fan_in,g1_clean,4,False,20% de arriba,160262,23.98,31366,age_years,0.1960899494724541
+fan_in,g1_clean,4,False,20% de arriba,160262,23.98,31366,n_maintainers,0.10959380143217942
+fan_in,g1_clean,4,False,20% de arriba,160262,23.98,31366,has_github,0.13867452226687055
+fan_in,g1_clean,4,False,20% de arriba,160262,23.98,31366,n_keywords,0.09053745058367398
+fan_in,g1_clean,4,False,20% de arriba,160262,23.98,31366,fan_in_dev,0.4117974468438155
+fan_in,g1_clean,4,False,20% de arriba,160262,23.98,31366,fan_out_dev,0.07614659427356656
+fan_in,g1_clean,4,False,20% de arriba,160262,23.98,31366,fo,0.02592853555032775
+fan_in,g1_clean,5,False,,128896,19.28,52794,n_versions,0.14426840209219588
+fan_in,g1_clean,5,False,,128896,19.28,52794,age_years,0.2101842863486787
+fan_in,g1_clean,5,False,,128896,19.28,52794,n_maintainers,0.11103583935880149
+fan_in,g1_clean,5,False,,128896,19.28,52794,has_github,0.1602002705617299
+fan_in,g1_clean,5,False,,128896,19.28,52794,n_keywords,0.10389653243950836
+fan_in,g1_clean,5,False,,128896,19.28,52794,fan_in_dev,0.4270556167857396
+fan_in,g1_clean,5,False,,128896,19.28,52794,fan_out_dev,0.07036314138143632
+fan_in,g1_clean,5,False,,128896,19.28,52794,fo,-0.00045977231964333215
+fan_in,g1_clean,9,False,10% de arriba,76102,11.39,11377,n_versions,0.22808953031010157
+fan_in,g1_clean,9,False,10% de arriba,76102,11.39,11377,age_years,0.29363994412660793
+fan_in,g1_clean,9,False,10% de arriba,76102,11.39,11377,n_maintainers,0.14364149528948622
+fan_in,g1_clean,9,False,10% de arriba,76102,11.39,11377,has_github,0.26907149176431194
+fan_in,g1_clean,9,False,10% de arriba,76102,11.39,11377,n_keywords,0.14446918759907618
+fan_in,g1_clean,9,False,10% de arriba,76102,11.39,11377,fan_in_dev,0.4898075375769754
+fan_in,g1_clean,9,False,10% de arriba,76102,11.39,11377,fan_out_dev,0.0038538871519338616
+fan_in,g1_clean,9,False,10% de arriba,76102,11.39,11377,fo,-0.15448263786688438
+fan_in,g1_clean,10,False,,64725,9.68,28762,n_versions,0.0851862893171734
+fan_in,g1_clean,10,False,,64725,9.68,28762,age_years,0.19678082485613807
+fan_in,g1_clean,10,False,,64725,9.68,28762,n_maintainers,0.06577131885299572
+fan_in,g1_clean,10,False,,64725,9.68,28762,has_github,0.16924612430139646
+fan_in,g1_clean,10,False,,64725,9.68,28762,n_keywords,0.09518605546866056
+fan_in,g1_clean,10,False,,64725,9.68,28762,fan_in_dev,0.44584149116118
+fan_in,g1_clean,10,False,,64725,9.68,28762,fan_out_dev,0.07134263915843066
+fan_in,g1_clean,10,False,,64725,9.68,28762,fo,-0.0037174144182264305
+fan_in,g1_clean,20,False,,35963,5.38,18101,n_versions,0.05377264864000898
+fan_in,g1_clean,20,False,,35963,5.38,18101,age_years,0.1755117676831961
+fan_in,g1_clean,20,False,,35963,5.38,18101,n_maintainers,0.036402884260851934
+fan_in,g1_clean,20,False,,35963,5.38,18101,has_github,0.1680724086609256
+fan_in,g1_clean,20,False,,35963,5.38,18101,n_keywords,0.07467252167039612
+fan_in,g1_clean,20,False,,35963,5.38,18101,fan_in_dev,0.4289237210296698
+fan_in,g1_clean,20,False,,35963,5.38,18101,fan_out_dev,0.06524369991847538
+fan_in,g1_clean,20,False,,35963,5.38,18101,fo,-0.007556217989577199
+fan_in,g1_clean,50,False,,17862,2.67,6933,n_versions,0.0383984935615725
+fan_in,g1_clean,50,False,,17862,2.67,6933,age_years,0.14153344037551854
+fan_in,g1_clean,50,False,,17862,2.67,6933,n_maintainers,0.019634011334055533
+fan_in,g1_clean,50,False,,17862,2.67,6933,has_github,0.11557980483344255
+fan_in,g1_clean,50,False,,17862,2.67,6933,n_keywords,0.032091288681263874
+fan_in,g1_clean,50,False,,17862,2.67,6933,fan_in_dev,0.37901680736929017
+fan_in,g1_clean,50,False,,17862,2.67,6933,fan_out_dev,0.05267566902920364
+fan_in,g1_clean,50,False,,17862,2.67,6933,fo,-0.011844423531498111
+fan_in,g1_clean,100,False,,10929,1.64,4004,n_versions,0.04282066045966316
+fan_in,g1_clean,100,False,,10929,1.64,4004,age_years,0.11412416743745635
+fan_in,g1_clean,100,False,,10929,1.64,4004,n_maintainers,0.024433964437208213
+fan_in,g1_clean,100,False,,10929,1.64,4004,has_github,0.04435920634770009
+fan_in,g1_clean,100,False,,10929,1.64,4004,n_keywords,0.03544180943297534
+fan_in,g1_clean,100,False,,10929,1.64,4004,fan_in_dev,0.3310842351419629
+fan_in,g1_clean,100,False,,10929,1.64,4004,fan_out_dev,0.061832389568580275
+fan_in,g1_clean,100,False,,10929,1.64,4004,fo,-0.03411723407763872
+fan_in,g1_clean,200,False,,6925,1.04,3463,n_versions,0.08710165398687779
+fan_in,g1_clean,200,False,,6925,1.04,3463,age_years,0.12398410492791889
+fan_in,g1_clean,200,False,,6925,1.04,3463,n_maintainers,0.03947225523067255
+fan_in,g1_clean,200,False,,6925,1.04,3463,has_github,0.04732316026160233
+fan_in,g1_clean,200,False,,6925,1.04,3463,n_keywords,0.047274935651594456
+fan_in,g1_clean,200,False,,6925,1.04,3463,fan_in_dev,0.33729723564986175
+fan_in,g1_clean,200,False,,6925,1.04,3463,fan_out_dev,0.0755137570642108
+fan_in,g1_clean,200,False,,6925,1.04,3463,fo,-0.001214004729970102
+fan_in,g1_clean,500,False,,3462,0.52,3462,n_versions,0.10025992392973292
+fan_in,g1_clean,500,False,,3462,0.52,3462,age_years,0.10089531683087556
+fan_in,g1_clean,500,False,,3462,0.52,3462,n_maintainers,0.022006616952027186
+fan_in,g1_clean,500,False,,3462,0.52,3462,has_github,0.0461467780161032
+fan_in,g1_clean,500,False,,3462,0.52,3462,n_keywords,0.027715938673374275
+fan_in,g1_clean,500,False,,3462,0.52,3462,fan_in_dev,0.3361239846661204
+fan_in,g1_clean,500,False,,3462,0.52,3462,fan_out_dev,0.03390694892214332
+fan_in,g1_clean,500,False,,3462,0.52,3462,fo,0.0024097391555991878
+fan_in,g2_reg,1,False,90% a 50% de arriba,402326,100.0,210069,n_versions,0.22856130443699885
+fan_in,g2_reg,1,False,90% a 50% de arriba,402326,100.0,210069,age_years,0.1539824153853341
+fan_in,g2_reg,1,False,90% a 50% de arriba,402326,100.0,210069,n_maintainers,0.17790029164888368
+fan_in,g2_reg,1,False,90% a 50% de arriba,402326,100.0,210069,has_github,0.15934098970723956
+fan_in,g2_reg,1,False,90% a 50% de arriba,402326,100.0,210069,n_keywords,0.1002713459628566
+fan_in,g2_reg,1,False,90% a 50% de arriba,402326,100.0,210069,fan_in_dev,0.4155374042850461
+fan_in,g2_reg,1,False,90% a 50% de arriba,402326,100.0,210069,fan_out_dev,0.1110551995817895
+fan_in,g2_reg,1,False,90% a 50% de arriba,402326,100.0,210069,fo,0.048960724988736166
+fan_in,g2_reg,2,False,40% de arriba,192257,47.79,59117,n_versions,0.1602116986763279
+fan_in,g2_reg,2,False,40% de arriba,192257,47.79,59117,age_years,0.08573818178482555
+fan_in,g2_reg,2,False,40% de arriba,192257,47.79,59117,n_maintainers,0.14795499341929455
+fan_in,g2_reg,2,False,40% de arriba,192257,47.79,59117,has_github,0.13850026307228525
+fan_in,g2_reg,2,False,40% de arriba,192257,47.79,59117,n_keywords,0.0836907133285171
+fan_in,g2_reg,2,False,40% de arriba,192257,47.79,59117,fan_in_dev,0.44013781872288776
+fan_in,g2_reg,2,False,40% de arriba,192257,47.79,59117,fan_out_dev,0.07851462670938181
+fan_in,g2_reg,2,False,40% de arriba,192257,47.79,59117,fo,0.050271017651851074
+fan_in,g2_reg,3,False,30% de arriba,133140,33.09,43791,n_versions,0.1411925116303195
+fan_in,g2_reg,3,False,30% de arriba,133140,33.09,43791,age_years,0.08205008578507789
+fan_in,g2_reg,3,False,30% de arriba,133140,33.09,43791,n_maintainers,0.128968762975309
+fan_in,g2_reg,3,False,30% de arriba,133140,33.09,43791,has_github,0.12832847061918304
+fan_in,g2_reg,3,False,30% de arriba,133140,33.09,43791,n_keywords,0.07532978171627233
+fan_in,g2_reg,3,False,30% de arriba,133140,33.09,43791,fan_in_dev,0.4477979719095518
+fan_in,g2_reg,3,False,30% de arriba,133140,33.09,43791,fan_out_dev,0.06738423787723871
+fan_in,g2_reg,3,False,30% de arriba,133140,33.09,43791,fo,0.035698227466241544
+fan_in,g2_reg,5,False,20% de arriba,89349,22.21,39207,n_versions,0.14774933034823443
+fan_in,g2_reg,5,False,20% de arriba,89349,22.21,39207,age_years,0.1199303281765689
+fan_in,g2_reg,5,False,20% de arriba,89349,22.21,39207,n_maintainers,0.12120496432333173
+fan_in,g2_reg,5,False,20% de arriba,89349,22.21,39207,has_github,0.1669917091087527
+fan_in,g2_reg,5,False,20% de arriba,89349,22.21,39207,n_keywords,0.08776921594294859
+fan_in,g2_reg,5,False,20% de arriba,89349,22.21,39207,fan_in_dev,0.46385703530990435
+fan_in,g2_reg,5,False,20% de arriba,89349,22.21,39207,fan_out_dev,0.043957465478743726
+fan_in,g2_reg,5,False,20% de arriba,89349,22.21,39207,fo,-0.025188820869437665
+fan_in,g2_reg,10,True,,50142,12.46,8388,n_versions,0.06152593903776059
+fan_in,g2_reg,10,True,,50142,12.46,8388,age_years,0.07901052225994687
+fan_in,g2_reg,10,True,,50142,12.46,8388,n_maintainers,0.055199040084763284
+fan_in,g2_reg,10,True,,50142,12.46,8388,has_github,0.12270778707047716
+fan_in,g2_reg,10,True,,50142,12.46,8388,n_keywords,0.052659342787001476
+fan_in,g2_reg,10,True,,50142,12.46,8388,fan_in_dev,0.4350968862710457
+fan_in,g2_reg,10,True,,50142,12.46,8388,fan_out_dev,0.03215381242523702
+fan_in,g2_reg,10,True,,50142,12.46,8388,fo,0.016236797405331287
+fan_in,g2_reg,13,False,10% de arriba,41754,10.38,10448,n_versions,0.057914971640426846
+fan_in,g2_reg,13,False,10% de arriba,41754,10.38,10448,age_years,0.08194884603117689
+fan_in,g2_reg,13,False,10% de arriba,41754,10.38,10448,n_maintainers,0.05155740625236356
+fan_in,g2_reg,13,False,10% de arriba,41754,10.38,10448,has_github,0.12835862802872386
+fan_in,g2_reg,13,False,10% de arriba,41754,10.38,10448,n_keywords,0.04724890514919275
+fan_in,g2_reg,13,False,10% de arriba,41754,10.38,10448,fan_in_dev,0.42343359178518714
+fan_in,g2_reg,13,False,10% de arriba,41754,10.38,10448,fan_out_dev,0.026995707577506675
+fan_in,g2_reg,13,False,10% de arriba,41754,10.38,10448,fo,0.014294495264103877
+fan_in,g2_reg,20,False,,31306,7.78,14175,n_versions,0.06552139515645779
+fan_in,g2_reg,20,False,,31306,7.78,14175,age_years,0.09662971115164339
+fan_in,g2_reg,20,False,,31306,7.78,14175,n_maintainers,0.04878276326199727
+fan_in,g2_reg,20,False,,31306,7.78,14175,has_github,0.11381257331496798
+fan_in,g2_reg,20,False,,31306,7.78,14175,n_keywords,0.03854038799918279
+fan_in,g2_reg,20,False,,31306,7.78,14175,fan_in_dev,0.4061369964103382
+fan_in,g2_reg,20,False,,31306,7.78,14175,fan_out_dev,0.03411588483427731
+fan_in,g2_reg,20,False,,31306,7.78,14175,fo,-0.0026822474944358417
+fan_in,g2_reg,50,False,,17131,4.26,6367,n_versions,0.07280320778536802
+fan_in,g2_reg,50,False,,17131,4.26,6367,age_years,0.11519237092679141
+fan_in,g2_reg,50,False,,17131,4.26,6367,n_maintainers,0.046751555190492504
+fan_in,g2_reg,50,False,,17131,4.26,6367,has_github,0.07644130306231559
+fan_in,g2_reg,50,False,,17131,4.26,6367,n_keywords,0.00500829247175254
+fan_in,g2_reg,50,False,,17131,4.26,6367,fan_in_dev,0.36759510911559845
+fan_in,g2_reg,50,False,,17131,4.26,6367,fan_out_dev,0.018799123860217416
+fan_in,g2_reg,50,False,,17131,4.26,6367,fo,-0.011418919118452976
+fan_in,g2_reg,100,False,,10764,2.68,3872,n_versions,0.05361505784011638
+fan_in,g2_reg,100,False,,10764,2.68,3872,age_years,0.093915920273292
+fan_in,g2_reg,100,False,,10764,2.68,3872,n_maintainers,0.03308431355615135
+fan_in,g2_reg,100,False,,10764,2.68,3872,has_github,0.03607838425977111
+fan_in,g2_reg,100,False,,10764,2.68,3872,n_keywords,0.017100159119704115
+fan_in,g2_reg,100,False,,10764,2.68,3872,fan_in_dev,0.32426951310679364
+fan_in,g2_reg,100,False,,10764,2.68,3872,fan_out_dev,0.036048312803204204
+fan_in,g2_reg,100,False,,10764,2.68,3872,fo,-0.026781711932335448
+fan_in,g2_reg,200,False,,6892,1.71,3330,n_versions,0.07234790294836461
+fan_in,g2_reg,200,False,,6892,1.71,3330,age_years,0.1111209859172388
+fan_in,g2_reg,200,False,,6892,1.71,3330,n_maintainers,0.03625907838529875
+fan_in,g2_reg,200,False,,6892,1.71,3330,has_github,0.027823708889338206
+fan_in,g2_reg,200,False,,6892,1.71,3330,n_keywords,0.056542594147704475
+fan_in,g2_reg,200,False,,6892,1.71,3330,fan_in_dev,0.31078032164278296
+fan_in,g2_reg,200,False,,6892,1.71,3330,fan_out_dev,0.07036524848078454
+fan_in,g2_reg,200,False,,6892,1.71,3330,fo,0.021406993408773594
+fan_in,g2_reg,500,False,,3562,0.89,3562,n_versions,0.1043461207282831
+fan_in,g2_reg,500,False,,3562,0.89,3562,age_years,0.0977818264048992
+fan_in,g2_reg,500,False,,3562,0.89,3562,n_maintainers,0.03164969620217102
+fan_in,g2_reg,500,False,,3562,0.89,3562,has_github,0.018633010811900663
+fan_in,g2_reg,500,False,,3562,0.89,3562,n_keywords,0.021656027785909703
+fan_in,g2_reg,500,False,,3562,0.89,3562,fan_in_dev,0.3325687482474063
+fan_in,g2_reg,500,False,,3562,0.89,3562,fan_out_dev,0.03930283250580401
+fan_in,g2_reg,500,False,,3562,0.89,3562,fo,0.002238509495646227
+fan_in,g3_reg,1,True,90% a 50% de arriba,300348,100.0,154779,n_versions,0.22160879315784962
+fan_in,g3_reg,1,True,90% a 50% de arriba,300348,100.0,154779,age_years,0.15200853980139045
+fan_in,g3_reg,1,True,90% a 50% de arriba,300348,100.0,154779,n_maintainers,0.1817690626278325
+fan_in,g3_reg,1,True,90% a 50% de arriba,300348,100.0,154779,has_github,0.15636105519474208
+fan_in,g3_reg,1,True,90% a 50% de arriba,300348,100.0,154779,n_keywords,0.11367316155517691
+fan_in,g3_reg,1,True,90% a 50% de arriba,300348,100.0,154779,fan_in_dev,0.4085984771107161
+fan_in,g3_reg,1,True,90% a 50% de arriba,300348,100.0,154779,fan_out_dev,0.12456741341950416
+fan_in,g3_reg,1,True,90% a 50% de arriba,300348,100.0,154779,fo,0.055358824655891016
+fan_in,g3_reg,2,False,40% de arriba,145569,48.47,44961,n_versions,0.13965721680500331
+fan_in,g3_reg,2,False,40% de arriba,145569,48.47,44961,age_years,0.09331431744961016
+fan_in,g3_reg,2,False,40% de arriba,145569,48.47,44961,n_maintainers,0.15602995462715732
+fan_in,g3_reg,2,False,40% de arriba,145569,48.47,44961,has_github,0.1311945687985438
+fan_in,g3_reg,2,False,40% de arriba,145569,48.47,44961,n_keywords,0.08842962650218973
+fan_in,g3_reg,2,False,40% de arriba,145569,48.47,44961,fan_in_dev,0.42930427281768596
+fan_in,g3_reg,2,False,40% de arriba,145569,48.47,44961,fan_out_dev,0.09517672016016014
+fan_in,g3_reg,2,False,40% de arriba,145569,48.47,44961,fo,0.06881612378807324
+fan_in,g3_reg,3,False,30% de arriba,100608,33.5,33204,n_versions,0.12143833358977255
+fan_in,g3_reg,3,False,30% de arriba,100608,33.5,33204,age_years,0.09353592808770884
+fan_in,g3_reg,3,False,30% de arriba,100608,33.5,33204,n_maintainers,0.1438753907961123
+fan_in,g3_reg,3,False,30% de arriba,100608,33.5,33204,has_github,0.12440757748824087
+fan_in,g3_reg,3,False,30% de arriba,100608,33.5,33204,n_keywords,0.08327539122435752
+fan_in,g3_reg,3,False,30% de arriba,100608,33.5,33204,fan_in_dev,0.43554540920401785
+fan_in,g3_reg,3,False,30% de arriba,100608,33.5,33204,fan_out_dev,0.08196640443793866
+fan_in,g3_reg,3,False,30% de arriba,100608,33.5,33204,fo,0.04981893124733487
+fan_in,g3_reg,5,False,20% de arriba,67404,22.44,30283,n_versions,0.1511095683199819
+fan_in,g3_reg,5,False,20% de arriba,67404,22.44,30283,age_years,0.13809505237482778
+fan_in,g3_reg,5,False,20% de arriba,67404,22.44,30283,n_maintainers,0.15065989217345097
+fan_in,g3_reg,5,False,20% de arriba,67404,22.44,30283,has_github,0.1790970201685503
+fan_in,g3_reg,5,False,20% de arriba,67404,22.44,30283,n_keywords,0.10174650978291074
+fan_in,g3_reg,5,False,20% de arriba,67404,22.44,30283,fan_in_dev,0.4531644152694374
+fan_in,g3_reg,5,False,20% de arriba,67404,22.44,30283,fan_out_dev,0.045705440124192184
+fan_in,g3_reg,5,False,20% de arriba,67404,22.44,30283,fo,-0.033811153206818545
+fan_in,g3_reg,10,False,,37121,12.36,5958,n_versions,0.07839900463287258
+fan_in,g3_reg,10,False,,37121,12.36,5958,age_years,0.06439947212966624
+fan_in,g3_reg,10,False,,37121,12.36,5958,n_maintainers,0.09997754360228091
+fan_in,g3_reg,10,False,,37121,12.36,5958,has_github,0.12982012944792032
+fan_in,g3_reg,10,False,,37121,12.36,5958,n_keywords,0.05186148157588029
+fan_in,g3_reg,10,False,,37121,12.36,5958,fan_in_dev,0.41605485221928534
+fan_in,g3_reg,10,False,,37121,12.36,5958,fan_out_dev,0.03722176055769101
+fan_in,g3_reg,10,False,,37121,12.36,5958,fo,0.016940873759214527
+fan_in,g3_reg,13,False,10% de arriba,31163,10.38,7474,n_versions,0.07851059792234961
+fan_in,g3_reg,13,False,10% de arriba,31163,10.38,7474,age_years,0.06752013700541443
+fan_in,g3_reg,13,False,10% de arriba,31163,10.38,7474,n_maintainers,0.09412887393127355
+fan_in,g3_reg,13,False,10% de arriba,31163,10.38,7474,has_github,0.12995119543784875
+fan_in,g3_reg,13,False,10% de arriba,31163,10.38,7474,n_keywords,0.04512521046758707
+fan_in,g3_reg,13,False,10% de arriba,31163,10.38,7474,fan_in_dev,0.4039716187077702
+fan_in,g3_reg,13,False,10% de arriba,31163,10.38,7474,fan_out_dev,0.03132843776461204
+fan_in,g3_reg,13,False,10% de arriba,31163,10.38,7474,fo,0.013629329030873064
+fan_in,g3_reg,20,False,,23689,7.89,10203,n_versions,0.10364762672650867
+fan_in,g3_reg,20,False,,23689,7.89,10203,age_years,0.07747185401807458
+fan_in,g3_reg,20,False,,23689,7.89,10203,n_maintainers,0.09822180363966203
+fan_in,g3_reg,20,False,,23689,7.89,10203,has_github,0.10820309877148616
+fan_in,g3_reg,20,False,,23689,7.89,10203,n_keywords,0.03233835107379053
+fan_in,g3_reg,20,False,,23689,7.89,10203,fan_in_dev,0.38940515164175843
+fan_in,g3_reg,20,False,,23689,7.89,10203,fan_out_dev,0.0379090636680851
+fan_in,g3_reg,20,False,,23689,7.89,10203,fo,-0.008037504999351797
+fan_in,g3_reg,50,False,,13486,4.49,4809,n_versions,0.12140429800476474
+fan_in,g3_reg,50,False,,13486,4.49,4809,age_years,0.11545671780439982
+fan_in,g3_reg,50,False,,13486,4.49,4809,n_maintainers,0.10417113600332704
+fan_in,g3_reg,50,False,,13486,4.49,4809,has_github,0.07541923437846419
+fan_in,g3_reg,50,False,,13486,4.49,4809,n_keywords,-0.00808541275791534
+fan_in,g3_reg,50,False,,13486,4.49,4809,fan_in_dev,0.354207544188597
+fan_in,g3_reg,50,False,,13486,4.49,4809,fan_out_dev,0.020513003737135285
+fan_in,g3_reg,50,False,,13486,4.49,4809,fo,-0.019075467965251038
+fan_in,g3_reg,100,False,,8677,2.89,2975,n_versions,0.08653245678787955
+fan_in,g3_reg,100,False,,8677,2.89,2975,age_years,0.08180123232127381
+fan_in,g3_reg,100,False,,8677,2.89,2975,n_maintainers,0.08217315968522054
+fan_in,g3_reg,100,False,,8677,2.89,2975,has_github,0.04170831250926661
+fan_in,g3_reg,100,False,,8677,2.89,2975,n_keywords,0.010675499556235932
+fan_in,g3_reg,100,False,,8677,2.89,2975,fan_in_dev,0.30857277253468507
+fan_in,g3_reg,100,False,,8677,2.89,2975,fan_out_dev,0.03841851004392107
+fan_in,g3_reg,100,False,,8677,2.89,2975,fo,-0.024291002043251717
+fan_in,g3_reg,200,False,,5702,1.9,2681,n_versions,0.1010910463332157
+fan_in,g3_reg,200,False,,5702,1.9,2681,age_years,0.11391752560876721
+fan_in,g3_reg,200,False,,5702,1.9,2681,n_maintainers,0.06770036399895243
+fan_in,g3_reg,200,False,,5702,1.9,2681,has_github,0.02052595557790791
+fan_in,g3_reg,200,False,,5702,1.9,2681,n_keywords,0.06465497184452601
+fan_in,g3_reg,200,False,,5702,1.9,2681,fan_in_dev,0.30302678915555153
+fan_in,g3_reg,200,False,,5702,1.9,2681,fan_out_dev,0.08226972914998901
+fan_in,g3_reg,200,False,,5702,1.9,2681,fo,0.029445079248216058
+fan_in,g3_reg,500,False,,3021,1.01,3021,n_versions,0.13091691533456945
+fan_in,g3_reg,500,False,,3021,1.01,3021,age_years,0.10653580065754181
+fan_in,g3_reg,500,False,,3021,1.01,3021,n_maintainers,0.046700066956801914
+fan_in,g3_reg,500,False,,3021,1.01,3021,has_github,0.007210312452086902
+fan_in,g3_reg,500,False,,3021,1.01,3021,n_keywords,0.03251105517043399
+fan_in,g3_reg,500,False,,3021,1.01,3021,fan_in_dev,0.32595426784993503
+fan_in,g3_reg,500,False,,3021,1.01,3021,fan_out_dev,0.04528310499525813
+fan_in,g3_reg,500,False,,3021,1.01,3021,fo,0.015052371681037355
+fan_in,g3_clean,1,True,90% a 50% de arriba,295069,100.0,152472,n_versions,0.22737603875074924
+fan_in,g3_clean,1,True,90% a 50% de arriba,295069,100.0,152472,age_years,0.15581744453247184
+fan_in,g3_clean,1,True,90% a 50% de arriba,295069,100.0,152472,n_maintainers,0.18438192538031217
+fan_in,g3_clean,1,True,90% a 50% de arriba,295069,100.0,152472,has_github,0.15412105762997702
+fan_in,g3_clean,1,True,90% a 50% de arriba,295069,100.0,152472,n_keywords,0.11305555560129896
+fan_in,g3_clean,1,True,90% a 50% de arriba,295069,100.0,152472,fan_in_dev,0.41199175999061666
+fan_in,g3_clean,1,True,90% a 50% de arriba,295069,100.0,152472,fan_out_dev,0.12658342522395824
+fan_in,g3_clean,1,True,90% a 50% de arriba,295069,100.0,152472,fo,0.05467705602368853
+fan_in,g3_clean,2,False,40% de arriba,142597,48.33,44141,n_versions,0.1530455246398605
+fan_in,g3_clean,2,False,40% de arriba,142597,48.33,44141,age_years,0.10818654292338638
+fan_in,g3_clean,2,False,40% de arriba,142597,48.33,44141,n_maintainers,0.16017797226202865
+fan_in,g3_clean,2,False,40% de arriba,142597,48.33,44141,has_github,0.12281288871089169
+fan_in,g3_clean,2,False,40% de arriba,142597,48.33,44141,n_keywords,0.0839282950647958
+fan_in,g3_clean,2,False,40% de arriba,142597,48.33,44141,fan_in_dev,0.4378476162014931
+fan_in,g3_clean,2,False,40% de arriba,142597,48.33,44141,fan_out_dev,0.10038665032095147
+fan_in,g3_clean,2,False,40% de arriba,142597,48.33,44141,fo,0.06166958249334157
+fan_in,g3_clean,3,False,30% de arriba,98456,33.37,32951,n_versions,0.1437064533854302
+fan_in,g3_clean,3,False,30% de arriba,98456,33.37,32951,age_years,0.11507695838586031
+fan_in,g3_clean,3,False,30% de arriba,98456,33.37,32951,n_maintainers,0.15274089416623934
+fan_in,g3_clean,3,False,30% de arriba,98456,33.37,32951,has_github,0.11958524602673902
+fan_in,g3_clean,3,False,30% de arriba,98456,33.37,32951,n_keywords,0.08185828939445115
+fan_in,g3_clean,3,False,30% de arriba,98456,33.37,32951,fan_in_dev,0.4499403208765802
+fan_in,g3_clean,3,False,30% de arriba,98456,33.37,32951,fan_out_dev,0.0913037331190244
+fan_in,g3_clean,3,False,30% de arriba,98456,33.37,32951,fo,0.04013147918624597
+fan_in,g3_clean,5,False,20% de arriba,65505,22.2,29889,n_versions,0.17948484724705163
+fan_in,g3_clean,5,False,20% de arriba,65505,22.2,29889,age_years,0.16581965767874784
+fan_in,g3_clean,5,False,20% de arriba,65505,22.2,29889,n_maintainers,0.1629309162680349
+fan_in,g3_clean,5,False,20% de arriba,65505,22.2,29889,has_github,0.17610521895870276
+fan_in,g3_clean,5,False,20% de arriba,65505,22.2,29889,n_keywords,0.10105557567560708
+fan_in,g3_clean,5,False,20% de arriba,65505,22.2,29889,fan_in_dev,0.47678159821722327
+fan_in,g3_clean,5,False,20% de arriba,65505,22.2,29889,fan_out_dev,0.056186533522260926
+fan_in,g3_clean,5,False,20% de arriba,65505,22.2,29889,fo,-0.04651082998730975
+fan_in,g3_clean,10,False,,35616,12.07,5865,n_versions,0.12693983949085996
+fan_in,g3_clean,10,False,,35616,12.07,5865,age_years,0.1108799729779532
+fan_in,g3_clean,10,False,,35616,12.07,5865,n_maintainers,0.12096674374617182
+fan_in,g3_clean,10,False,,35616,12.07,5865,has_github,0.13357483577645984
+fan_in,g3_clean,10,False,,35616,12.07,5865,n_keywords,0.056988566457586286
+fan_in,g3_clean,10,False,,35616,12.07,5865,fan_in_dev,0.45945134905516133
+fan_in,g3_clean,10,False,,35616,12.07,5865,fan_out_dev,0.05281682789257829
+fan_in,g3_clean,10,False,,35616,12.07,5865,fo,-0.0032723460063263776
+fan_in,g3_clean,13,False,10% de arriba,29751,10.08,7507,n_versions,0.1257126210165085
+fan_in,g3_clean,13,False,10% de arriba,29751,10.08,7507,age_years,0.11446386782650271
+fan_in,g3_clean,13,False,10% de arriba,29751,10.08,7507,n_maintainers,0.11481594210831472
+fan_in,g3_clean,13,False,10% de arriba,29751,10.08,7507,has_github,0.13297549261695749
+fan_in,g3_clean,13,False,10% de arriba,29751,10.08,7507,n_keywords,0.04819461873172651
+fan_in,g3_clean,13,False,10% de arriba,29751,10.08,7507,fan_in_dev,0.4517953804836684
+fan_in,g3_clean,13,False,10% de arriba,29751,10.08,7507,fan_out_dev,0.047713218503784675
+fan_in,g3_clean,13,False,10% de arriba,29751,10.08,7507,fo,-0.006770110689839549
+fan_in,g3_clean,20,False,,22244,7.54,9762,n_versions,0.13024460090876153
+fan_in,g3_clean,20,False,,22244,7.54,9762,age_years,0.10620836142242737
+fan_in,g3_clean,20,False,,22244,7.54,9762,n_maintainers,0.10865368721499272
+fan_in,g3_clean,20,False,,22244,7.54,9762,has_github,0.11817621179257329
+fan_in,g3_clean,20,False,,22244,7.54,9762,n_keywords,0.039691814277328465
+fan_in,g3_clean,20,False,,22244,7.54,9762,fan_in_dev,0.43178198183665334
+fan_in,g3_clean,20,False,,22244,7.54,9762,fan_out_dev,0.05568166671872564
+fan_in,g3_clean,20,False,,22244,7.54,9762,fo,-0.00784514195347223
+fan_in,g3_clean,50,False,,12482,4.23,4429,n_versions,0.12613133684503508
+fan_in,g3_clean,50,False,,12482,4.23,4429,age_years,0.12158404077608596
+fan_in,g3_clean,50,False,,12482,4.23,4429,n_maintainers,0.10890617874169467
+fan_in,g3_clean,50,False,,12482,4.23,4429,has_github,0.07148986003962185
+fan_in,g3_clean,50,False,,12482,4.23,4429,n_keywords,0.02040415507295054
+fan_in,g3_clean,50,False,,12482,4.23,4429,fan_in_dev,0.391251926264892
+fan_in,g3_clean,50,False,,12482,4.23,4429,fan_out_dev,0.052286525150774005
+fan_in,g3_clean,50,False,,12482,4.23,4429,fo,-0.0059192914962512165
+fan_in,g3_clean,100,False,,8053,2.73,2784,n_versions,0.09694854353130467
+fan_in,g3_clean,100,False,,8053,2.73,2784,age_years,0.09416623570434024
+fan_in,g3_clean,100,False,,8053,2.73,2784,n_maintainers,0.08195831042318907
+fan_in,g3_clean,100,False,,8053,2.73,2784,has_github,0.015179796326308571
+fan_in,g3_clean,100,False,,8053,2.73,2784,n_keywords,0.03143825947874062
+fan_in,g3_clean,100,False,,8053,2.73,2784,fan_in_dev,0.34298562010808126
+fan_in,g3_clean,100,False,,8053,2.73,2784,fan_out_dev,0.05904315735283505
+fan_in,g3_clean,100,False,,8053,2.73,2784,fo,-0.021357464101025406
+fan_in,g3_clean,200,False,,5269,1.79,2501,n_versions,0.09745382259387597
+fan_in,g3_clean,200,False,,5269,1.79,2501,age_years,0.09652835689182418
+fan_in,g3_clean,200,False,,5269,1.79,2501,n_maintainers,0.06062232153689094
+fan_in,g3_clean,200,False,,5269,1.79,2501,has_github,0.020487590694966754
+fan_in,g3_clean,200,False,,5269,1.79,2501,n_keywords,0.033846294924059744
+fan_in,g3_clean,200,False,,5269,1.79,2501,fan_in_dev,0.32925912893303516
+fan_in,g3_clean,200,False,,5269,1.79,2501,fan_out_dev,0.06563327279585798
+fan_in,g3_clean,200,False,,5269,1.79,2501,fo,0.03454592310318263
+fan_in,g3_clean,500,False,,2768,0.94,2768,n_versions,0.12228679356175905
+fan_in,g3_clean,500,False,,2768,0.94,2768,age_years,0.09530693128361901
+fan_in,g3_clean,500,False,,2768,0.94,2768,n_maintainers,0.032312959144334207
+fan_in,g3_clean,500,False,,2768,0.94,2768,has_github,0.015832529512672593
+fan_in,g3_clean,500,False,,2768,0.94,2768,n_keywords,0.025496533752271015
+fan_in,g3_clean,500,False,,2768,0.94,2768,fan_in_dev,0.3428913567130431
+fan_in,g3_clean,500,False,,2768,0.94,2768,fan_out_dev,0.023043610800418644
+fan_in,g3_clean,500,False,,2768,0.94,2768,fo,0.023770515433361755
+fan_out,g1_reg,0,False,90% a 80% de arriba,680373,100.0,188092,n_versions,0.18877944863080434
+fan_out,g1_reg,0,False,90% a 80% de arriba,680373,100.0,188092,age_years,-0.0419909562045369
+fan_out,g1_reg,0,False,90% a 80% de arriba,680373,100.0,188092,n_maintainers,0.1306309388259832
+fan_out,g1_reg,0,False,90% a 80% de arriba,680373,100.0,188092,has_github,-0.0036188661716545912
+fan_out,g1_reg,0,False,90% a 80% de arriba,680373,100.0,188092,n_keywords,-0.059661513590793684
+fan_out,g1_reg,0,False,90% a 80% de arriba,680373,100.0,188092,fan_in_dev,-0.003453081974867102
+fan_out,g1_reg,0,False,90% a 80% de arriba,680373,100.0,188092,fan_out_dev,0.15170419831936666
+fan_out,g1_reg,0,False,90% a 80% de arriba,680373,100.0,188092,fi,0.05674465144063025
+fan_out,g1_reg,1,False,70% a 60% de arriba,492281,72.35,131641,n_versions,0.16204254192941206
+fan_out,g1_reg,1,False,70% a 60% de arriba,492281,72.35,131641,age_years,-0.014204704807411579
+fan_out,g1_reg,1,False,70% a 60% de arriba,492281,72.35,131641,n_maintainers,0.10591714903428182
+fan_out,g1_reg,1,False,70% a 60% de arriba,492281,72.35,131641,has_github,-0.0007822021852706545
+fan_out,g1_reg,1,False,70% a 60% de arriba,492281,72.35,131641,n_keywords,-0.030537138983087592
+fan_out,g1_reg,1,False,70% a 60% de arriba,492281,72.35,131641,fan_in_dev,0.030529682621894354
+fan_out,g1_reg,1,False,70% a 60% de arriba,492281,72.35,131641,fan_out_dev,0.1684072782373743
+fan_out,g1_reg,1,False,70% a 60% de arriba,492281,72.35,131641,fi,0.081205720213599
+fan_out,g1_reg,2,False,50% a 40% de arriba,360640,53.01,90880,n_versions,0.12647367549067465
+fan_out,g1_reg,2,False,50% a 40% de arriba,360640,53.01,90880,age_years,-0.012731514145748543
+fan_out,g1_reg,2,False,50% a 40% de arriba,360640,53.01,90880,n_maintainers,0.07507900232819098
+fan_out,g1_reg,2,False,50% a 40% de arriba,360640,53.01,90880,has_github,-0.02804784867534696
+fan_out,g1_reg,2,False,50% a 40% de arriba,360640,53.01,90880,n_keywords,-0.0319966595993314
+fan_out,g1_reg,2,False,50% a 40% de arriba,360640,53.01,90880,fan_in_dev,0.036230112904497465
+fan_out,g1_reg,2,False,50% a 40% de arriba,360640,53.01,90880,fan_out_dev,0.13767803719282584
+fan_out,g1_reg,2,False,50% a 40% de arriba,360640,53.01,90880,fi,0.08712300250397906
+fan_out,g1_reg,3,False,30% de arriba,269760,39.65,111494,n_versions,0.12294348873240679
+fan_out,g1_reg,3,False,30% de arriba,269760,39.65,111494,age_years,-0.017969674617292992
+fan_out,g1_reg,3,False,30% de arriba,269760,39.65,111494,n_maintainers,0.07242860713535637
+fan_out,g1_reg,3,False,30% de arriba,269760,39.65,111494,has_github,-0.03785864993918885
+fan_out,g1_reg,3,False,30% de arriba,269760,39.65,111494,n_keywords,-0.02461095165403853
+fan_out,g1_reg,3,False,30% de arriba,269760,39.65,111494,fan_in_dev,0.04215984975000493
+fan_out,g1_reg,3,False,30% de arriba,269760,39.65,111494,fan_out_dev,0.11653014453432556
+fan_out,g1_reg,3,False,30% de arriba,269760,39.65,111494,fi,0.10049569887089294
+fan_out,g1_reg,5,False,20% de arriba,158266,23.26,84485,n_versions,0.006891692952075859
+fan_out,g1_reg,5,False,20% de arriba,158266,23.26,84485,age_years,-0.06488831050705432
+fan_out,g1_reg,5,False,20% de arriba,158266,23.26,84485,n_maintainers,0.004711267835498833
+fan_out,g1_reg,5,False,20% de arriba,158266,23.26,84485,has_github,-0.05044658604787734
+fan_out,g1_reg,5,False,20% de arriba,158266,23.26,84485,n_keywords,-0.05998471510767768
+fan_out,g1_reg,5,False,20% de arriba,158266,23.26,84485,fan_in_dev,0.013040866960931723
+fan_out,g1_reg,5,False,20% de arriba,158266,23.26,84485,fan_out_dev,0.11243141525719355
+fan_out,g1_reg,5,False,20% de arriba,158266,23.26,84485,fi,0.10679328534201518
+fan_out,g1_reg,9,False,10% de arriba,73781,10.84,10208,n_versions,-0.07801617564284202
+fan_out,g1_reg,9,False,10% de arriba,73781,10.84,10208,age_years,-0.08259703468754327
+fan_out,g1_reg,9,False,10% de arriba,73781,10.84,10208,n_maintainers,-0.04607459355707609
+fan_out,g1_reg,9,False,10% de arriba,73781,10.84,10208,has_github,-0.060403784800418275
+fan_out,g1_reg,9,False,10% de arriba,73781,10.84,10208,n_keywords,-0.04553575794911316
+fan_out,g1_reg,9,False,10% de arriba,73781,10.84,10208,fan_in_dev,-0.005318089628223078
+fan_out,g1_reg,9,False,10% de arriba,73781,10.84,10208,fan_out_dev,0.0881233061324687
+fan_out,g1_reg,9,False,10% de arriba,73781,10.84,10208,fi,0.13514575450953958
+fan_out,g1_reg,10,False,,63573,9.34,37910,n_versions,-0.08256460588768771
+fan_out,g1_reg,10,False,,63573,9.34,37910,age_years,-0.08147766426929431
+fan_out,g1_reg,10,False,,63573,9.34,37910,n_maintainers,-0.0549644446211531
+fan_out,g1_reg,10,False,,63573,9.34,37910,has_github,-0.06071415634476544
+fan_out,g1_reg,10,False,,63573,9.34,37910,n_keywords,-0.04332469895131272
+fan_out,g1_reg,10,False,,63573,9.34,37910,fan_in_dev,0.0008155054297722535
+fan_out,g1_reg,10,False,,63573,9.34,37910,fan_out_dev,0.08560599673762886
+fan_out,g1_reg,10,False,,63573,9.34,37910,fi,0.13933498632682573
+fan_out,g1_reg,18,True,,25663,3.77,5559,n_versions,0.1205313356505334
+fan_out,g1_reg,18,True,,25663,3.77,5559,age_years,0.06847411931691696
+fan_out,g1_reg,18,True,,25663,3.77,5559,n_maintainers,0.049069586124328046
+fan_out,g1_reg,18,True,,25663,3.77,5559,has_github,0.03755524309872979
+fan_out,g1_reg,18,True,,25663,3.77,5559,n_keywords,0.05856452047040216
+fan_out,g1_reg,18,True,,25663,3.77,5559,fan_in_dev,0.06630750800453096
+fan_out,g1_reg,18,True,,25663,3.77,5559,fan_out_dev,-0.05582688817023213
+fan_out,g1_reg,18,True,,25663,3.77,5559,fi,-0.03819154467085295
+fan_out,g1_reg,20,False,,20104,2.95,17613,n_versions,0.07886631168036766
+fan_out,g1_reg,20,False,,20104,2.95,17613,age_years,0.04108639190738756
+fan_out,g1_reg,20,False,,20104,2.95,17613,n_maintainers,0.024182432408714063
+fan_out,g1_reg,20,False,,20104,2.95,17613,has_github,0.08846143649207024
+fan_out,g1_reg,20,False,,20104,2.95,17613,n_keywords,0.0632189276653766
+fan_out,g1_reg,20,False,,20104,2.95,17613,fan_in_dev,0.05083640176988135
+fan_out,g1_reg,20,False,,20104,2.95,17613,fan_out_dev,-0.04930916895190945
+fan_out,g1_reg,20,False,,20104,2.95,17613,fi,-0.005334589069116931
+fan_out,g1_reg,50,False,,2491,0.37,2491,n_versions,-0.21440986569797849
+fan_out,g1_reg,50,False,,2491,0.37,2491,age_years,-0.016718587650125415
+fan_out,g1_reg,50,False,,2491,0.37,2491,n_maintainers,-0.10450692981127074
+fan_out,g1_reg,50,False,,2491,0.37,2491,has_github,0.08144246449287602
+fan_out,g1_reg,50,False,,2491,0.37,2491,n_keywords,0.07504178612909568
+fan_out,g1_reg,50,False,,2491,0.37,2491,fan_in_dev,-0.13754836623689168
+fan_out,g1_reg,50,False,,2491,0.37,2491,fan_out_dev,-0.17398086880320462
+fan_out,g1_reg,50,False,,2491,0.37,2491,fi,0.11614037353468541
+fan_out,g1_clean,0,False,90% a 80% de arriba,668424,100.0,184355,n_versions,0.18923050455330628
+fan_out,g1_clean,0,False,90% a 80% de arriba,668424,100.0,184355,age_years,-0.04201472784008523
+fan_out,g1_clean,0,False,90% a 80% de arriba,668424,100.0,184355,n_maintainers,0.13071442006687842
+fan_out,g1_clean,0,False,90% a 80% de arriba,668424,100.0,184355,has_github,-0.005443912787552795
+fan_out,g1_clean,0,False,90% a 80% de arriba,668424,100.0,184355,n_keywords,-0.06219307194727364
+fan_out,g1_clean,0,False,90% a 80% de arriba,668424,100.0,184355,fan_in_dev,-0.0005976268182907627
+fan_out,g1_clean,0,False,90% a 80% de arriba,668424,100.0,184355,fan_out_dev,0.14976746013345862
+fan_out,g1_clean,0,False,90% a 80% de arriba,668424,100.0,184355,fi,0.05563704411095162
+fan_out,g1_clean,1,False,70% a 60% de arriba,484069,72.42,129878,n_versions,0.16470344763249625
+fan_out,g1_clean,1,False,70% a 60% de arriba,484069,72.42,129878,age_years,-0.014454583552092976
+fan_out,g1_clean,1,False,70% a 60% de arriba,484069,72.42,129878,n_maintainers,0.10603522424552761
+fan_out,g1_clean,1,False,70% a 60% de arriba,484069,72.42,129878,has_github,0.00044852123858605685
+fan_out,g1_clean,1,False,70% a 60% de arriba,484069,72.42,129878,n_keywords,-0.0316906278312079
+fan_out,g1_clean,1,False,70% a 60% de arriba,484069,72.42,129878,fan_in_dev,0.030535339495434265
+fan_out,g1_clean,1,False,70% a 60% de arriba,484069,72.42,129878,fan_out_dev,0.16625354144703458
+fan_out,g1_clean,1,False,70% a 60% de arriba,484069,72.42,129878,fi,0.08109333784131753
+fan_out,g1_clean,2,False,50% a 40% de arriba,354191,52.99,89115,n_versions,0.13042638557328887
+fan_out,g1_clean,2,False,50% a 40% de arriba,354191,52.99,89115,age_years,-0.013966652138280695
+fan_out,g1_clean,2,False,50% a 40% de arriba,354191,52.99,89115,n_maintainers,0.07450674403435209
+fan_out,g1_clean,2,False,50% a 40% de arriba,354191,52.99,89115,has_github,-0.026215791227079843
+fan_out,g1_clean,2,False,50% a 40% de arriba,354191,52.99,89115,n_keywords,-0.03450913320324039
+fan_out,g1_clean,2,False,50% a 40% de arriba,354191,52.99,89115,fan_in_dev,0.035471450221792364
+fan_out,g1_clean,2,False,50% a 40% de arriba,354191,52.99,89115,fan_out_dev,0.13568147929893568
+fan_out,g1_clean,2,False,50% a 40% de arriba,354191,52.99,89115,fi,0.08653509648633269
+fan_out,g1_clean,3,False,30% de arriba,265076,39.66,109444,n_versions,0.12309030661286158
+fan_out,g1_clean,3,False,30% de arriba,265076,39.66,109444,age_years,-0.0196681229227567
+fan_out,g1_clean,3,False,30% de arriba,265076,39.66,109444,n_maintainers,0.07176459004827435
+fan_out,g1_clean,3,False,30% de arriba,265076,39.66,109444,has_github,-0.03913597431872903
+fan_out,g1_clean,3,False,30% de arriba,265076,39.66,109444,n_keywords,-0.02594684169653993
+fan_out,g1_clean,3,False,30% de arriba,265076,39.66,109444,fan_in_dev,0.04161189585282285
+fan_out,g1_clean,3,False,30% de arriba,265076,39.66,109444,fan_out_dev,0.11747871611833946
+fan_out,g1_clean,3,False,30% de arriba,265076,39.66,109444,fi,0.09872269540008585
+fan_out,g1_clean,5,False,20% de arriba,155632,23.28,82985,n_versions,0.005364015333637716
+fan_out,g1_clean,5,False,20% de arriba,155632,23.28,82985,age_years,-0.06842644181744142
+fan_out,g1_clean,5,False,20% de arriba,155632,23.28,82985,n_maintainers,0.003261731286718429
+fan_out,g1_clean,5,False,20% de arriba,155632,23.28,82985,has_github,-0.0519512091937781
+fan_out,g1_clean,5,False,20% de arriba,155632,23.28,82985,n_keywords,-0.05995017313471696
+fan_out,g1_clean,5,False,20% de arriba,155632,23.28,82985,fan_in_dev,0.011398422064994957
+fan_out,g1_clean,5,False,20% de arriba,155632,23.28,82985,fan_out_dev,0.11469404742431574
+fan_out,g1_clean,5,False,20% de arriba,155632,23.28,82985,fi,0.10579648705697045
+fan_out,g1_clean,9,False,10% de arriba,72647,10.87,10075,n_versions,-0.07796279955594904
+fan_out,g1_clean,9,False,10% de arriba,72647,10.87,10075,age_years,-0.08769282254335684
+fan_out,g1_clean,9,False,10% de arriba,72647,10.87,10075,n_maintainers,-0.04609589343748122
+fan_out,g1_clean,9,False,10% de arriba,72647,10.87,10075,has_github,-0.0614105642490556
+fan_out,g1_clean,9,False,10% de arriba,72647,10.87,10075,n_keywords,-0.046885205323881796
+fan_out,g1_clean,9,False,10% de arriba,72647,10.87,10075,fan_in_dev,-0.0057319314271141565
+fan_out,g1_clean,9,False,10% de arriba,72647,10.87,10075,fan_out_dev,0.09065604186423962
+fan_out,g1_clean,9,False,10% de arriba,72647,10.87,10075,fi,0.14082094624333666
+fan_out,g1_clean,10,False,,62572,9.36,37358,n_versions,-0.0822902175425377
+fan_out,g1_clean,10,False,,62572,9.36,37358,age_years,-0.08734233575068884
+fan_out,g1_clean,10,False,,62572,9.36,37358,n_maintainers,-0.05447535976463145
+fan_out,g1_clean,10,False,,62572,9.36,37358,has_github,-0.06160509558759403
+fan_out,g1_clean,10,False,,62572,9.36,37358,n_keywords,-0.0446923419984707
+fan_out,g1_clean,10,False,,62572,9.36,37358,fan_in_dev,0.0009692584075754186
+fan_out,g1_clean,10,False,,62572,9.36,37358,fan_out_dev,0.08749915378381587
+fan_out,g1_clean,10,False,,62572,9.36,37358,fi,0.1464732726123128
+fan_out,g1_clean,18,True,,25214,3.77,5485,n_versions,0.12350918817356685
+fan_out,g1_clean,18,True,,25214,3.77,5485,age_years,0.05852862760720691
+fan_out,g1_clean,18,True,,25214,3.77,5485,n_maintainers,0.05181250176276218
+fan_out,g1_clean,18,True,,25214,3.77,5485,has_github,0.0376345177913354
+fan_out,g1_clean,18,True,,25214,3.77,5485,n_keywords,0.05862374909517691
+fan_out,g1_clean,18,True,,25214,3.77,5485,fan_in_dev,0.07305620145650389
+fan_out,g1_clean,18,True,,25214,3.77,5485,fan_out_dev,-0.06032068886736162
+fan_out,g1_clean,18,True,,25214,3.77,5485,fi,-0.03383227417721195
+fan_out,g1_clean,20,False,,19729,2.95,17383,n_versions,0.08159302329338247
+fan_out,g1_clean,20,False,,19729,2.95,17383,age_years,0.026119093176870885
+fan_out,g1_clean,20,False,,19729,2.95,17383,n_maintainers,0.025649380781264854
+fan_out,g1_clean,20,False,,19729,2.95,17383,has_github,0.08847375395610352
+fan_out,g1_clean,20,False,,19729,2.95,17383,n_keywords,0.06637336476093429
+fan_out,g1_clean,20,False,,19729,2.95,17383,fan_in_dev,0.061911061536035844
+fan_out,g1_clean,20,False,,19729,2.95,17383,fan_out_dev,-0.05530667631293251
+fan_out,g1_clean,20,False,,19729,2.95,17383,fi,0.005929797055742886
+fan_out,g1_clean,50,False,,2346,0.35,2346,n_versions,-0.19461850146364842
+fan_out,g1_clean,50,False,,2346,0.35,2346,age_years,-0.08331492801396422
+fan_out,g1_clean,50,False,,2346,0.35,2346,n_maintainers,-0.08773810805112534
+fan_out,g1_clean,50,False,,2346,0.35,2346,has_github,0.0876247023810469
+fan_out,g1_clean,50,False,,2346,0.35,2346,n_keywords,0.06487945002834258
+fan_out,g1_clean,50,False,,2346,0.35,2346,fan_in_dev,-0.11678875427151754
+fan_out,g1_clean,50,False,,2346,0.35,2346,fan_out_dev,-0.19407052075680695
+fan_out,g1_clean,50,False,,2346,0.35,2346,fi,0.1822846932265185
+fan_out,g2_reg,0,False,90% a 70% de arriba,402326,100.0,136164,n_versions,0.1100518654075907
+fan_out,g2_reg,0,False,90% a 70% de arriba,402326,100.0,136164,age_years,-0.040919976458869606
+fan_out,g2_reg,0,False,90% a 70% de arriba,402326,100.0,136164,n_maintainers,0.053918183443227026
+fan_out,g2_reg,0,False,90% a 70% de arriba,402326,100.0,136164,has_github,-0.011112494878555885
+fan_out,g2_reg,0,False,90% a 70% de arriba,402326,100.0,136164,n_keywords,-0.06137527843985221
+fan_out,g2_reg,0,False,90% a 70% de arriba,402326,100.0,136164,fan_in_dev,-0.004994264759470926
+fan_out,g2_reg,0,False,90% a 70% de arriba,402326,100.0,136164,fan_out_dev,0.1970499402506676
+fan_out,g2_reg,0,False,90% a 70% de arriba,402326,100.0,136164,fi,0.048960724988736166
+fan_out,g2_reg,1,False,60% a 50% de arriba,266162,66.16,77973,n_versions,0.10859228323537597
+fan_out,g2_reg,1,False,60% a 50% de arriba,266162,66.16,77973,age_years,-0.08919331970697227
+fan_out,g2_reg,1,False,60% a 50% de arriba,266162,66.16,77973,n_maintainers,0.05432609975823234
+fan_out,g2_reg,1,False,60% a 50% de arriba,266162,66.16,77973,has_github,-0.00738474468131207
+fan_out,g2_reg,1,False,60% a 50% de arriba,266162,66.16,77973,n_keywords,-0.03519064646111446
+fan_out,g2_reg,1,False,60% a 50% de arriba,266162,66.16,77973,fan_in_dev,0.021686781168295144
+fan_out,g2_reg,1,False,60% a 50% de arriba,266162,66.16,77973,fan_out_dev,0.20932469050247823
+fan_out,g2_reg,1,False,60% a 50% de arriba,266162,66.16,77973,fi,0.09188613357708353
+fan_out,g2_reg,2,False,40% de arriba,188189,46.78,48556,n_versions,0.0818681320652319
+fan_out,g2_reg,2,False,40% de arriba,188189,46.78,48556,age_years,-0.11270127007829524
+fan_out,g2_reg,2,False,40% de arriba,188189,46.78,48556,n_maintainers,0.04334168947546348
+fan_out,g2_reg,2,False,40% de arriba,188189,46.78,48556,has_github,-0.0866164874239934
+fan_out,g2_reg,2,False,40% de arriba,188189,46.78,48556,n_keywords,-0.05158060391942228
+fan_out,g2_reg,2,False,40% de arriba,188189,46.78,48556,fan_in_dev,0.020188159029153087
+fan_out,g2_reg,2,False,40% de arriba,188189,46.78,48556,fan_out_dev,0.15922607880905787
+fan_out,g2_reg,2,False,40% de arriba,188189,46.78,48556,fi,0.10306206619451978
+fan_out,g2_reg,3,False,30% de arriba,139633,34.71,59101,n_versions,0.09736108189892571
+fan_out,g2_reg,3,False,30% de arriba,139633,34.71,59101,age_years,-0.09455612985524033
+fan_out,g2_reg,3,False,30% de arriba,139633,34.71,59101,n_maintainers,0.04901281046884667
+fan_out,g2_reg,3,False,30% de arriba,139633,34.71,59101,has_github,-0.10735689142775034
+fan_out,g2_reg,3,False,30% de arriba,139633,34.71,59101,n_keywords,-0.026589328776696036
+fan_out,g2_reg,3,False,30% de arriba,139633,34.71,59101,fan_in_dev,0.02811190858210119
+fan_out,g2_reg,3,False,30% de arriba,139633,34.71,59101,fan_out_dev,0.11469960453938147
+fan_out,g2_reg,3,False,30% de arriba,139633,34.71,59101,fi,0.13233644260868888
+fan_out,g2_reg,5,False,20% de arriba,80532,20.02,34518,n_versions,-0.07690342220767225
+fan_out,g2_reg,5,False,20% de arriba,80532,20.02,34518,age_years,-0.20990829021289595
+fan_out,g2_reg,5,False,20% de arriba,80532,20.02,34518,n_maintainers,-0.02875185316782508
+fan_out,g2_reg,5,False,20% de arriba,80532,20.02,34518,has_github,-0.12182344041252957
+fan_out,g2_reg,5,False,20% de arriba,80532,20.02,34518,n_keywords,-0.10777910209269635
+fan_out,g2_reg,5,False,20% de arriba,80532,20.02,34518,fan_in_dev,-0.038862028347860025
+fan_out,g2_reg,5,False,20% de arriba,80532,20.02,34518,fan_out_dev,0.09346333966235243
+fan_out,g2_reg,5,False,20% de arriba,80532,20.02,34518,fi,0.1532258123850733
+fan_out,g2_reg,8,False,10% de arriba,46014,11.44,11372,n_versions,-0.1465151576466212
+fan_out,g2_reg,8,False,10% de arriba,46014,11.44,11372,age_years,-0.22760460945484853
+fan_out,g2_reg,8,False,10% de arriba,46014,11.44,11372,n_maintainers,-0.059304843848679234
+fan_out,g2_reg,8,False,10% de arriba,46014,11.44,11372,has_github,-0.12577265858260223
+fan_out,g2_reg,8,False,10% de arriba,46014,11.44,11372,n_keywords,-0.09934984613025426
+fan_out,g2_reg,8,False,10% de arriba,46014,11.44,11372,fan_in_dev,-0.05175742463510711
+fan_out,g2_reg,8,False,10% de arriba,46014,11.44,11372,fan_out_dev,0.04258109496204102
+fan_out,g2_reg,8,False,10% de arriba,46014,11.44,11372,fi,0.19403902712999355
+fan_out,g2_reg,10,False,,34642,8.61,18209,n_versions,-0.1556382515051633
+fan_out,g2_reg,10,False,,34642,8.61,18209,age_years,-0.2027400447112276
+fan_out,g2_reg,10,False,,34642,8.61,18209,n_maintainers,-0.07102433460114889
+fan_out,g2_reg,10,False,,34642,8.61,18209,has_github,-0.12208495617258486
+fan_out,g2_reg,10,False,,34642,8.61,18209,n_keywords,-0.0776360668612198
+fan_out,g2_reg,10,False,,34642,8.61,18209,fan_in_dev,-0.04997278351440268
+fan_out,g2_reg,10,False,,34642,8.61,18209,fan_out_dev,0.0188701670695885
+fan_out,g2_reg,10,False,,34642,8.61,18209,fi,0.18963704727665823
+fan_out,g2_reg,18,True,,16433,4.08,3772,n_versions,0.16152205750509627
+fan_out,g2_reg,18,True,,16433,4.08,3772,age_years,0.14244132113476746
+fan_out,g2_reg,18,True,,16433,4.08,3772,n_maintainers,0.09420443934510812
+fan_out,g2_reg,18,True,,16433,4.08,3772,has_github,0.05353894470835305
+fan_out,g2_reg,18,True,,16433,4.08,3772,n_keywords,0.10728444703917861
+fan_out,g2_reg,18,True,,16433,4.08,3772,fan_in_dev,0.08137868440678546
+fan_out,g2_reg,18,True,,16433,4.08,3772,fan_out_dev,-0.14100922751310566
+fan_out,g2_reg,18,True,,16433,4.08,3772,fi,-0.037445489901259434
+fan_out,g2_reg,20,False,,12661,3.15,12661,n_versions,0.10822309287715845
+fan_out,g2_reg,20,False,,12661,3.15,12661,age_years,0.08792846497540255
+fan_out,g2_reg,20,False,,12661,3.15,12661,n_maintainers,0.05918935498802534
+fan_out,g2_reg,20,False,,12661,3.15,12661,has_github,0.1438275192791499
+fan_out,g2_reg,20,False,,12661,3.15,12661,n_keywords,0.10595989392590423
+fan_out,g2_reg,20,False,,12661,3.15,12661,fan_in_dev,0.06102306690596921
+fan_out,g2_reg,20,False,,12661,3.15,12661,fan_out_dev,-0.14431559760284202
+fan_out,g2_reg,20,False,,12661,3.15,12661,fi,0.017243761274026045
+fan_out,g3_reg,0,False,90% a 70% de arriba,300348,100.0,94867,n_versions,0.1243263743506967
+fan_out,g3_reg,0,False,90% a 70% de arriba,300348,100.0,94867,age_years,-0.10637607769992519
+fan_out,g3_reg,0,False,90% a 70% de arriba,300348,100.0,94867,n_maintainers,0.08850620210948691
+fan_out,g3_reg,0,False,90% a 70% de arriba,300348,100.0,94867,has_github,-0.012718291739780972
+fan_out,g3_reg,0,False,90% a 70% de arriba,300348,100.0,94867,n_keywords,-0.06760105750585912
+fan_out,g3_reg,0,False,90% a 70% de arriba,300348,100.0,94867,fan_in_dev,-0.012183179602045093
+fan_out,g3_reg,0,False,90% a 70% de arriba,300348,100.0,94867,fan_out_dev,0.18924601058607865
+fan_out,g3_reg,0,False,90% a 70% de arriba,300348,100.0,94867,fi,0.055358824655891016
+fan_out,g3_reg,1,False,60% a 50% de arriba,205481,68.41,58659,n_versions,0.11386056812566499
+fan_out,g3_reg,1,False,60% a 50% de arriba,205481,68.41,58659,age_years,-0.1301709656369107
+fan_out,g3_reg,1,False,60% a 50% de arriba,205481,68.41,58659,n_maintainers,0.07375240619845679
+fan_out,g3_reg,1,False,60% a 50% de arriba,205481,68.41,58659,has_github,-0.006885672906528706
+fan_out,g3_reg,1,False,60% a 50% de arriba,205481,68.41,58659,n_keywords,-0.038930719005434954
+fan_out,g3_reg,1,False,60% a 50% de arriba,205481,68.41,58659,fan_in_dev,0.01741287111058998
+fan_out,g3_reg,1,False,60% a 50% de arriba,205481,68.41,58659,fan_out_dev,0.207132295568069
+fan_out,g3_reg,1,False,60% a 50% de arriba,205481,68.41,58659,fi,0.11963129276955592
+fan_out,g3_reg,2,False,40% de arriba,146822,48.88,36895,n_versions,0.07302733381987447
+fan_out,g3_reg,2,False,40% de arriba,146822,48.88,36895,age_years,-0.1532780654367659
+fan_out,g3_reg,2,False,40% de arriba,146822,48.88,36895,n_maintainers,0.05018773656278912
+fan_out,g3_reg,2,False,40% de arriba,146822,48.88,36895,has_github,-0.10103299087305148
+fan_out,g3_reg,2,False,40% de arriba,146822,48.88,36895,n_keywords,-0.05967860913905192
+fan_out,g3_reg,2,False,40% de arriba,146822,48.88,36895,fan_in_dev,0.00924921217143961
+fan_out,g3_reg,2,False,40% de arriba,146822,48.88,36895,fan_out_dev,0.1492047056942906
+fan_out,g3_reg,2,False,40% de arriba,146822,48.88,36895,fi,0.1326618632995067
+fan_out,g3_reg,3,False,30% de arriba,109927,36.6,47122,n_versions,0.08091150763022638
+fan_out,g3_reg,3,False,30% de arriba,109927,36.6,47122,age_years,-0.12305396947173704
+fan_out,g3_reg,3,False,30% de arriba,109927,36.6,47122,n_maintainers,0.04962480860672171
+fan_out,g3_reg,3,False,30% de arriba,109927,36.6,47122,has_github,-0.1260394110562023
+fan_out,g3_reg,3,False,30% de arriba,109927,36.6,47122,n_keywords,-0.024356796060858964
+fan_out,g3_reg,3,False,30% de arriba,109927,36.6,47122,fan_in_dev,0.019535102403930856
+fan_out,g3_reg,3,False,30% de arriba,109927,36.6,47122,fan_out_dev,0.0993588310312945
+fan_out,g3_reg,3,False,30% de arriba,109927,36.6,47122,fi,0.165483108002931
+fan_out,g3_reg,5,False,20% de arriba,62805,20.91,31489,n_versions,-0.12390554974521506
+fan_out,g3_reg,5,False,20% de arriba,62805,20.91,31489,age_years,-0.2758283485345275
+fan_out,g3_reg,5,False,20% de arriba,62805,20.91,31489,n_maintainers,-0.03293461547598517
+fan_out,g3_reg,5,False,20% de arriba,62805,20.91,31489,has_github,-0.13921202995631188
+fan_out,g3_reg,5,False,20% de arriba,62805,20.91,31489,n_keywords,-0.13384020111688638
+fan_out,g3_reg,5,False,20% de arriba,62805,20.91,31489,fan_in_dev,-0.048357765126008256
+fan_out,g3_reg,5,False,20% de arriba,62805,20.91,31489,fan_out_dev,0.07831787735407038
+fan_out,g3_reg,5,False,20% de arriba,62805,20.91,31489,fi,0.1994566256922026
+fan_out,g3_reg,9,False,10% de arriba,31316,10.43,3717,n_versions,-0.2158421145762895
+fan_out,g3_reg,9,False,10% de arriba,31316,10.43,3717,age_years,-0.2802399116433707
+fan_out,g3_reg,9,False,10% de arriba,31316,10.43,3717,n_maintainers,-0.07708605810401231
+fan_out,g3_reg,9,False,10% de arriba,31316,10.43,3717,has_github,-0.1471466874190398
+fan_out,g3_reg,9,False,10% de arriba,31316,10.43,3717,n_keywords,-0.10811622429875932
+fan_out,g3_reg,9,False,10% de arriba,31316,10.43,3717,fan_in_dev,-0.07256514963772598
+fan_out,g3_reg,9,False,10% de arriba,31316,10.43,3717,fan_out_dev,0.0063351272035408746
+fan_out,g3_reg,9,False,10% de arriba,31316,10.43,3717,fi,0.2296325215487051
+fan_out,g3_reg,10,False,,27599,9.19,13772,n_versions,-0.20853859754979068
+fan_out,g3_reg,10,False,,27599,9.19,13772,age_years,-0.2596078868037265
+fan_out,g3_reg,10,False,,27599,9.19,13772,n_maintainers,-0.073442750405555
+fan_out,g3_reg,10,False,,27599,9.19,13772,has_github,-0.14184597087649842
+fan_out,g3_reg,10,False,,27599,9.19,13772,n_keywords,-0.09373337772258997
+fan_out,g3_reg,10,False,,27599,9.19,13772,fan_in_dev,-0.06528000360149014
+fan_out,g3_reg,10,False,,27599,9.19,13772,fan_out_dev,-0.0062714944934235545
+fan_out,g3_reg,10,False,,27599,9.19,13772,fi,0.22237959480058708
+fan_out,g3_reg,18,True,,13827,4.6,3292,n_versions,0.16797416340298368
+fan_out,g3_reg,18,True,,13827,4.6,3292,age_years,0.17297752119923057
+fan_out,g3_reg,18,True,,13827,4.6,3292,n_maintainers,0.07993132970951781
+fan_out,g3_reg,18,True,,13827,4.6,3292,has_github,0.058827915093987236
+fan_out,g3_reg,18,True,,13827,4.6,3292,n_keywords,0.12769581926863727
+fan_out,g3_reg,18,True,,13827,4.6,3292,fan_in_dev,0.08759781359034403
+fan_out,g3_reg,18,True,,13827,4.6,3292,fan_out_dev,-0.19307007894575548
+fan_out,g3_reg,18,True,,13827,4.6,3292,fi,-0.027054556057460225
+fan_out,g3_reg,20,False,,10535,3.51,10535,n_versions,0.11992710147235916
+fan_out,g3_reg,20,False,,10535,3.51,10535,age_years,0.1056833235831509
+fan_out,g3_reg,20,False,,10535,3.51,10535,n_maintainers,0.04937067645421677
+fan_out,g3_reg,20,False,,10535,3.51,10535,has_github,0.17424101339143683
+fan_out,g3_reg,20,False,,10535,3.51,10535,n_keywords,0.12986443753334476
+fan_out,g3_reg,20,False,,10535,3.51,10535,fan_in_dev,0.05816218571299485
+fan_out,g3_reg,20,False,,10535,3.51,10535,fan_out_dev,-0.19971389408914086
+fan_out,g3_reg,20,False,,10535,3.51,10535,fi,0.033488894232398675
+fan_out,g3_clean,0,False,90% a 70% de arriba,295069,100.0,93049,n_versions,0.12355224243874319
+fan_out,g3_clean,0,False,90% a 70% de arriba,295069,100.0,93049,age_years,-0.10651144331484833
+fan_out,g3_clean,0,False,90% a 70% de arriba,295069,100.0,93049,n_maintainers,0.08914712533743462
+fan_out,g3_clean,0,False,90% a 70% de arriba,295069,100.0,93049,has_github,-0.015181242416143693
+fan_out,g3_clean,0,False,90% a 70% de arriba,295069,100.0,93049,n_keywords,-0.07072787422652475
+fan_out,g3_clean,0,False,90% a 70% de arriba,295069,100.0,93049,fan_in_dev,-0.013461842401633483
+fan_out,g3_clean,0,False,90% a 70% de arriba,295069,100.0,93049,fan_out_dev,0.18780291701550003
+fan_out,g3_clean,0,False,90% a 70% de arriba,295069,100.0,93049,fi,0.05467705602368853
+fan_out,g3_clean,1,False,60% a 50% de arriba,202020,68.47,57751,n_versions,0.11430496241655988
+fan_out,g3_clean,1,False,60% a 50% de arriba,202020,68.47,57751,age_years,-0.1307842332644584
+fan_out,g3_clean,1,False,60% a 50% de arriba,202020,68.47,57751,n_maintainers,0.07432722661125588
+fan_out,g3_clean,1,False,60% a 50% de arriba,202020,68.47,57751,has_github,-0.008528842193893936
+fan_out,g3_clean,1,False,60% a 50% de arriba,202020,68.47,57751,n_keywords,-0.040919882683000786
+fan_out,g3_clean,1,False,60% a 50% de arriba,202020,68.47,57751,fan_in_dev,0.016525582083232446
+fan_out,g3_clean,1,False,60% a 50% de arriba,202020,68.47,57751,fan_out_dev,0.20675069214124858
+fan_out,g3_clean,1,False,60% a 50% de arriba,202020,68.47,57751,fi,0.11832260867055693
+fan_out,g3_clean,2,False,40% de arriba,144269,48.89,36305,n_versions,0.0738615891366734
+fan_out,g3_clean,2,False,40% de arriba,144269,48.89,36305,age_years,-0.1550333210854611
+fan_out,g3_clean,2,False,40% de arriba,144269,48.89,36305,n_maintainers,0.05086039720942957
+fan_out,g3_clean,2,False,40% de arriba,144269,48.89,36305,has_github,-0.10231044409971089
+fan_out,g3_clean,2,False,40% de arriba,144269,48.89,36305,n_keywords,-0.0606076786711922
+fan_out,g3_clean,2,False,40% de arriba,144269,48.89,36305,fan_in_dev,0.008332170753282355
+fan_out,g3_clean,2,False,40% de arriba,144269,48.89,36305,fan_out_dev,0.14930942956146406
+fan_out,g3_clean,2,False,40% de arriba,144269,48.89,36305,fi,0.13370581603624068
+fan_out,g3_clean,3,False,30% de arriba,107964,36.59,46359,n_versions,0.08243105557881059
+fan_out,g3_clean,3,False,30% de arriba,107964,36.59,46359,age_years,-0.1258120821596035
+fan_out,g3_clean,3,False,30% de arriba,107964,36.59,46359,n_maintainers,0.05062291300104456
+fan_out,g3_clean,3,False,30% de arriba,107964,36.59,46359,has_github,-0.1279044360493276
+fan_out,g3_clean,3,False,30% de arriba,107964,36.59,46359,n_keywords,-0.02494324232560605
+fan_out,g3_clean,3,False,30% de arriba,107964,36.59,46359,fan_in_dev,0.01856852614173279
+fan_out,g3_clean,3,False,30% de arriba,107964,36.59,46359,fan_out_dev,0.09975557399359027
+fan_out,g3_clean,3,False,30% de arriba,107964,36.59,46359,fi,0.16582708900833934
+fan_out,g3_clean,5,False,20% de arriba,61605,20.88,30828,n_versions,-0.12690194295970067
+fan_out,g3_clean,5,False,20% de arriba,61605,20.88,30828,age_years,-0.28446920048161134
+fan_out,g3_clean,5,False,20% de arriba,61605,20.88,30828,n_maintainers,-0.03367824319217651
+fan_out,g3_clean,5,False,20% de arriba,61605,20.88,30828,has_github,-0.1407539359432605
+fan_out,g3_clean,5,False,20% de arriba,61605,20.88,30828,n_keywords,-0.13253966292665992
+fan_out,g3_clean,5,False,20% de arriba,61605,20.88,30828,fan_in_dev,-0.05206687982631306
+fan_out,g3_clean,5,False,20% de arriba,61605,20.88,30828,fan_out_dev,0.08002777294938099
+fan_out,g3_clean,5,False,20% de arriba,61605,20.88,30828,fi,0.20426216388005072
+fan_out,g3_clean,9,False,10% de arriba,30777,10.43,3666,n_versions,-0.21779974118754405
+fan_out,g3_clean,9,False,10% de arriba,30777,10.43,3666,age_years,-0.2893745519406824
+fan_out,g3_clean,9,False,10% de arriba,30777,10.43,3666,n_maintainers,-0.07765430283007604
+fan_out,g3_clean,9,False,10% de arriba,30777,10.43,3666,has_github,-0.1501091606965973
+fan_out,g3_clean,9,False,10% de arriba,30777,10.43,3666,n_keywords,-0.10948658846059348
+fan_out,g3_clean,9,False,10% de arriba,30777,10.43,3666,fan_in_dev,-0.07451702798986451
+fan_out,g3_clean,9,False,10% de arriba,30777,10.43,3666,fan_out_dev,0.007822492820509857
+fan_out,g3_clean,9,False,10% de arriba,30777,10.43,3666,fi,0.25274623404874336
+fan_out,g3_clean,10,False,,27111,9.19,13559,n_versions,-0.21048463110234927
+fan_out,g3_clean,10,False,,27111,9.19,13559,age_years,-0.2693913984822516
+fan_out,g3_clean,10,False,,27111,9.19,13559,n_maintainers,-0.07400002176120651
+fan_out,g3_clean,10,False,,27111,9.19,13559,has_github,-0.14501491305415462
+fan_out,g3_clean,10,False,,27111,9.19,13559,n_keywords,-0.09541317027203854
+fan_out,g3_clean,10,False,,27111,9.19,13559,fan_in_dev,-0.06636339467443975
+fan_out,g3_clean,10,False,,27111,9.19,13559,fan_out_dev,-0.005964488536196595
+fan_out,g3_clean,10,False,,27111,9.19,13559,fi,0.24884150851302267
+fan_out,g3_clean,18,True,,13552,4.59,3255,n_versions,0.16824044102366342
+fan_out,g3_clean,18,True,,13552,4.59,3255,age_years,0.16179162470992342
+fan_out,g3_clean,18,True,,13552,4.59,3255,n_maintainers,0.0813867571510154
+fan_out,g3_clean,18,True,,13552,4.59,3255,has_github,0.05781249755521155
+fan_out,g3_clean,18,True,,13552,4.59,3255,n_keywords,0.12950408621983442
+fan_out,g3_clean,18,True,,13552,4.59,3255,fan_in_dev,0.0975129420337275
+fan_out,g3_clean,18,True,,13552,4.59,3255,fan_out_dev,-0.2035135991512932
+fan_out,g3_clean,18,True,,13552,4.59,3255,fi,-0.015445899968092008
+fan_out,g3_clean,20,False,,10297,3.49,10297,n_versions,0.11948965837862194
+fan_out,g3_clean,20,False,,10297,3.49,10297,age_years,0.08395251744377348
+fan_out,g3_clean,20,False,,10297,3.49,10297,n_maintainers,0.050501559910539603
+fan_out,g3_clean,20,False,,10297,3.49,10297,has_github,0.17448194142300458
+fan_out,g3_clean,20,False,,10297,3.49,10297,n_keywords,0.13732519553533443
+fan_out,g3_clean,20,False,,10297,3.49,10297,fan_in_dev,0.07873239090804086
+fan_out,g3_clean,20,False,,10297,3.49,10297,fan_out_dev,-0.21613126080395262
+fan_out,g3_clean,20,False,,10297,3.49,10297,fi,0.055691235484406854

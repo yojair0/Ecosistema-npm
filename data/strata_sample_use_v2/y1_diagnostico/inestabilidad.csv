@@ -1,0 +1,9 @@
+metrica,muestra,tipo,n,vacios,con_valor,p10,q1,mediana,q3,p90,pct_exacto,pct_0,pct_1,valor_por_defecto,motivo
+instability_mean,Fan-In > 0,todos,2284,931,1353,0.3333333333333333,0.416578947368421,0.5,0.5822444652908068,0.71667,0.2535107169253511,0.0,0.03399852180339985,False,
+instability_mean,Fan-In > 0,un solo archivo,575,558,17,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,True,sin importaciones internas y aun así tiene valor
+instability_mean,Fan-In > 0,"2 o más, sin importaciones internas",402,373,29,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,True,sin importaciones internas y aun así tiene valor
+instability_mean,Fan-In > 0,"2 o más, con importaciones internas",1307,0,1307,0.3333333333333333,0.4102011033681765,0.5,0.5597796680497925,0.6666666666666666,0.26243305279265494,0.0,0.0,False,
+instability_mean,sin Fan-In y con código,todos,400,175,225,0.2949975,0.4090909090909091,0.5,0.53334,0.6666666666666666,0.3244444444444444,0.0,0.03111111111111111,False,
+instability_mean,sin Fan-In y con código,un solo archivo,92,88,4,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,True,sin importaciones internas y aun así tiene valor
+instability_mean,sin Fan-In y con código,"2 o más, sin importaciones internas",90,87,3,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,True,sin importaciones internas y aun así tiene valor
+instability_mean,sin Fan-In y con código,"2 o más, con importaciones internas",218,0,218,0.2916625,0.40073930522176093,0.5,0.502863497706422,0.6666666666666666,0.3348623853211009,0.0,0.0,False,

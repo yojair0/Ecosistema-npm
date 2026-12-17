@@ -1,0 +1,7 @@
+# Heavy or internal outputs of the extremes study: kept on this PC
+*.parquet
+*.log
+parts/
+run_metadata.json
+internal_accounts.csv
+sections/

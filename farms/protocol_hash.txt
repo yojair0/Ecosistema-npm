@@ -1,0 +1,6 @@
+# SHA-256 of the frozen protocol files (protocol v1.0), computed on the
+# content with line endings normalised to LF (CRLF -> LF).
+# Written 2026-11-14 16:58 by farms/00_freeze_protocol.py, before stage 2.
+# Every stage verifies these hashes at start and refuses to run if they differ.
+fd1e56913f1b411a5e7730151bc3f472fefb41cd817d1a9435ed5fd4080e6cb1  farms/PROTOCOLO.md
+b41ef08b4bb6f20aebc8a79a642a2303a8212d35cd126d27aa666a5591d69ffa  farms/config.toml

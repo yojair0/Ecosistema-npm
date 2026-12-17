@@ -1,0 +1,9 @@
+metrica,muestra,tipo,n,vacios,con_valor,p10,q1,mediana,q3,p90,pct_exacto,pct_0,pct_1,valor_por_defecto,motivo
+centrality_median,Fan-In > 0,todos,2312,0,2312,0.0,0.0,0.0,0.0455,0.1667,0.523356401384083,0.523356401384083,0.00043252595155709344,False,
+centrality_median,Fan-In > 0,un solo archivo,324,0,324,0.0,0.0,0.0,0.0,0.0,0.9783950617283951,0.9783950617283951,0.0,True,"más del 90% vale exactamente 0,00"
+centrality_median,Fan-In > 0,"2 o más, sin importaciones internas",619,0,619,0.0,0.0,0.0,0.0,0.0,0.9838449111470113,0.9838449111470113,0.0,True,"más del 90% vale exactamente 0,00"
+centrality_median,Fan-In > 0,"2 o más, con importaciones internas",1369,0,1369,0.0,0.0021,0.027,0.1154,0.25,0.20745069393718044,0.20745069393718044,0.0007304601899196494,False,
+centrality_median,sin Fan-In y con código,todos,400,1,399,0.0,0.0,0.0,0.0526,0.1429,0.5864661654135338,0.5864661654135338,0.0,False,
+centrality_median,sin Fan-In y con código,un solo archivo,74,0,74,0.0,0.0,0.0,0.0,0.0,0.972972972972973,0.972972972972973,0.0,True,"más del 90% vale exactamente 0,00"
+centrality_median,sin Fan-In y con código,"2 o más, sin importaciones internas",116,0,116,0.0,0.0,0.0,0.0,0.0,0.9482758620689655,0.9482758620689655,0.0,True,"más del 90% vale exactamente 0,00"
+centrality_median,sin Fan-In y con código,"2 o más, con importaciones internas",209,0,209,0.0,0.0001,0.0357,0.0952,0.25,0.24880382775119617,0.24880382775119617,0.0,False,

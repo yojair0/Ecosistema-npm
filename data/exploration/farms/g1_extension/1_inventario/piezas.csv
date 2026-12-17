@@ -1,0 +1,6 @@
+pieza,sirve,detalle
+Etapa 2: marcas (signals.parquet),"sí, tal cual","marcas de todo A; P2 con sus propios umbrales (referencia P2 anterior a 2024). P2 marcados: 1.123 (antes de 2024: 278, 2024: 347, 2025–26: 498)"
+Etapa 4: tablas de P2,"no, no son interpretables","tea.yaml observable en 0 de 373.355 P2; cuenta en ráfaga observable en 184.974, con el umbral de los dependientes; 'cualquiera' trata como observables a los 373.355, así que los P2 sin datos cuentan como 'sin evidencia'"
+Etapa 5: fanin_farmfree.parquet,"sí, tal cual",Fan-In sin marcados de 668.424 de 668.424 paquetes de G1
+Etapa 6: impacto,en parte,"están las correlaciones y curvas de G1 con y sin marcados (g1_con_regla, g1_sin_regla); faltan por año, r(2024) y su límite, r(9), tramos, retención y sensibilidades"
+cuts/checks/check_fanin_cluster.py,"sí, con un envoltorio","acepta --population g1 y --value; escribe en una carpeta fija, usa el Fan-In del registro y no deja run_metadata.json"
