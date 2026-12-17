@@ -25,9 +25,9 @@ import numpy as np
 import pandas as pd
 
 import signals_core as sc
-from common import (FARMS_DIR, Run, atomic_write_text, band_index, band_labels, base_parser, d_es, finish,
-                    input_info, load_config, md_table, n_es, p_es, paths, require_stage, resolve_root, stage_dir,
-                    verify_protocol)
+from common import (FARMS_DIR, Run, atomic_write_text, band_index, band_labels, base_parser, check_fanin_population,
+                    d_es, finish, input_info, load_config, md_table, n_es, p_es, paths, require_stage, resolve_root,
+                    stage_dir, verify_protocol)
 
 CLASSIC = [1, 10, 100, 1000]
 
@@ -85,6 +85,7 @@ def main():
     protocol = verify_protocol()
     cfg = load_config()
     root = resolve_root(args.root)
+    check_fanin_population(root)
     require_stage(root, cfg, "05_fanin")
     base = Path(root) / cfg["out_dir"]
     out = stage_dir(root, cfg, "06_impact")

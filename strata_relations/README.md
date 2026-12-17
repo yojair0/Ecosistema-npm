@@ -21,6 +21,9 @@ de JTMetrics, leídos de una copia de solo lectura de la rama principal
       comparaciones con las lecturas congeladas
       -> data/strata_sample_use/
 
+strata_relations.py (v1) lee además data/fanin_population/fanin_population.parquet del 07 del commit
+3e35e2c, y se detiene si encuentra otro: ver esa sección en farms/README.md.
+
 Las carpetas de la muestra se buscan primero con su nombre nuevo (data/sample_jtmetrics) y
 después con el anterior (data/strata_jtmetrics_sample).
 Pruebas, con datos armados: python -m unittest discover -s strata_relations/tests -v

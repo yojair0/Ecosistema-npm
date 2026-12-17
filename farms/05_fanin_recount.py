@@ -23,9 +23,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from common import (Run, atomic_parquet, atomic_write_text, band_index, band_labels, base_parser, edges_in_a,
-                    finish, input_info, load_config, md_table, n_es, p_es, paths, population_a, require_stage,
-                    resolve_root, stage_dir, verify_protocol)
+from common import (Run, atomic_parquet, atomic_write_text, band_index, band_labels, base_parser,
+                    check_fanin_population, edges_in_a, finish, input_info, load_config, md_table, n_es, p_es, paths,
+                    population_a, require_stage, resolve_root, stage_dir, verify_protocol)
 
 
 def signal_label(r):
@@ -53,6 +53,7 @@ def main():
     protocol = verify_protocol()
     cfg = load_config()
     root = resolve_root(args.root)
+    check_fanin_population(root)
     require_stage(root, cfg, "02_signals")
     require_stage(root, cfg, "04_validation")
     base = Path(root) / cfg["out_dir"]

@@ -21,6 +21,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import pyarrow.parquet as pq
 
 FARMS_DIR = Path(__file__).resolve().parent
 PROTOCOL_FILES = ("PROTOCOLO.md", "config.toml")
@@ -287,6 +288,55 @@ def paths(root):
             "curves": d / "presentation" / "fanin_cutoff_curve" / "curvas.csv"}
 
 
+# The population file these scripts were written for: data/fanin_population/fanin_population.parquet
+# as written by 07_fanin_population.py at commit 3e35e2c (population A with registry Fan-In > 0).
+# The 07 of main (8d2c652 and later) writes another population to the same path.
+FANIN_POP_COMMIT = "3e35e2c"
+FANIN_POP_REAL = {"rows": 680_373,
+                  "sha256": "573192928ad8cda9c4d9f1eeb46ba53a9a544d541e27774070ba22901af2449a"}
+EXIT_WRONG_POPULATION = 2
+_fanin_pop_checked = set()
+
+
+def check_fanin_population(root):
+    """Exit with code 2 unless fanin_population.parquet is the file of the 07 at commit 3e35e2c:
+    every package of population A with registry Fan-In > 0, no more and no less. The expected row
+    count is taken from inclusion_flags (in_A and fan_in > 0), so the check also works with the
+    synthetic test data; in the real data it is 680,373. Reads only the parquet metadata and the
+    fan_in column, once per file and run."""
+    P = paths(root)
+    path = P["fanin_pop"]
+    key = str(path.resolve())
+    if key in _fanin_pop_checked:
+        return
+    flags = pd.read_parquet(P["flags"], columns=["in_A", "fan_in"])
+    expected = int((flags["in_A"] & (flags["fan_in"] > 0)).sum())
+    found = None
+    if not path.exists():
+        found = "the file does not exist"
+    else:
+        pf = pq.ParquetFile(path)
+        rows = pf.metadata.num_rows
+        if "fan_in" not in pf.schema_arrow.names:
+            found = f"{rows:,} rows, without a fan_in column"
+        else:
+            fan_in = pq.read_table(path, columns=["fan_in"]).column("fan_in").to_numpy(zero_copy_only=False)
+            low = int(fan_in.min()) if rows else None
+            if rows != expected or low is None or low < 1:
+                found = f"{rows:,} rows, minimum fan_in {low}"
+    if found:
+        print(f"ERROR: {path} is not the population file these scripts use (found: {found}).\n"
+              f"Expected: the file written by 07_fanin_population.py at commit {FANIN_POP_COMMIT}, with every "
+              f"package of population A whose registry Fan-In is > 0 (fan_in > 0): {expected:,} rows in this "
+              f"data ({FANIN_POP_REAL['rows']:,} rows and sha256 {FANIN_POP_REAL['sha256'][:12]}... in the "
+              f"real data).\nThe 07 of main (8d2c652 and later) writes a different population (external "
+              f"Fan-In > 0) to the same path.\nHow to generate the expected file: farms/README.md, section "
+              f"\"data/fanin_population/fanin_population.parquet\". Nothing was computed or written.",
+              file=sys.stderr)
+        sys.exit(EXIT_WRONG_POPULATION)
+    _fanin_pop_checked.add(key)
+
+
 def pass2_shards(root):
     shards = sorted(glob.glob(str(paths(root)["pass2"] / "*.jsonl")))
     if not shards:
@@ -312,6 +362,7 @@ def population_a(root):
 
 def g3_clean(root):
     """G3 clean: scope_size < 2 and fan_in_clean >= 1 (names, sorted), with created_year."""
+    check_fanin_population(root)
     pop = pd.read_parquet(paths(root)["fanin_pop"], columns=["name", "scope_size", "created_year"])
     clean = pd.read_parquet(paths(root)["fanin_clean"], columns=["name", "fan_in_clean"])
     g = pop.merge(clean, on="name", how="left")

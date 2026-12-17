@@ -27,9 +27,9 @@ import numpy as np
 import pandas as pd
 import pyarrow.parquet as pq
 
-from common import (Run, atomic_parquet, atomic_write_text, base_parser, finish, g3_clean, input_info,
-                    iter_pass2, load_config, md_table, n_es, paths, population_a, resolve_root,
-                    stage_dir, verify_protocol)
+from common import (Run, atomic_parquet, atomic_write_text, base_parser, check_fanin_population, finish, g3_clean,
+                    input_info, iter_pass2, load_config, md_table, n_es, paths, population_a, resolve_root, stage_dir,
+                    verify_protocol)
 
 # Counts of the real data (project notes and protocol section 0).
 REAL_EXPECTED = {"A": 4_080_297, "fanin_population": 680_373, "g1_clean": 668_424,
@@ -50,6 +50,7 @@ def main():
     protocol = verify_protocol()
     cfg = load_config()
     root = resolve_root(args.root)
+    check_fanin_population(root)
     out = stage_dir(root, cfg, "01_inventory")
     P = paths(root)
     expected = json.loads(Path(args.expected_counts).read_text()) if args.expected_counts else REAL_EXPECTED

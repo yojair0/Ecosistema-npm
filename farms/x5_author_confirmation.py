@@ -34,9 +34,9 @@ import pandas as pd
 from scipy.stats import rankdata
 
 import g1_common as G
-from common import (FARMS_DIR, Run, atomic_parquet, atomic_write_text, d_es, edges_in_a, finish, input_info,
-                    load_config, md_table, n_es, p_es, paths, read_run_metadata, require_stage, resolve_root,
-                    verify_protocol)
+from common import (FARMS_DIR, Run, atomic_parquet, atomic_write_text, check_fanin_population, d_es, edges_in_a,
+                    finish, input_info, load_config, md_table, n_es, p_es, paths, read_run_metadata, require_stage,
+                    resolve_root, verify_protocol)
 from x1_s1_accounts import labels  # noqa: F401  (kept for later blocks)
 from x4_author_fanin import (build_pop, cluster_boot, compact, icc_anova, interval, null_dist, pval, rank_corr,
                              spearman)
@@ -1221,6 +1221,8 @@ def main():
     protocol = verify_protocol()
     cfg = load_config()
     root = resolve_root(args.root)
+    if args.bloque != "C":            # blocks B, A2 and A1 read fanin_population
+        check_fanin_population(root)
     for st in ("01_inventory", "02_signals", "03c_npm_user", "04_validation"):
         require_stage(root, cfg, st)
     m3 = read_run_metadata(Path(root) / X3_SUB)

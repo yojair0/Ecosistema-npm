@@ -25,8 +25,8 @@ from urllib.parse import quote
 
 import pandas as pd
 
-from common import (CorruptBody, Run, atomic_parquet, atomic_write_text, base_parser, fetch, g3_clean,
-                    input_info, iter_pass2, load_config, md_table, n_es, p_es, paths, population_a,
+from common import (CorruptBody, Run, atomic_parquet, atomic_write_text, base_parser, check_fanin_population, fetch,
+                    g3_clean, input_info, iter_pass2, load_config, md_table, n_es, p_es, paths, population_a,
                     resolve_root, setup_logger, stage_dir, user_agent, verify_protocol)
 
 REGISTRY = "https://registry.npmjs.org"
@@ -73,6 +73,7 @@ def main():
     cfg = load_config()
     sec = cfg["evidence"]["npm_user"]
     root = resolve_root(args.root)
+    check_fanin_population(root)
     out = stage_dir(root, cfg, "03c_npm_user")
     parts = out / "parts"
     parts.mkdir(exist_ok=True)

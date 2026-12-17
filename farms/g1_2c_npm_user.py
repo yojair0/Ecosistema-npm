@@ -33,9 +33,9 @@ from urllib.parse import quote
 import pandas as pd
 
 import g1_common as G
-from common import (FARMS_DIR, Run, atomic_parquet, atomic_write_text, base_parser, fetch, input_info, iter_pass2,
-                    load_config, md_table, n_es, p_es, paths, population_a, require_stage, resolve_root,
-                    setup_logger, user_agent, verify_protocol)
+from common import (FARMS_DIR, Run, atomic_parquet, atomic_write_text, base_parser, check_fanin_population, fetch,
+                    input_info, iter_pass2, load_config, md_table, n_es, p_es, paths, population_a, require_stage,
+                    resolve_root, setup_logger, user_agent, verify_protocol)
 
 STEP = "2c_npm_user"
 GROUPS = ("p2", "dependientes_g1")
@@ -83,6 +83,7 @@ def main():
     cfg = load_config()
     sec = cfg["evidence"]["npm_user"]
     root = resolve_root(args.root)
+    check_fanin_population(root)
     require_stage(root, cfg, "03c_npm_user")
     out = G.ext_dir(root, cfg, STEP)
     parts = out / "parts"

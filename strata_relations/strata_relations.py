@@ -47,7 +47,8 @@ from scipy.stats import chi2_contingency, kruskal, rankdata
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "farms"))
-from common import Run, atomic_write_text, d_es, finish, input_info, md_table, n_es, p_es  # noqa: E402
+from common import (Run, atomic_write_text, check_fanin_population, d_es, finish, input_info,  # noqa: E402
+                    md_table, n_es, p_es)
 
 STRATA_CONFIG = "6 tramos, con pico"
 SNAPSHOT_DATE = pd.Timestamp("2026-09-18")
@@ -672,6 +673,7 @@ def main():
     root = Path(args.root).resolve() if args.root else HERE.parent
     if not (root / "data" / "07_inclusion_packages").is_dir():
         sys.exit(f"{root}/data/07_inclusion_packages not found")
+    check_fanin_population(root)
     out = root / OUT_SUB
     out.mkdir(parents=True, exist_ok=True)
     partner = load_partner(args.entrada_companera)

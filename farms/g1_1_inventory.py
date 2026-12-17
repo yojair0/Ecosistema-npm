@@ -22,8 +22,9 @@ import numpy as np
 import pandas as pd
 
 import g1_common as G
-from common import (FARMS_DIR, Run, atomic_write_text, base_parser, finish, g3_clean, input_info, load_config,
-                    md_table, n_es, p_es, paths, require_stage, resolve_root, verify_protocol)
+from common import (FARMS_DIR, Run, atomic_write_text, base_parser, check_fanin_population, finish, g3_clean,
+                    input_info, load_config, md_table, n_es, p_es, paths, require_stage, resolve_root,
+                    verify_protocol)
 
 V1_STAGES = ("02_signals", "03a_tea", "03b_osv", "03c_npm_user", "04_validation", "05_fanin", "06_impact")
 CLUSTER_SCRIPT = FARMS_DIR.parent / "cuts" / "checks" / "check_fanin_cluster.py"
@@ -35,6 +36,7 @@ def main():
     protocol = verify_protocol()
     cfg = load_config()
     root = resolve_root(args.root)
+    check_fanin_population(root)
     for st in V1_STAGES:
         require_stage(root, cfg, st)
     base = Path(root) / cfg["out_dir"]

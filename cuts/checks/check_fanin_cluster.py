@@ -47,6 +47,9 @@ import pandas as pd
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import connected_components
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "farms"))
+from common import check_fanin_population  # noqa: E402
+
 
 def repo_root():
     for p in [Path.cwd(), *Path(__file__).resolve().parents]:
@@ -199,6 +202,7 @@ def main():
     parser.add_argument("--value", type=int, default=9, help="exact Fan-In to check")
     parser.add_argument("--population", choices=list(POPULATIONS), default="g3")
     args = parser.parse_args()
+    check_fanin_population(BASE)
     v, popkey = args.value, args.population
     t0 = time.time()
     cols = ["name", "scope_size", "created_year", "fan_in", "fan_out", "n_versions", "has_github"]

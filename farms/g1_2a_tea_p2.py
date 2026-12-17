@@ -28,8 +28,8 @@ from pathlib import Path
 import pandas as pd
 
 import g1_common as G
-from common import (FARMS_DIR, atomic_write_text, load_config, md_table, n_es, paths, read_run_metadata,
-                    resolve_root, sha256_file, verify_protocol)
+from common import (FARMS_DIR, atomic_write_text, check_fanin_population, load_config, md_table, n_es, paths,
+                    read_run_metadata, resolve_root, sha256_file, verify_protocol)
 
 STEP = "2a_tea_p2"
 
@@ -60,6 +60,7 @@ def main():
     verify_protocol()                # 03a's main() checks it again
     cfg = load_config()
     root = resolve_root(root_from_argv())
+    check_fanin_population(root)
     out = G.ext_dir(root, cfg, STEP)
     t = p2_targets(root, cfg)
     ext = {"label": G.LABEL, "wrapper": "farms/g1_2a_tea_p2.py", "wrapper_sha256": sha256_file(__file__),

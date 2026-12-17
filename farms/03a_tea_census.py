@@ -37,8 +37,8 @@ from pathlib import Path
 
 import pandas as pd
 
-from common import (CorruptBody, Run, atomic_parquet, atomic_write_text, base_parser, fetch, g3_clean,
-                    input_info, load_config, md_table, n_es, p_es, paths, resolve_root, setup_logger,
+from common import (CorruptBody, Run, atomic_parquet, atomic_write_text, base_parser, check_fanin_population, fetch,
+                    g3_clean, input_info, load_config, md_table, n_es, p_es, paths, resolve_root, setup_logger,
                     stage_dir, user_agent, verify_protocol)
 
 ADDRESS = re.compile(rb"0x[0-9a-fA-F]{40}")
@@ -119,6 +119,7 @@ def main():
     cfg = load_config()
     sec = cfg["evidence"]["tea"]
     root = resolve_root(args.root)
+    check_fanin_population(root)
     out = stage_dir(root, cfg, "03a_tea")
     parts = out / "parts"
     parts.mkdir(exist_ok=True)

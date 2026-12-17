@@ -45,9 +45,9 @@ import pandas as pd
 
 import g1_common as G
 import signals_core as sc
-from common import (FARMS_DIR, Run, atomic_parquet, atomic_write_text, band_index, band_labels, base_parser, d_es,
-                    edges_in_a, finish, input_info, load_config, md_table, n_es, p_es, paths, require_stage,
-                    resolve_root, verify_protocol)
+from common import (FARMS_DIR, Run, atomic_parquet, atomic_write_text, band_index, band_labels, base_parser,
+                    check_fanin_population, d_es, edges_in_a, finish, input_info, load_config, md_table, n_es, p_es,
+                    paths, require_stage, resolve_root, verify_protocol)
 from x1_s1_accounts import YEAR as X1_YEAR, labels
 
 SHARE_CUT = 0.10       # share of the total Fan-In from the same author (convention fixed before running)
@@ -282,6 +282,7 @@ def main():
     protocol = verify_protocol()
     cfg = load_config()
     root = resolve_root(args.root)
+    check_fanin_population(root)
     for st in ("02_signals", "03c_npm_user", "06_impact"):
         require_stage(root, cfg, st)
     base = Path(root) / cfg["out_dir"]

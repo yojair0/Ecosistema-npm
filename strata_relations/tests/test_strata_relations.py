@@ -61,6 +61,11 @@ def build(root, partner, seed=7):
                 "exploration/farms/02_signals"):
         (d / sub).mkdir(parents=True, exist_ok=True)
     fp.to_parquet(d / "fanin_population" / "fanin_population.parquet", index=False)
+    # inclusion_flags, read by the population check: the packages above (in A, fan_in > 0), plus two of A
+    # with fan_in 0 and one outside A, which must not count (no random draws: the data above is unchanged)
+    pd.DataFrame({"name": names + ["zero0", "zero1", "outside0"], "in_A": [True] * n + [True, True, False],
+                  "fan_in": [int(x) for x in fan_in] + [0, 0, 5]}).to_parquet(
+        d / "07_inclusion_packages" / "inclusion_flags.parquet", index=False)
     pd.DataFrame({"name": names, "fan_in": fan_in, "fan_in_clean": clean}).to_parquet(
         d / "exploration" / "fanin_clean" / "fanin_clean.parquet", index=False)
     g3 = (scope_size < 2) & (clean >= 1)

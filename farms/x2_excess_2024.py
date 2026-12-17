@@ -39,9 +39,9 @@ import pandas as pd
 
 import g1_common as G
 import signals_core as sc
-from common import (Run, atomic_parquet, atomic_write_text, band_index, band_labels, base_parser, d_es, edges_in_a,
-                    finish, input_info, load_config, md_table, n_es, p_es, paths, require_stage, resolve_root,
-                    stage_dir, verify_protocol)
+from common import (Run, atomic_parquet, atomic_write_text, band_index, band_labels, base_parser,
+                    check_fanin_population, d_es, edges_in_a, finish, input_info, load_config, md_table, n_es, p_es,
+                    paths, require_stage, resolve_root, stage_dir, verify_protocol)
 from x1_s1_accounts import BIG_ACCOUNT, SAME_DAY, labels, metrics
 
 FOCUS = 2024
@@ -222,6 +222,7 @@ def main():
     protocol = verify_protocol()
     cfg = load_config()
     root = resolve_root(args.root)
+    check_fanin_population(root)
     for st in ("01_inventory", "02_signals", "03a_tea", "03b_osv", "03c_npm_user", "04_validation", "05_fanin",
                "06_impact"):
         require_stage(root, cfg, st)

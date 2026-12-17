@@ -6,7 +6,7 @@ El protocolo v1 (PROTOCOLO.md y config.toml) está congelado por su huella en pr
 no se editan. Todas las salidas van a data/exploration/farms/ o data/exploration/fanin_explain/.
 
 Antes de empezar se necesitan, sin versionar: data/pasada2/, data/04_profile/,
-data/07_inclusion_packages/, data/fanin_population/ (07_fanin_population.py),
+data/07_inclusion_packages/, data/fanin_population/ (07_fanin_population.py del commit 3e35e2c: ver abajo),
 data/exploration/fanin_clean/fanin_clean.parquet (archive/exploration/check_fanin_clean.py)
 y data/presentation/fanin_cutoff_curve/curvas.csv (presentation/fanin_cutoff_curve.py).
 
@@ -39,3 +39,22 @@ Pruebas, con datos armados: python -m unittest discover -s farms/tests -v
 Los nombres reales de cuentas quedan solo en cuentas_internas.csv, que no se versiona.
 Los run_metadata.json tampoco se versionan, porque guardan rutas del PC; cada reporte.md trae su
 tabla de verificaciones.
+
+## data/fanin_population/fanin_population.parquet
+
+farms/, strata_relations/strata_relations.py (v1) y cuts/checks/check_fanin_cluster.py usan el archivo
+que escribe 07_fanin_population.py en el commit 3e35e2c: los paquetes de A con Fan-In del registro > 0
+(680.373 filas, sha256 573192928ad8…). El 07 de main (desde 8d2c652) escribe en la misma ruta otra población (Fan-In externo
+> 0, 402.326 filas); si los scripts la encuentran, se detienen con código 2 sin calcular ni escribir nada.
+Para generar el archivo correcto sin tocar esta copia, con el 07 de 3e35e2c en un worktree aparte:
+
+    git worktree add --detach ../npm-07-3e35e2c 3e35e2c
+    # copiar a ../npm-07-3e35e2c/data/07_inclusion_packages/ sus dos entradas, que no se versionan:
+    #   data/07_inclusion_packages/population_with_families.parquet
+    #   data/07_inclusion_packages/population_without_families.parquet
+    python ../npm-07-3e35e2c/07_fanin_population.py    # escribe en ../npm-07-3e35e2c/data/fanin_population/
+    # copiar fanin_population.parquet de esa carpeta a data/fanin_population/ y comprobar el sha256
+    git worktree remove --force ../npm-07-3e35e2c
+
+El 07 no modifica ningún archivo versionado del worktree: solo lee esas dos entradas y escribe en su
+propia carpeta data/fanin_population/.

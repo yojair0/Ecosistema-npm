@@ -38,9 +38,9 @@ import pandas as pd
 from scipy.stats import rankdata
 
 import g1_common as G
-from common import (FARMS_DIR, Run, atomic_parquet, atomic_write_text, base_parser, d_es, edges_in_a, finish,
-                    input_info, load_config, md_table, n_es, p_es, paths, read_run_metadata, require_stage,
-                    resolve_root, verify_protocol)
+from common import (FARMS_DIR, Run, atomic_parquet, atomic_write_text, base_parser, check_fanin_population, d_es,
+                    edges_in_a, finish, input_info, load_config, md_table, n_es, p_es, paths, read_run_metadata,
+                    require_stage, resolve_root, verify_protocol)
 from x1_s1_accounts import labels
 
 SEED = 20261119
@@ -291,6 +291,7 @@ def main():
     protocol = verify_protocol()
     cfg = load_config()
     root = resolve_root(args.root)
+    check_fanin_population(root)
     for st in ("01_inventory", "02_signals", "03c_npm_user"):
         require_stage(root, cfg, st)
     x3_dir = Path(root) / X3_SUB
