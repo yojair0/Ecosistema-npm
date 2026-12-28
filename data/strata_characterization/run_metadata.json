@@ -1,0 +1,29 @@
+{
+  "executed_at": "2026-12-18 03:40:55",
+  "edges": [
+    1,
+    4,
+    19,
+    70,
+    207,
+    502
+  ],
+  "inputs": [
+    "data/fanin_population/fanin_population.parquet",
+    "data/sample_jtmetrics/package_metrics.csv",
+    "data/sample_jtmetrics/internal_fan_in.csv",
+    "purpose/data/labels_opus/labels.csv"
+  ],
+  "packages": {
+    "population": 402326,
+    "sample": 2284,
+    "purpose_labels": 2284
+  },
+  "notes": [
+    "External dependencies use every package of the stratum in the population; the other blocks use the JTMetrics sample of the stratum, a simple random sample, so their values are unweighted.",
+    "External Fan-In: packages outside the scope of the package that depend on it. External Fan-Out: packages outside its scope that it depends on.",
+    "Fan-in sums: for each file, class or function of the package, how many others of the same package depend on it, added over the package. Classes and functions only count the packages that have them.",
+    "Medians are the inverse of the empirical distribution function, as in `jtmetrics/sample_analysis.py`.",
+    "Purpose: share of the labeled packages of the stratum in each group; a package can be in several groups."
+  ]
+}

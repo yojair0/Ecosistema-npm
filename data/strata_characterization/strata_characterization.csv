@@ -1,0 +1,23 @@
+block,characteristic,kind,tramo_1,tramo_2,tramo_3,tramo_4,tramo_5,tramo_6
+External dependencies,Packages in the population,count,296427.0,73499.0,18827.0,6830.0,3197.0,3546.0
+External dependencies,Packages in the sample,count,400.0,398.0,392.0,378.0,356.0,360.0
+External dependencies,External Fan-In (median),number,1.0,7.0,31.0,109.0,307.0,1075.0
+External dependencies,External Fan-Out (median),number,1.0,2.0,1.0,1.0,1.0,2.0
+External dependencies,% with external Fan-Out 0,pct,34.20909701208055,31.80451434713397,34.84357571572742,34.5095168374817,37.97309978104473,35.30738860688099
+Internal dependencies between files,"File fan-in, sum (median)",number,1.0,1.0,1.0,1.0,1.0,1.0
+Internal dependencies between files,% with file fan-in 0,pct,41.75,35.427135678391956,43.36734693877551,41.7989417989418,48.03370786516854,47.22222222222222
+Internal dependencies between files,Internal imports per file (median),number,0.3888888888888889,0.5,0.3333333333333333,0.4615384615384615,0.1666666666666666,0.2702702702702703
+Internal dependencies between files,% with import cycles,pct,7.000000000000001,5.527638190954774,4.846938775510204,7.671957671957672,5.8988764044943816,7.777777777777778
+Internal dependencies between classes,Packages with classes,count,127.0,131.0,113.0,112.0,95.0,91.0
+Internal dependencies between classes,"Class fan-in, sum (median)",number,0.0,0.0,1.0,0.0,1.0,1.0
+Internal dependencies between classes,% with class fan-in 0,pct,61.417322834645674,61.06870229007634,49.557522123893804,57.14285714285714,49.473684210526315,40.65934065934066
+Internal dependencies between functions,Packages with functions,count,337.0,334.0,333.0,342.0,327.0,319.0
+Internal dependencies between functions,"Function fan-in, sum (median)",number,4.0,4.0,4.0,7.0,7.0,10.0
+Internal dependencies between functions,% with function fan-in 0,pct,26.409495548961427,26.94610778443114,27.32732732732733,23.099415204678362,19.877675840978593,21.003134796238246
+Internal dependencies between functions,Calls received per function (median),number,0.6,0.546875,0.5,0.7142857142857143,0.7189542483660131,0.7671232876712328
+Size,Files (median),number,4.0,4.0,4.0,4.0,3.0,3.0
+Size,Functions (median),number,8.0,7.0,9.0,12.0,12.0,13.0
+Size,Lines per file (median),number,62.0,67.0,81.0,89.35,93.75,92.5
+Size,% with a single file,pct,22.75,17.839195979899497,27.040816326530614,24.074074074074073,28.370786516853936,31.944444444444443
+Size,% without functions,pct,15.75,16.08040201005025,15.051020408163266,9.523809523809524,8.146067415730338,11.38888888888889
+Size,% using classes,pct,31.75,32.914572864321606,28.8265306122449,29.629629629629626,26.685393258426966,25.27777777777778
