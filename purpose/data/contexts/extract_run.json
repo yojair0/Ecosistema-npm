@@ -1,0 +1,26 @@
+{
+  "executed_at": "2026-12-14 02:35:56",
+  "sample": "data/sample_jtmetrics/sample.csv",
+  "packages": 2284,
+  "statuses": {
+    "ok": 2143,
+    "no_readme": 141
+  },
+  "readme_max_chars": 8000,
+  "package_fields": [
+    "main",
+    "exports",
+    "bin",
+    "browser",
+    "types",
+    "typings",
+    "engines",
+    "os",
+    "cpu"
+  ],
+  "install_scripts": [
+    "preinstall",
+    "install",
+    "postinstall"
+  ]
+}

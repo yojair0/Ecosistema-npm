@@ -1,0 +1,12 @@
+group,packages,n_files,file_fan_in,class_fan_in,function_fan_in
+all,2284,4.0,1.0,0.0,2.0
+ui_graphics,447,6.0,1.0,0.0,11.0
+network_server,215,5.0,2.0,0.0,3.0
+service_client,201,7.0,3.0,0.0,4.0
+data_content,425,3.0,1.0,0.0,2.0
+core_utilities,270,3.0,1.0,0.0,1.0
+system_terminal,177,3.0,1.0,0.0,2.0
+dev_build,250,6.0,3.0,0.0,2.0
+dev_quality,122,5.0,2.0,0.0,1.0
+application,40,6.0,3.0,0.0,0.0
+no_information,185,2.0,0.0,0.0,0.0

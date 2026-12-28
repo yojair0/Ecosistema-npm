@@ -1,0 +1,11 @@
+column,combination,pct
+Fan-In > 0 (weighted),ui_graphics,18.37329868935549
+Fan-In > 0 (weighted),data_content,16.686697470536238
+Fan-In > 0 (weighted),no_information,12.987670567951183
+Fan-In > 0 (weighted),core_utilities,10.842820954893652
+Fan-In > 0 (weighted),network_server,9.866330251044761
+Fan-In > 0 (weighted),service_client,9.39253980912621
+Fan-In > 0 (weighted),dev_build,8.287254501377724
+Fan-In > 0 (weighted),system_terminal,4.993186283621807
+Fan-In > 0 (weighted),dev_quality,3.525371985284109
+Fan-In > 0 (weighted),application,1.2679855100493336
