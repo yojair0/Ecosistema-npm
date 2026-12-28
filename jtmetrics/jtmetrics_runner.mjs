@@ -3,9 +3,11 @@ import fs from 'fs'
 import path from 'path'
 import zlib from 'zlib'
 
-const [codePathArg, ignoreArg, rawOut] = process.argv.slice(2)
+const [codePathArg, ignoreArg, rawOut, metricsDirArg] = process.argv.slice(2)
 const codePath = path.resolve(codePathArg)
 const ignore = ignoreArg && ignoreArg !== '-' ? path.resolve(ignoreArg) : undefined
+// A metrics folder replaces the default JTMetrics metrics
+const metricsDir = metricsDirArg ? path.resolve(metricsDirArg) : undefined
 
 // Metrics that embed AST nodes; the nodes are reduced to their non-AST fields
 const FUNC_METRICS = ['functions-per-file', 'function-coupling']
@@ -41,7 +43,12 @@ function relAll (x) {
 }
 
 // Run JTMetrics
-const res = await calculateMetrics({ codePath, metricsIgnoreFilePath: ignore })
+const res = await calculateMetrics({
+  codePath,
+  metricsIgnoreFilePath: ignore,
+  useDefaultMetrics: !metricsDir,
+  customMetricsPath: metricsDir
+})
 const get = id => obj(res[id] && res[id].result)
 
 // Package summary

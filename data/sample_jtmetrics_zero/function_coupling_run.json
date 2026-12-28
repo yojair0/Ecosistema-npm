@@ -1,0 +1,20 @@
+{
+  "executed_at": "2026-12-15 17:31:25",
+  "metrics_dir": "jtmetrics/function_metrics",
+  "replaced_in_raw": [
+    "function-coupling",
+    "function-dependency-summary"
+  ],
+  "checks": "the measured files must be the same; in files where function-coupling did not fail before, the calls made by each function must not change; the total calls received can only grow",
+  "packages": 400,
+  "statuses": {
+    "ok": 400
+  },
+  "files": 11055,
+  "failed_files_before": 2420,
+  "failed_files_after": 0,
+  "fan_in_calls_before": 7697,
+  "fan_in_calls_after": 86246,
+  "fan_out_changed_files": 0,
+  "not_updated": []
+}

@@ -1,12 +1,12 @@
 # JTMetrics sample analysis
 
-Generated: 2026-12-08 16:28:19
+Generated: 2026-12-14 17:39:11
 
 - Fan-In > 0: 2,284 packages in 6 strata of external Fan-In (lower edges 1, 4, 19, 70, 207, 502); population 402,326 packages
 - Fan-In = 0: 400 packages; population 3,677,971 packages
 - Data: `data/sample_jtmetrics/package_metrics.csv` and `data/sample_jtmetrics_zero/package_metrics.csv`
 - Each stratum and Fan-In = 0 are simple random samples, so their values are unweighted. The Fan-In > 0 (weighted) column weights each package by N_h / n_h, the standard estimator in stratified sampling (Cochran, 1977, ch. 5). All quantiles come from the inverse of the (weighted) empirical distribution function (Francisco & Fuller, 1991).
-- † Calls between functions and between classes have limited coverage; see section 5.
+- † Calls between functions are measured with a fixed copy of the JTMetrics function-coupling metric, and calls between classes have limited coverage; see section 5.
 
 ## 1. Typical package
 
@@ -24,7 +24,7 @@ Median of each metric and share of packages meeting each condition.
 | % of connected files | 50 | 62.5 | 50 | 51.8 | 28.6 | 40.0 | 50.9 | 40 |
 | Mean instability | 0.50 | 0.50 | 0.50 | 0.50 | 0.50 | 0.50 | 0.50 | 0.50 |
 | Degree centrality (package median) | 0.01 | 0.03 | 0.01 | 0.01 | 0 | 0.00 | 0.01 | 0 |
-| Calls received per function (package mean) † | 0.05 | 0.07 | 0.20 | 0.13 | 0.17 | 0.18 | 0.07 | 0 |
+| Calls received per function (package mean) † | 0.60 | 0.55 | 0.50 | 0.71 | 0.72 | 0.77 | 0.60 | 0.59 |
 | Calls received per class (package mean) † | 0 | 0 | 0.05 | 0 | 0 | 0.25 | 0 | 0 |
 | Single file | 22.8% | 17.8% | 27.0% | 24.1% | 28.4% | 31.9% | 22.2% | 23.0% |
 | Has internal imports | 58.2% | 64.6% | 56.6% | 58.2% | 52.0% | 52.8% | 59.2% | 54.5% |
@@ -160,10 +160,10 @@ Boxes go from Q1 to Q3, the line is the median and the whiskers reach the farthe
 
 |  | T1 (1 to 3) | T2 (4 to 18) | T3 (19 to 69) | T4 (70 to 206) | T5 (207 to 501) | T6 (502 or more) | Fan-In > 0 (weighted) | Fan-In = 0 |
 |---|---|---|---|---|---|---|---|---|
-| n | 209 | 220 | 218 | 209 | 188 | 195 | 1,239 | 217 |
-| Median (Q1 to Q3) | 0.05 (0 to 0.50) | 0.07 (0 to 0.64) | 0.20 (0 to 0.63) | 0.13 (0 to 0.67) | 0.17 (0 to 0.50) | 0.18 (0 to 0.55) | 0.07 (0 to 0.53) | 0 (0 to 0.60) |
-| Mean (SD) | 0.33 (0.61) | 0.41 (0.68) | 0.42 (0.65) | 0.45 (0.72) | 0.41 (0.71) | 0.41 (0.66) | 0.36 (0.63) | 0.40 (0.69) |
-| % at 0 | 49.3% | 47.3% | 45.4% | 44.5% | 46.3% | 41.5% | 48.5% | 53.0% |
+| n | 337 | 334 | 333 | 342 | 327 | 319 | 1,992 | 323 |
+| Median (Q1 to Q3) | 0.60 (0 to 1.20) | 0.55 (0 to 1.18) | 0.50 (0 to 1.02) | 0.71 (0.17 to 1.41) | 0.72 (0.22 to 1.25) | 0.77 (0.24 to 1.38) | 0.60 (0 to 1.19) | 0.59 (0 to 1.14) |
+| Mean (SD) | 0.93 (1.30) | 0.96 (1.52) | 0.73 (0.84) | 1.03 (1.31) | 0.97 (1.10) | 1.02 (1.31) | 0.93 (1.33) | 0.83 (1.11) |
+| % at 0 | 26.4% | 26.9% | 27.3% | 23.1% | 19.9% | 21.0% | 26.4% | 30.3% |
 
 ![Calls received per function (package mean) †](figures/metrics/func_fan_in_mean.png)
 
@@ -206,7 +206,7 @@ Reference values: trivial packages are 16.8% of the packages in the npm dependen
 
 Kruskal-Wallis for each metric and chi-square for each condition across the strata, with the Bonferroni correction for the 12 metrics and the 7 conditions (α = 0.05). ε² is the share of the variation explained by the stratum; both effect sizes go from 0 to 1.
 
-2 of 12 metrics and 3 of 7 conditions differ between strata.
+3 of 12 metrics and 3 of 7 conditions differ between strata.
 
 | Variable | Test | Statistic | p (Bonferroni) | Effect | Differs |
 |---|---|---|---|---|---|
@@ -220,7 +220,7 @@ Kruskal-Wallis for each metric and chi-square for each condition across the stra
 | % of connected files | Kruskal-Wallis | 9.86 | 0.951 | 0.004 (epsilon squared) | no |
 | Mean instability | Kruskal-Wallis | 6.28 | 1.000 | 0.005 (epsilon squared) | no |
 | Degree centrality (package median) | Kruskal-Wallis | 12.9 | 0.292 | 0.006 (epsilon squared) | no |
-| Calls received per function (package mean) † | Kruskal-Wallis | 2.33 | 1.000 | 0.002 (epsilon squared) | no |
+| Calls received per function (package mean) † | Kruskal-Wallis | 20.9 | 0.010 | 0.011 (epsilon squared) | yes |
 | Calls received per class (package mean) † | Kruskal-Wallis | 13.1 | 0.270 | 0.020 (epsilon squared) | no |
 | Single file | chi-square | 24.3 | 0.001 | 0.103 (Cramér's V) | yes |
 | Has internal imports | chi-square | 16.1 | 0.046 | 0.084 (Cramér's V) | yes |
@@ -232,9 +232,11 @@ Kruskal-Wallis for each metric and chi-square for each condition across the stra
 
 ## 5. Limitations of the calls between functions and classes
 
-Calls come from the JTMetrics function-coupling and class-coupling metrics (version 1.1.0):
+Calls come from the JTMetrics 1.1.0 function-coupling and class-coupling metrics:
 
-- When a function calls something that is not a named function of the package (a built-in such as `parseInt`, a parameter such as `callback` or `resolve`, or a helper generated by a compiler), JTMetrics fails and stops analyzing that file, so the rest of its calls are lost. Only files without this error are used; coverage is the share of the package's functions or classes inside those files.
+- In version 1.1.0, when a function calls something that is not a named function of the package (a built-in such as `parseInt`, a parameter such as `callback` or `resolve`, or a helper generated by a compiler), the metric fails and stops analyzing that file, so the rest of its calls are lost.
+- Calls between functions were measured again with a copy of function-coupling fixed to skip those calls (`jtmetrics/function_metrics/`). class-coupling has the same kind of failure and is used as it is.
+- Only files without a traverse error in the coupling metric are used; coverage is the share of the package's functions or classes inside those files.
 - Calls are matched by name, not by import: when two files define a function with the same name, the call can be assigned to the wrong one.
 - Only calls by plain name (`foo()`) are counted; method calls such as `obj.foo()` or `this.foo()` are ignored.
 - Calls received from files with errors are missing, so even covered packages can underestimate the calls each function or class receives.
@@ -242,15 +244,13 @@ Calls come from the JTMetrics function-coupling and class-coupling metrics (vers
 |  | T1 (1 to 3) | T2 (4 to 18) | T3 (19 to 69) | T4 (70 to 206) | T5 (207 to 501) | T6 (502 or more) | Fan-In > 0 (weighted) | Fan-In = 0 |
 |---|---|---|---|---|---|---|---|---|
 | Packages with functions | 337 | 334 | 333 | 342 | 327 | 319 | 1,992 | 323 |
-| Median coverage of functions | 11.4% | 17.9% | 17.6% | 12.3% | 8.0% | 11.1% | 12.5% | 24.5% |
-| Fully covered (% of packages) | 23.4% | 25.1% | 21.0% | 19.3% | 21.4% | 20.4% | 23.5% | 26.6% |
-| Not covered (% of packages) | 38.0% | 34.1% | 34.5% | 38.9% | 42.5% | 38.9% | 37.2% | 32.8% |
+| Median coverage of functions | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| Fully covered (% of packages) | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
+| Not covered (% of packages) | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% |
 | Packages with classes | 127 | 131 | 113 | 112 | 95 | 91 | 669 | 144 |
 | Median coverage of classes | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% |
 | Fully covered (% of packages) | 85.0% | 86.3% | 85.0% | 84.8% | 89.5% | 82.4% | 85.3% | 88.9% |
 | Not covered (% of packages) | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% | 0.0% |
-
-Alternatives: patch JTMetrics to skip the calls it cannot resolve, or use a call-graph tool built for JavaScript (for example, Jelly from Aarhus University) and compare.
 
 Other measurement limits: JTMetrics reads only .js, .cjs and .ts files (packages need at least 25% of their code lines in those files and at least one file measured); .min.js files are excluded and .d.ts files are deleted before measuring.
 
