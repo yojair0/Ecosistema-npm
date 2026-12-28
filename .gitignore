@@ -18,3 +18,4 @@ figures/
 node_modules/
 data/fanin_families/
 data/**/raw/
+age_comparison/data/**/raw/

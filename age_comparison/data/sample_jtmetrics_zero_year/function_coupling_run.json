@@ -1,0 +1,26 @@
+{
+  "executed_at": "2026-12-15 17:31:25",
+  "metrics_dir": "jtmetrics/function_metrics",
+  "replaced_in_raw": [
+    "function-coupling",
+    "function-dependency-summary"
+  ],
+  "checks": "the measured files must be the same; in files where function-coupling did not fail before, the calls made by each function must not change; the total calls received can only grow",
+  "packages": 6314,
+  "statuses": {
+    "ok": 6311,
+    "files_differ": 2,
+    "download_error": 1
+  },
+  "files": 124310,
+  "failed_files_before": 26036,
+  "failed_files_after": 0,
+  "fan_in_calls_before": 119896,
+  "fan_in_calls_after": 1607680,
+  "fan_out_changed_files": 0,
+  "not_updated": [
+    "@kerimcet/designlib2",
+    "@unrest/core",
+    "csvn-tool-fn"
+  ]
+}

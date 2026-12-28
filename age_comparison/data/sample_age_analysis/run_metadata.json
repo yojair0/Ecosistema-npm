@@ -1,0 +1,97 @@
+{
+  "executed_at": "2026-12-15 21:16:12",
+  "samples": {
+    "positive": {
+      "packages": 2284,
+      "without_metrics": 0,
+      "population": 402326
+    },
+    "first": {
+      "packages": 400,
+      "without_metrics": 0,
+      "population": 3677971
+    },
+    "by_year": {
+      "packages": 6314,
+      "without_metrics": 0,
+      "population": 3677459
+    }
+  },
+  "groups": [
+    {
+      "column": "Fan-In > 0",
+      "packages": 2284,
+      "effective_packages": 690.7417123034229,
+      "positive_ages_covered_pct": 100.0
+    },
+    {
+      "column": "Fan-In = 0, first sample",
+      "packages": 400,
+      "effective_packages": 400.0000000000003,
+      "positive_ages_covered_pct": 99.18472157047358
+    },
+    {
+      "column": "Fan-In = 0, first sample, same age",
+      "packages": 400,
+      "effective_packages": 171.9589945281007,
+      "positive_ages_covered_pct": 99.18472157047358
+    },
+    {
+      "column": "Fan-In = 0, by year",
+      "packages": 6314,
+      "effective_packages": 3925.060174896927,
+      "positive_ages_covered_pct": 100.0
+    },
+    {
+      "column": "Fan-In = 0, by year, same age",
+      "packages": 6314,
+      "effective_packages": 5509.4465610042735,
+      "positive_ages_covered_pct": 100.0
+    }
+  ],
+  "main_comparison": "Fan-In > 0 against Fan-In = 0, by year, same age",
+  "primary": [
+    "max_lines",
+    "max_functions",
+    "loc",
+    "loc_file_mean",
+    "n_functions"
+  ],
+  "periods": {
+    "2010–2014": [
+      2010,
+      2014
+    ],
+    "2015–2017": [
+      2015,
+      2017
+    ],
+    "2018–2020": [
+      2018,
+      2020
+    ],
+    "2021–2023": [
+      2021,
+      2023
+    ],
+    "2024–2026": [
+      2024,
+      2026
+    ]
+  },
+  "first_year": 2011,
+  "replicates": 2000,
+  "seed": 2028,
+  "alpha": 0.05,
+  "bonferroni_level": 0.99,
+  "outputs": [
+    "age_distribution.csv",
+    "auc.csv",
+    "conditions.csv",
+    "internal_fan_in.csv",
+    "metrics.csv",
+    "periods.csv",
+    "results.md",
+    "figures"
+  ]
+}

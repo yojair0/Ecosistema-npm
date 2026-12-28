@@ -1,0 +1,46 @@
+{
+  "executed_at": "2026-12-09 10:45:33",
+  "input": "data/fanin_population/fanin_population_zero.parquet",
+  "population": "fan_in_external == 0, without the packages tried in data/sample_jtmetrics_zero",
+  "strata_config": "one stratum per creation year; years before 2011 count as 2011",
+  "sampling_limits": "max 1 per scope per stratum",
+  "allocation": "finite population formula per stratum",
+  "K": 2,
+  "p": 0.5,
+  "e": 0.05,
+  "targets": {
+    "2011": 346,
+    "2012": 381,
+    "2013": 393,
+    "2014": 397,
+    "2015": 398,
+    "2016": 399,
+    "2017": 400,
+    "2018": 400,
+    "2019": 400,
+    "2020": 400,
+    "2021": 400,
+    "2022": 400,
+    "2023": 400,
+    "2024": 400,
+    "2025": 400,
+    "2026": 400
+  },
+  "coverage_min": 0.25,
+  "min_files_measured": 1,
+  "ignored_suffixes": [
+    ".min.js"
+  ],
+  "deleted_before_jtmetrics": [
+    ".d.ts",
+    ".d.cts",
+    ".d.mts"
+  ],
+  "seed": 2028,
+  "workers": 4,
+  "jtmetrics_version": "1.1.0",
+  "node_max_old_space_mb": 8192,
+  "wall_seconds": 5679.474288799998,
+  "attempts": 8099,
+  "in_sample": 6314
+}
