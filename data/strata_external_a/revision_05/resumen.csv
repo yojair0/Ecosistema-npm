@@ -1,0 +1,3 @@
+grupo,paquetes_A,en_su_poblacion_positiva,en_su_poblacion_cero,en_su_muestra_positiva,en_su_muestra_sin_fan_in,dependientes,cambio_externo_suma,cambio_externo_mediana,cambio_externo_min,cambio_externo_max,cambian_de_tramo,de_0_a_mayor,de_mayor_a_0,suben_de_tramo,bajan_de_tramo
+sobra,1,1,0,0,0,2,2,2.0,2,2,0,0,0,0,0
+falta,0,0,0,0,0,0,0,,0,0,0,0,0,0,0

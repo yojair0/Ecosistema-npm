@@ -1,0 +1,7 @@
+variante,g3_antes,g3_despues,excluidos
+principal,295069,284251,10818
+two_signals_p99_only,295069,293017,2052
+any_signal_p99,295069,276131,18938
+no_propagation,295069,284688,10381
+reference_before_2023,295069,284152,10917
+single_path_s1_min3,295069,284251,10818

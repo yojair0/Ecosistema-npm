@@ -1,0 +1,114 @@
+tabla,categoria,medida,valor
+resumen,Paquetes de G3 que reciben aristas del mismo autor de A,valor,6953
+resumen,Paquetes de G3 publicados por A (en total),valor,9806
+resumen,Paquetes de A descargados en 3c (con publicador),valor,80662
+resumen,Aristas del mismo autor de A,valor,104685
+resumen,Dependientes distintos que las emiten,valor,51275
+resumen,"De ellos, en G3",valor,4083
+resumen,"De ellos, en G3",parte,0.07962944904924427
+resumen,Fan-In limpio total de los paquetes que las reciben,valor,2300420
+resumen,"De ese Fan-In, del mismo autor",valor,104685
+resumen,"De ese Fan-In, del mismo autor",parte,0.045506907434294606
+resumen,Paquetes usados solo por su autor (solo_mismo_autor = sí),valor,3168
+resumen,Paquetes usados solo por su autor (solo_mismo_autor = sí),parte,0.45563066302315547
+por_anio,2010,paquetes,2
+por_anio,2010,parte,0.00028764562059542645
+por_anio,2011,paquetes,59
+por_anio,2011,parte,0.00848554580756508
+por_anio,2012,paquetes,69
+por_anio,2012,parte,0.009923773910542211
+por_anio,2013,paquetes,121
+por_anio,2013,parte,0.0174025600460233
+por_anio,2014,paquetes,182
+por_anio,2014,parte,0.026175751474183804
+por_anio,2015,paquetes,252
+por_anio,2015,parte,0.03624334819502373
+por_anio,2016,paquetes,247
+por_anio,2016,parte,0.035524234143535165
+por_anio,2017,paquetes,348
+por_anio,2017,parte,0.0500503379836042
+por_anio,2018,paquetes,309
+por_anio,2018,parte,0.044441248381993384
+por_anio,2019,paquetes,301
+por_anio,2019,parte,0.043290665899611676
+por_anio,2020,paquetes,364
+por_anio,2020,parte,0.05235150294836761
+por_anio,2021,paquetes,351
+por_anio,2021,parte,0.050481806414497336
+por_anio,2022,paquetes,388
+por_anio,2022,parte,0.055803250395512725
+por_anio,2023,paquetes,497
+por_anio,2023,parte,0.07147993671796347
+por_anio,2024,paquetes,618
+por_anio,2024,parte,0.08888249676398677
+por_anio,2025,paquetes,854
+por_anio,2025,parte,0.1228246799942471
+por_anio,2026,paquetes,1991
+por_anio,2026,parte,0.28635121530274704
+por_tramo,1,paquetes,2206
+por_tramo,1,parte,0.31727311951675535
+por_tramo,1,fan_in_mediano,1.0
+por_tramo,1,mediana_parte_mismo_autor,1.0
+por_tramo,1,solo_mismo_autor,2206
+por_tramo,2,paquetes,938
+por_tramo,2,parte,0.13490579605925498
+por_tramo,2,fan_in_mediano,2.0
+por_tramo,2,mediana_parte_mismo_autor,1.0
+por_tramo,2,solo_mismo_autor,545
+por_tramo,3–4,paquetes,792
+por_tramo,3–4,parte,0.11390766575578887
+por_tramo,3–4,fan_in_mediano,3.0
+por_tramo,3–4,mediana_parte_mismo_autor,0.6666666666666666
+por_tramo,3–4,solo_mismo_autor,267
+por_tramo,5–9,paquetes,750
+por_tramo,5–9,parte,0.10786710772328491
+por_tramo,5–9,fan_in_mediano,6.0
+por_tramo,5–9,mediana_parte_mismo_autor,0.4
+por_tramo,5–9,solo_mismo_autor,115
+por_tramo,10–19,paquetes,548
+por_tramo,10–19,parte,0.07881490004314684
+por_tramo,10–19,fan_in_mediano,14.0
+por_tramo,10–19,mediana_parte_mismo_autor,0.23076923076923078
+por_tramo,10–19,solo_mismo_autor,26
+por_tramo,20–49,paquetes,529
+por_tramo,20–49,parte,0.0760822666474903
+por_tramo,20–49,fan_in_mediano,29.0
+por_tramo,20–49,mediana_parte_mismo_autor,0.14285714285714285
+por_tramo,20–49,solo_mismo_autor,9
+por_tramo,50–99,paquetes,315
+por_tramo,50–99,parte,0.04530418524377967
+por_tramo,50–99,fan_in_mediano,70.0
+por_tramo,50–99,mediana_parte_mismo_autor,0.08955223880597014
+por_tramo,50–99,solo_mismo_autor,0
+por_tramo,100–999,paquetes,626
+por_tramo,100–999,parte,0.09003307924636847
+por_tramo,100–999,fan_in_mediano,261.0
+por_tramo,100–999,mediana_parte_mismo_autor,0.0541669017660667
+por_tramo,100–999,solo_mismo_autor,0
+por_tramo,1000 o más,paquetes,249
+por_tramo,1000 o más,parte,0.03581187976413059
+por_tramo,1000 o más,fan_in_mediano,2539.0
+por_tramo,1000 o más,mediana_parte_mismo_autor,0.027556644213104716
+por_tramo,1000 o más,solo_mismo_autor,0
+solapamiento,"grupo S1 de x1 (G3 de 2024 con marca directa por S1, una señal)",paquetes_del_grupo,6724
+solapamiento,"grupo S1 de x1 (G3 de 2024 con marca directa por S1, una señal)",paquetes_de_A_en_el_grupo,0
+solapamiento,S1 amplio de x1 (G3 de 2024 con S1 sobre P99),paquetes_del_grupo,7736
+solapamiento,S1 amplio de x1 (G3 de 2024 con S1 sobre P99),paquetes_de_A_en_el_grupo,1
+solapamiento,"grupo S5 de x1 (G3 de 2024 con marca directa por S5, una señal)",paquetes_del_grupo,2108
+solapamiento,"grupo S5 de x1 (G3 de 2024 con marca directa por S5, una señal)",paquetes_de_A_en_el_grupo,0
+solapamiento,marca directa de v1,paquetes_del_grupo,10263
+solapamiento,marca directa de v1,paquetes_de_A_en_el_grupo,1
+solapamiento,"marca directa de v1, camino de una señal",paquetes_del_grupo,8973
+solapamiento,"marca directa de v1, camino de una señal",paquetes_de_A_en_el_grupo,0
+solapamiento,"marca directa de v1, camino de dos señales",paquetes_del_grupo,323
+solapamiento,"marca directa de v1, camino de dos señales",paquetes_de_A_en_el_grupo,1
+solapamiento,"marca directa de v1, los dos caminos",paquetes_del_grupo,967
+solapamiento,"marca directa de v1, los dos caminos",paquetes_de_A_en_el_grupo,0
+solapamiento,marca propagada de v1,paquetes_del_grupo,417
+solapamiento,marca propagada de v1,paquetes_de_A_en_el_grupo,0
+solapamiento,cualquier marca de v1,paquetes_del_grupo,10680
+solapamiento,cualquier marca de v1,paquetes_de_A_en_el_grupo,1
+emisores,,dependientes,51275
+emisores,,marca_directa,0
+emisores,,marca_propagada,0
+correspondencia_x1,,etiqueta_x1,cuenta C

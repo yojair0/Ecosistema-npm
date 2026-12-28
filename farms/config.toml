@@ -1,0 +1,117 @@
+# farms/config.toml -- parameters of protocol v1.0 (farms/PROTOCOLO.md).
+# Frozen by its SHA-256 (LF-normalised) in farms/protocol_hash.txt; every stage
+# refuses to run if the hash does not match. Changing any value requires a
+# protocol v2 (PROTOCOLO.md, section 10, D2).
+# Computed thresholds do not live here: stage 2 writes them once to
+# farms/thresholds.toml.
+
+protocol_version = "1.0"
+snapshot_date = "2026-09-18"
+out_dir = "data/exploration/farms"
+
+[population]
+main = "g3_clean"                    # scope_size < 2 and fan_in_clean >= 1
+secondary = ["g1_clean"]             # fan_in_clean >= 1, with families
+reference_before_year = 2024         # reference cohort: created_year < this
+sensitivity_reference_before_year = 2023
+
+[thresholds]
+# Threshold for percentile p = smallest observed v with share(ref > v) <= 1 - p.
+strict = true                        # marked only if value > threshold
+min_exceedances = 5                  # a band needs >= 5 / (1 - p) reference packages,
+                                     # else it merges with the band below (band 1 with
+                                     # the band above); if all merged still fall short,
+                                     # that percentile is off for that signal and type
+
+[bands]
+edges = [1, 2, 3, 5, 10, 20, 50, 100, 1000]   # lower edges: 1, 2, 3-4, 5-9, ..., 1000+
+
+[signals]
+s1_cycle                = { by_band = false }
+s2_identical_dependents = { by_band = true, min_fan_in = 1 }
+s3_burst_dependents     = { by_band = true, min_fan_in = 1, window_hours = 24 }
+s4_second_order         = { by_band = true, min_fan_in = 1 }
+s5_thread               = { by_band = false, only_fan_in = 1 }
+
+[rule]
+pair_min_signals = 2                 # two-signal path; the one-signal path needs 1
+
+[propagation]                        # E1, one step, never chained
+reference = "dependents_of_g3"
+min_marked_deps = 2
+min_marked_share_exclusive = 0.5     # strictly more than half
+
+[acceptance]
+max_reference_rate = 0.01            # per type: P1, P2, D
+levels = [                           # [two-signal path, one-signal path, E1]
+  [0.99,  0.999,  0.99],             # level 0
+  [0.995, 0.9995, 0.995],            # level 1
+  [0.999, 0.9999, 0.999],            # level 2
+]
+
+[sensitivity]
+variants = ["two_signals_p99_only", "any_signal_p99", "no_propagation",
+            "reference_before_2023", "single_path_s1_min3"]
+single_path_s1_min_size = 3          # used only by "single_path_s1_min3"
+
+[decision]
+lift_min = 5.0                       # D1(b): evidence rate marked / unmarked
+lift_sensitivity = [3.0, 10.0]       # D1(b) also reported with these minimums
+lift_from_year = 2024                # D1(b) is computed on G3 created in this year or later
+
+[decision.h3]                        # r(t) = n(t) / sqrt(n(t-1) * n(t+1)), G3 clean, no rule
+min_count = 1000                     # n(t-1), n(t) and n(t+1) must all reach this
+last_reference_year = 2022
+excluded_years = [2023, 2025]        # their neighbours include 2024
+evaluated_year = 2024
+expected_limit = 1.156               # stage 6 recomputes it and must match (3 decimals)
+expected_min_count_range = [79, 15074]   # any minimum in this range gives the same limit
+
+[decision.h3_backward]               # sensitivity: expected n(2024) = n(2023)^2 / n(2022)
+min_count = 1000                     # n(t-2), n(t-1) and n(t) must all reach this
+last_reference_year = 2023
+expected_limit = 1.181
+expected_min_count_range = [1, 18429]
+
+[decision.h4]                        # r(k) over fan_in_clean in G3 clean, no rule
+fan_in_min = 5
+fan_in_max = 20
+excluded_values = [8, 9, 10]
+evaluated_value = 9
+min_count = 1000                     # n(k-1), n(k) and n(k+1) must all reach this
+expected_limit = 1.010
+expected_min_count_range = [930, 1222]
+
+[decision.h4_low_min]                # sensitivity: same rule, lower minimum count
+min_count = 500
+expected_limit = 1.200
+
+[evidence.tea]
+filenames = ["tea.yaml", "tea.yml"]  # case-insensitive, directly under the top folder
+workers = 8
+max_retries = 6
+backoff_base_s = 2
+backoff_max_s = 120
+timeout_s = 60
+checkpoint_every = 2000
+blind_log = true
+min_free_disk_gb = 5
+max_tea_bytes = 65536                # read at most this much of tea.yaml
+large_unpacked_bytes = 50_000_000    # unpacked > this goes to the final pass
+large_workers = 2                    # threads for the final pass
+
+[evidence.osv]
+url = "https://osv-vulnerabilities.storage.googleapis.com/npm/all.zip"
+fallback_repo = "https://github.com/ossf/malicious-packages"   # if the zip has no MAL-*
+
+[evidence.npm_user]
+workers = 8
+max_retries = 6
+backoff_base_s = 2
+backoff_max_s = 120
+timeout_s = 60
+checkpoint_every = 5000
+burst_window_hours = 24
+store_email = false
+order = ["g3", "dependents"]         # G3 first, then dependents; by type, then name
+allow_partial_for_stage4 = true      # stage 4 reports coverage by type

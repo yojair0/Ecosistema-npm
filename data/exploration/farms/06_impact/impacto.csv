@@ -1,0 +1,141 @@
+variable,poblacion,valor,tabla
+Versiones,g3_sin_regla,0.22737603875074924,correlacion
+Edad,g3_sin_regla,0.15581744453247184,correlacion
+Mantenedores,g3_sin_regla,0.18438192538031217,correlacion
+En GitHub,g3_sin_regla,0.15412105762997702,correlacion
+Palabras clave,g3_sin_regla,0.11305555560129896,correlacion
+Dependientes de desarrollo,g3_sin_regla,0.41199175999061666,correlacion
+Dependencias de desarrollo,g3_sin_regla,0.12658342522395824,correlacion
+Fan-Out,g3_sin_regla,0.05467705602368853,correlacion
+Versiones,g3_con_regla,0.2843979471174798,correlacion
+Edad,g3_con_regla,0.2092010724874328,correlacion
+Mantenedores,g3_con_regla,0.20257621504581433,correlacion
+En GitHub,g3_con_regla,0.18478159244416706,correlacion
+Palabras clave,g3_con_regla,0.13754979587731625,correlacion
+Dependientes de desarrollo,g3_con_regla,0.438631062920118,correlacion
+Dependencias de desarrollo,g3_con_regla,0.11305801476412955,correlacion
+Fan-Out,g3_con_regla,0.0026701257188635297,correlacion
+Versiones,g1_sin_regla,0.22512747482695344,correlacion
+Edad,g1_sin_regla,0.10557732871193957,correlacion
+Mantenedores,g1_sin_regla,0.1369013835296486,correlacion
+En GitHub,g1_sin_regla,0.12178072724564343,correlacion
+Palabras clave,g1_sin_regla,0.0607256831436181,correlacion
+Dependientes de desarrollo,g1_sin_regla,0.32407589021326183,correlacion
+Dependencias de desarrollo,g1_sin_regla,0.06524506338723106,correlacion
+Fan-Out,g1_sin_regla,0.05563704411095162,correlacion
+Versiones,g1_con_regla,0.2516863910326893,correlacion
+Edad,g1_con_regla,0.11754103388891608,correlacion
+Mantenedores,g1_con_regla,0.14688161882506875,correlacion
+En GitHub,g1_con_regla,0.13158036837037915,correlacion
+Palabras clave,g1_con_regla,0.06934758618415784,correlacion
+Dependientes de desarrollo,g1_con_regla,0.3350002201210161,correlacion
+Dependencias de desarrollo,g1_con_regla,0.056663817572078064,correlacion
+Fan-Out,g1_con_regla,0.03014898081779936,correlacion
+configuración: 1,sin_regla,152472.0,tramos
+configuración: 2,sin_regla,44141.0,tramos
+configuración: 3–4,sin_regla,32951.0,tramos
+configuración: 5–9,sin_regla,29889.0,tramos
+configuración: 10–19,sin_regla,13372.0,tramos
+configuración: 20–49,sin_regla,9762.0,tramos
+configuración: 50–99,sin_regla,4429.0,tramos
+configuración: 100–999,sin_regla,6506.0,tramos
+configuración: 1000 o más,sin_regla,1547.0,tramos
+clásicos: 1–9,sin_regla,259453.0,tramos
+clásicos: 10–99,sin_regla,27563.0,tramos
+clásicos: 100–999,sin_regla,6506.0,tramos
+clásicos: 1000 o más,sin_regla,1547.0,tramos
+configuración: 1,con_regla,149865.0,tramos
+configuración: 2,con_regla,43943.0,tramos
+configuración: 3–4,con_regla,32725.0,tramos
+configuración: 5–9,con_regla,24083.0,tramos
+configuración: 10–19,con_regla,12919.0,tramos
+configuración: 20–49,con_regla,9229.0,tramos
+configuración: 50–99,con_regla,4166.0,tramos
+configuración: 100–999,con_regla,5887.0,tramos
+configuración: 1000 o más,con_regla,1434.0,tramos
+clásicos: 1–9,con_regla,250616.0,tramos
+clásicos: 10–99,con_regla,26314.0,tramos
+clásicos: 100–999,con_regla,5887.0,tramos
+clásicos: 1000 o más,con_regla,1434.0,tramos
+2010,sin_regla,78.0,anio
+2011,sin_regla,2352.0,anio
+2012,sin_regla,5147.0,anio
+2013,sin_regla,11088.0,anio
+2014,sin_regla,18904.0,anio
+2015,sin_regla,27294.0,anio
+2016,sin_regla,31054.0,anio
+2017,sin_regla,30196.0,anio
+2018,sin_regla,25890.0,anio
+2019,sin_regla,20828.0,anio
+2020,sin_regla,18429.0,anio
+2021,sin_regla,19262.0,anio
+2022,sin_regla,15074.0,anio
+2023,sin_regla,12583.0,anio
+2024,sin_regla,34720.0,anio
+2025,sin_regla,10187.0,anio
+2026,sin_regla,11983.0,anio
+2010,con_regla,78.0,anio
+2011,con_regla,2351.0,anio
+2012,con_regla,5147.0,anio
+2013,con_regla,11085.0,anio
+2014,con_regla,18880.0,anio
+2015,con_regla,27248.0,anio
+2016,con_regla,30963.0,anio
+2017,con_regla,30112.0,anio
+2018,con_regla,25723.0,anio
+2019,con_regla,20782.0,anio
+2020,con_regla,18316.0,anio
+2021,con_regla,19219.0,anio
+2022,con_regla,15038.0,anio
+2023,con_regla,12562.0,anio
+2024,con_regla,24662.0,anio
+2025,con_regla,10173.0,anio
+2026,con_regla,11912.0,anio
+2010,retencion,1.0,anio
+2011,retencion,0.9995748299319728,anio
+2012,retencion,1.0,anio
+2013,retencion,0.9997294372294372,anio
+2014,retencion,0.9987304274227676,anio
+2015,retencion,0.9983146479079651,anio
+2016,retencion,0.9970696206607844,anio
+2017,retencion,0.9972181745926613,anio
+2018,retencion,0.9935496330629586,anio
+2019,retencion,0.9977914346072595,anio
+2020,retencion,0.9938683596505508,anio
+2021,retencion,0.9977676253763887,anio
+2022,retencion,0.997611781876078,anio
+2023,retencion,0.9983310816180561,anio
+2024,retencion,0.710311059907834,anio
+2025,retencion,0.9986256994208305,anio
+2026,retencion,0.9940749394976216,anio
+H3,limit,1.1556763823605463,hipotesis
+H3,r_before,3.0666517850783537,hipotesis
+H3,r_after,2.181596241056691,hipotesis
+H3,limit_after_rule,1.1580316497607577,hipotesis
+H3 (hacia atrás),limit,1.1812597535195863,hipotesis
+H3 (hacia atrás),r_before,3.3055203427782005,hipotesis
+H3 (hacia atrás),r_after,2.3501782123887933,hipotesis
+H3 (hacia atrás),limit_after_rule,1.1905752704898083,hipotesis
+H4,limit,1.009626120662192,hipotesis
+H4,r_before,2.6294742853270328,hipotesis
+H4,r_after,1.0509108419362998,hipotesis
+H4,limit_after_rule,1.0463839364222693,hipotesis
+H4 (mínimo 500),limit,1.2004479090556082,hipotesis
+H4 (mínimo 500),r_before,2.6294742853270328,hipotesis
+H4 (mínimo 500),r_after,1.0509108419362998,hipotesis
+H4 (mínimo 500),limit_after_rule,1.0736345098756315,hipotesis
+two_signals_p99_only,g3_despues,293017.0,sensibilidad
+any_signal_p99,g3_despues,276131.0,sensibilidad
+no_propagation,g3_despues,284688.0,sensibilidad
+reference_before_2023,g3_despues,284152.0,sensibilidad
+single_path_s1_min3,g3_despues,284251.0,sensibilidad
+two_signals_p99_only,r2024,2.9116300416906107,sensibilidad
+any_signal_p99,r2024,1.9985880929751048,sensibilidad
+no_propagation,r2024,2.2018535413243896,sensibilidad
+reference_before_2023,r2024,2.1814137582686715,sensibilidad
+single_path_s1_min3,r2024,2.181596241056691,sensibilidad
+two_signals_p99_only,r9,2.605372933651984,sensibilidad
+any_signal_p99,r9,1.0677690065695409,sensibilidad
+no_propagation,r9,1.0477129491388968,sensibilidad
+reference_before_2023,r9,1.0514642735612807,sensibilidad
+single_path_s1_min3,r9,1.0509108419362998,sensibilidad

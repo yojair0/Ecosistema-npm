@@ -1,0 +1,183 @@
+group,label,measure,k,n,value,ci_low,ci_high
+A_size,Extremes by size (draw),r1,439.0,999,0.4394394394394394,0.4089525593437313,0.4703902830011676
+A_size,Extremes by size (draw),r1_src,119.0,999,0.11911911911911911,0.10047662189842513,0.14067960144428657
+A_size,Extremes by size (draw),r1_build,369.0,999,0.36936936936936937,0.3399945578975821,0.3997449615405884
+A_size,Extremes by size (draw),r2,138.0,999,0.13813813813813813,0.11812394469270762,0.16092460915325893
+A_size,Extremes by size (draw),r3,25.0,999,0.025025025025025027,0.017007194746482025,0.03668170926433716
+A_size,Extremes by size (draw),with_nm,51.0,999,0.05105105105105105,0.03904019535674281,0.06650137144800408
+A_size,Extremes by size (draw),r4,595.0,999,0.5955955955955956,0.5648522483996361,0.6256065707088292
+A_size,Extremes by size (draw),same_module,565.0,999,0.5655655655655656,0.5346347827310808,0.5959940408459296
+A_size,Extremes by size (draw),bytes_r1_share_of_total,,999,0.02340463307775978,,
+A_size,Extremes by size (draw),bytes_r1_median_per_package,,999,0.0,,
+A_size,Extremes by size (draw),bytes_r2_share_of_total,,999,0.011807534819464614,,
+A_size,Extremes by size (draw),bytes_r2_median_per_package,,999,0.0,,
+A_size,Extremes by size (draw),bytes_r4_share_of_total,,999,0.070602799912291,,
+A_size,Extremes by size (draw),bytes_r4_median_per_package,,999,8.139290192466612e-05,,
+A_files,Extremes by files (draw),r1,559.0,998,0.5601202404809619,0.5291522236037278,0.5906272075063168
+A_files,Extremes by files (draw),r1_src,228.0,998,0.22845691382765532,0.20347982115058302,0.25551641500238176
+A_files,Extremes by files (draw),r1_build,417.0,998,0.41783567134268534,0.3876087377128602,0.4486927064367453
+A_files,Extremes by files (draw),r2,102.0,998,0.10220440881763528,0.08491042196282483,0.12254900885904618
+A_files,Extremes by files (draw),r3,16.0,998,0.01603206412825651,0.009892072979896794,0.02588350658424349
+A_files,Extremes by files (draw),with_nm,43.0,998,0.04308617234468938,0.03214325134689888,0.057533072216761516
+A_files,Extremes by files (draw),r4,768.0,998,0.7695390781563126,0.7424077881172002,0.7946033280261666
+A_files,Extremes by files (draw),same_module,648.0,998,0.6492985971943888,0.619171800659369,0.6782804532639085
+A_files,Extremes by files (draw),bytes_r1_share_of_total,,998,0.035645669669439,,
+A_files,Extremes by files (draw),bytes_r1_median_per_package,,998,0.0004599987161411781,,
+A_files,Extremes by files (draw),bytes_r2_share_of_total,,998,0.0032517317008383373,,
+A_files,Extremes by files (draw),bytes_r2_median_per_package,,998,0.0,,
+A_files,Extremes by files (draw),bytes_r4_share_of_total,,998,0.12964187011983877,,
+A_files,Extremes by files (draw),bytes_r4_median_per_package,,998,0.003645859539888105,,
+A_far_size,"Far extremes by size, in the draw (data)",r1,0.0,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",r1_src,0.0,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",r1_build,0.0,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",r2,0.0,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",r3,0.0,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",with_nm,0.0,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",r4,0.0,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",same_module,0.0,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",bytes_r1_share_of_total,,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",bytes_r1_median_per_package,,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",bytes_r2_share_of_total,,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",bytes_r2_median_per_package,,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",bytes_r4_share_of_total,,0,,,
+A_far_size,"Far extremes by size, in the draw (data)",bytes_r4_median_per_package,,0,,,
+A_far_files,"Far extremes by files, in the draw (data)",r1,43.0,68,0.6323529411764706,0.5135563563911616,0.7369953486476433
+A_far_files,"Far extremes by files, in the draw (data)",r1_src,18.0,68,0.2647058823529412,0.17449740669878908,0.38007733989889125
+A_far_files,"Far extremes by files, in the draw (data)",r1_build,33.0,68,0.4852941176470588,0.3705084547256065,0.6016524669367487
+A_far_files,"Far extremes by files, in the draw (data)",r2,6.0,68,0.08823529411764706,0.04106811531448934,0.17943769123145112
+A_far_files,"Far extremes by files, in the draw (data)",r3,7.0,68,0.10294117647058823,0.05076577178992908,0.19757911309365633
+A_far_files,"Far extremes by files, in the draw (data)",with_nm,9.0,68,0.1323529411764706,0.07122244410229805,0.23280059745657733
+A_far_files,"Far extremes by files, in the draw (data)",r4,57.0,68,0.8382352941176471,0.733099723993876,0.9071990777719586
+A_far_files,"Far extremes by files, in the draw (data)",same_module,47.0,68,0.6911764705882353,0.5736318830649045,0.7882761353244803
+A_far_files,"Far extremes by files, in the draw (data)",bytes_r1_share_of_total,,68,0.032189936314801285,,
+A_far_files,"Far extremes by files, in the draw (data)",bytes_r1_median_per_package,,68,0.014502486044915771,,
+A_far_files,"Far extremes by files, in the draw (data)",bytes_r2_share_of_total,,68,0.004718707120992895,,
+A_far_files,"Far extremes by files, in the draw (data)",bytes_r2_median_per_package,,68,0.0,,
+A_far_files,"Far extremes by files, in the draw (data)",bytes_r4_share_of_total,,68,0.24248457114438624,,
+A_far_files,"Far extremes by files, in the draw (data)",bytes_r4_median_per_package,,68,0.02879447183396711,,
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,r1,17.0,25,0.68,0.48410269273102247,0.8279480969309202
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,r1_src,5.0,25,0.2,0.08860584686802572,0.3913095036954033
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,r1_build,16.0,25,0.64,0.44518497748164865,0.7975211922554178
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,r2,1.0,25,0.04,0.007096233501987265,0.19544063736193734
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,r3,0.0,25,0.0,1.3877787807814457e-17,0.13319225093904846
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,with_nm,0.0,25,0.0,1.3877787807814457e-17,0.13319225093904846
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,r4,18.0,25,0.72,0.5242339480963842,0.8571614614904344
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,same_module,17.0,25,0.68,0.48410269273102247,0.8279480969309202
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,bytes_r1_share_of_total,,25,0.10719954557545903,,
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,bytes_r1_median_per_package,,25,0.0004864010166720475,,
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,bytes_r2_share_of_total,,25,7.590102168900118e-06,,
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,bytes_r2_median_per_package,,25,0.0,,
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,bytes_r4_share_of_total,,25,0.017774147774941733,,
+s_positive_e_loc,Sample with Fan-In > 0: extremes by lines,bytes_r4_median_per_package,,25,0.0009272836041331236,,
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,r1,54.0,70,0.7714285714285715,0.6604966840601509,0.8541193677742756
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,r1_src,23.0,70,0.32857142857142857,0.22998869307186087,0.4449906426116592
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,r1_build,46.0,70,0.6571428571428571,0.5403954969794421,0.7575401119773312
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,r2,4.0,70,0.05714285714285714,0.02244377910071125,0.1379195047483823
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,r3,0.0,70,0.0,0.0,0.05202306241026692
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,with_nm,2.0,70,0.02857142857142857,0.007870611945441225,0.09832256118423902
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,r4,56.0,70,0.8,0.6918335550374695,0.8769526075163705
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,same_module,56.0,70,0.8,0.6918335550374695,0.8769526075163705
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,bytes_r1_share_of_total,,70,0.09290403062789242,,
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,bytes_r1_median_per_package,,70,0.09659865410053009,,
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,bytes_r2_share_of_total,,70,0.00029822356331116943,,
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,bytes_r2_median_per_package,,70,0.0,,
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,bytes_r4_share_of_total,,70,0.043514737036852144,,
+s_positive_e_n_files,Sample with Fan-In > 0: extremes by measured files,bytes_r4_median_per_package,,70,0.0026872001084245556,,
+s_positive_rest,Sample with Fan-In > 0: rest,r1,700.0,2203,0.3177485247389923,0.298637486638909,0.3374940547591251
+s_positive_rest,Sample with Fan-In > 0: rest,r1_src,229.0,2203,0.10394916023604175,0.09188666608221943,0.11739046933442976
+s_positive_rest,Sample with Fan-In > 0: rest,r1_build,505.0,2203,0.2292328642759873,0.21216056436895842,0.24724781531703727
+s_positive_rest,Sample with Fan-In > 0: rest,r2,8.0,2203,0.003631411711302769,0.0018412367687564457,0.007149648707582725
+s_positive_rest,Sample with Fan-In > 0: rest,r3,0.0,2203,0.0,0.0,0.0017407044830247788
+s_positive_rest,Sample with Fan-In > 0: rest,with_nm,3.0,2203,0.0013617793917385383,0.00046323355682706814,0.0039962887986906065
+s_positive_rest,Sample with Fan-In > 0: rest,r4,414.0,2203,0.1879255560599183,0.17216102008160694,0.20477655080543755
+s_positive_rest,Sample with Fan-In > 0: rest,same_module,705.0,2203,0.3200181570585565,0.3008664367957409,0.33979646772311467
+s_positive_rest,Sample with Fan-In > 0: rest,bytes_r1_share_of_total,,2203,0.041394089556218185,,
+s_positive_rest,Sample with Fan-In > 0: rest,bytes_r1_median_per_package,,2203,0.0,,
+s_positive_rest,Sample with Fan-In > 0: rest,bytes_r2_share_of_total,,2203,0.005591850978043691,,
+s_positive_rest,Sample with Fan-In > 0: rest,bytes_r2_median_per_package,,2203,0.0,,
+s_positive_rest,Sample with Fan-In > 0: rest,bytes_r4_share_of_total,,2203,0.05424288252060741,,
+s_positive_rest,Sample with Fan-In > 0: rest,bytes_r4_median_per_package,,2203,0.0,,
+s_zero_e_loc,Sample without Fan-In: extremes by lines,r1,3.0,3,1.0,0.4385029682449546,1.0
+s_zero_e_loc,Sample without Fan-In: extremes by lines,r1_src,1.0,3,0.3333333333333333,0.06149194472039621,0.7923403991979522
+s_zero_e_loc,Sample without Fan-In: extremes by lines,r1_build,3.0,3,1.0,0.4385029682449546,1.0
+s_zero_e_loc,Sample without Fan-In: extremes by lines,r2,1.0,3,0.3333333333333333,0.06149194472039621,0.7923403991979522
+s_zero_e_loc,Sample without Fan-In: extremes by lines,r3,0.0,3,0.0,5.551115123125783e-17,0.5614970317550454
+s_zero_e_loc,Sample without Fan-In: extremes by lines,with_nm,0.0,3,0.0,5.551115123125783e-17,0.5614970317550454
+s_zero_e_loc,Sample without Fan-In: extremes by lines,r4,2.0,3,0.6666666666666666,0.2076596008020477,0.9385080552796037
+s_zero_e_loc,Sample without Fan-In: extremes by lines,same_module,3.0,3,1.0,0.4385029682449546,1.0
+s_zero_e_loc,Sample without Fan-In: extremes by lines,bytes_r1_share_of_total,,3,0.055426352903523254,,
+s_zero_e_loc,Sample without Fan-In: extremes by lines,bytes_r1_median_per_package,,3,0.0001367047901807625,,
+s_zero_e_loc,Sample without Fan-In: extremes by lines,bytes_r2_share_of_total,,3,0.004447703918621814,,
+s_zero_e_loc,Sample without Fan-In: extremes by lines,bytes_r2_median_per_package,,3,0.0,,
+s_zero_e_loc,Sample without Fan-In: extremes by lines,bytes_r4_share_of_total,,3,0.04327779563215224,,
+s_zero_e_loc,Sample without Fan-In: extremes by lines,bytes_r4_median_per_package,,3,0.020667348612268075,,
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,r1,11.0,12,0.9166666666666666,0.646120088858883,0.9851349055950829
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,r1_src,4.0,12,0.3333333333333333,0.13812009109121315,0.6093779111272004
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,r1_build,8.0,12,0.6666666666666666,0.39062208887279953,0.8618799089087867
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,r2,1.0,12,0.08333333333333333,0.014865094404917095,0.35387991114111694
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,r3,0.0,12,0.0,2.7755575615628914e-17,0.24249400665524085
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,with_nm,0.0,12,0.0,2.7755575615628914e-17,0.24249400665524085
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,r4,9.0,12,0.75,0.46769466506643426,0.9110583316059453
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,same_module,11.0,12,0.9166666666666666,0.646120088858883,0.9851349055950829
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,bytes_r1_share_of_total,,12,0.017491064294029954,,
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,bytes_r1_median_per_package,,12,0.010644973533896103,,
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,bytes_r2_share_of_total,,12,0.0032768751383945713,,
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,bytes_r2_median_per_package,,12,0.0,,
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,bytes_r4_share_of_total,,12,0.05170022031920243,,
+s_zero_e_n_files,Sample without Fan-In: extremes by measured files,bytes_r4_median_per_package,,12,0.014208617828422384,,
+s_zero_rest,Sample without Fan-In: rest,r1,120.0,387,0.31007751937984496,0.2660516119311552,0.3578368045036043
+s_zero_rest,Sample without Fan-In: rest,r1_src,33.0,387,0.08527131782945736,0.0613608709275961,0.1173342425115726
+s_zero_rest,Sample without Fan-In: rest,r1_build,91.0,387,0.2351421188630491,0.19562087517077784,0.2798697735987847
+s_zero_rest,Sample without Fan-In: rest,r2,3.0,387,0.007751937984496124,0.0026397905987199256,0.02254039077300369
+s_zero_rest,Sample without Fan-In: rest,r3,0.0,387,0.0,0.0,0.009828688164979105
+s_zero_rest,Sample without Fan-In: rest,with_nm,2.0,387,0.00516795865633075,0.0014183866110557448,0.0186446303584197
+s_zero_rest,Sample without Fan-In: rest,r4,69.0,387,0.17829457364341086,0.1433782292421758,0.21953480267792708
+s_zero_rest,Sample without Fan-In: rest,same_module,123.0,387,0.3178294573643411,0.27342253033448816,0.36581737930701574
+s_zero_rest,Sample without Fan-In: rest,bytes_r1_share_of_total,,387,0.02602074326890824,,
+s_zero_rest,Sample without Fan-In: rest,bytes_r1_median_per_package,,387,0.0,,
+s_zero_rest,Sample without Fan-In: rest,bytes_r2_share_of_total,,387,0.00121212513088487,,
+s_zero_rest,Sample without Fan-In: rest,bytes_r2_median_per_package,,387,0.0,,
+s_zero_rest,Sample without Fan-In: rest,bytes_r4_share_of_total,,387,0.007203192848845229,,
+s_zero_rest,Sample without Fan-In: rest,bytes_r4_median_per_package,,387,0.0,,
+C_neighbors_size,Control: size neighbors,r1,254.0,498,0.5100401606425703,0.46622641361513234,0.5537001983142598
+C_neighbors_size,Control: size neighbors,r1_src,63.0,498,0.12650602409638553,0.10014108471288444,0.1585889515137278
+C_neighbors_size,Control: size neighbors,r1_build,216.0,498,0.43373493975903615,0.3908794497999306,0.4776049114660813
+C_neighbors_size,Control: size neighbors,r2,5.0,498,0.010040160642570281,0.004295967404483233,0.023285370441180134
+C_neighbors_size,Control: size neighbors,r3,0.0,498,0.0,4.336808689942018e-19,0.007654725916271223
+C_neighbors_size,Control: size neighbors,with_nm,4.0,498,0.008032128514056224,0.0031278437609723285,0.02046817169881261
+C_neighbors_size,Control: size neighbors,r4,203.0,498,0.40763052208835343,0.365339092434023,0.45133607781556934
+C_neighbors_size,Control: size neighbors,same_module,257.0,498,0.5160642570281124,0.4722180552304922,0.5596645238565352
+C_neighbors_size,Control: size neighbors,bytes_r1_share_of_total,,498,0.055701183765070925,,
+C_neighbors_size,Control: size neighbors,bytes_r1_median_per_package,,498,0.0,,
+C_neighbors_size,Control: size neighbors,bytes_r2_share_of_total,,498,0.0030299835307919746,,
+C_neighbors_size,Control: size neighbors,bytes_r2_median_per_package,,498,0.0,,
+C_neighbors_size,Control: size neighbors,bytes_r4_share_of_total,,498,0.020043886689189896,,
+C_neighbors_size,Control: size neighbors,bytes_r4_median_per_package,,498,0.0,,
+C_neighbors_files,Control: file neighbors,r1,235.0,500,0.47,0.4266480518519465,0.5138094085757468
+C_neighbors_files,Control: file neighbors,r1_src,109.0,500,0.218,0.18403372643598842,0.25626640158432706
+C_neighbors_files,Control: file neighbors,r1_build,149.0,500,0.298,0.2595732118784324,0.3395070216680347
+C_neighbors_files,Control: file neighbors,r2,2.0,500,0.004,0.0010976305226827934,0.014465715215177033
+C_neighbors_files,Control: file neighbors,r3,0.0,500,0.0,4.336808689942018e-19,0.007624340461552241
+C_neighbors_files,Control: file neighbors,with_nm,10.0,500,0.02,0.010899183596210813,0.036420183246879345
+C_neighbors_files,Control: file neighbors,r4,252.0,500,0.504,0.460312154390353,0.5476268508859545
+C_neighbors_files,Control: file neighbors,same_module,236.0,500,0.472,0.42862273473006285,0.5158042283357841
+C_neighbors_files,Control: file neighbors,bytes_r1_share_of_total,,500,0.042438695772419995,,
+C_neighbors_files,Control: file neighbors,bytes_r1_median_per_package,,500,0.0,,
+C_neighbors_files,Control: file neighbors,bytes_r2_share_of_total,,500,0.00012994377431966957,,
+C_neighbors_files,Control: file neighbors,bytes_r2_median_per_package,,500,0.0,,
+C_neighbors_files,Control: file neighbors,bytes_r4_share_of_total,,500,0.019374770082866134,,
+C_neighbors_files,Control: file neighbors,bytes_r4_median_per_package,,500,1.4134581213040614e-05,,
+C_rest,Control: rest,r1,142.0,499,0.2845691382765531,0.24674301483552158,0.32568683113573943
+C_rest,Control: rest,r1_src,51.0,499,0.10220440881763528,0.07859330570629272,0.1318934331336637
+C_rest,Control: rest,r1_build,98.0,499,0.1963927855711423,0.1639118154849532,0.23351257209314957
+C_rest,Control: rest,r2,1.0,499,0.002004008016032064,0.00035384425808273733,0.011263055498739231
+C_rest,Control: rest,r3,0.0,499,0.0,0.0,0.007639502975159281
+C_rest,Control: rest,with_nm,0.0,499,0.0,0.0,0.007639502975159281
+C_rest,Control: rest,r4,86.0,499,0.17234468937875752,0.14174223060842975,0.20795339558972079
+C_rest,Control: rest,same_module,143.0,499,0.2865731462925852,0.24864926604624782,0.32775797670667584
+C_rest,Control: rest,bytes_r1_share_of_total,,499,0.10157381016190878,,
+C_rest,Control: rest,bytes_r1_median_per_package,,499,0.0,,
+C_rest,Control: rest,bytes_r2_share_of_total,,499,0.0002591432762708728,,
+C_rest,Control: rest,bytes_r2_median_per_package,,499,0.0,,
+C_rest,Control: rest,bytes_r4_share_of_total,,499,0.019816987800647654,,
+C_rest,Control: rest,bytes_r4_median_per_package,,499,0.0,,

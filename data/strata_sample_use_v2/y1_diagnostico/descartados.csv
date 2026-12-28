@@ -1,0 +1,5 @@
+muestra,intentos,paquetes,mal_id,creados_2024,motivos
+Fan-In > 0,descartados,294,4,191,low_coverage 168; no_code 118; no_files_measured 3; timeout 2; jtmetrics_error 2; download_error 1
+Fan-In > 0,aceptados (en la muestra),2284,9,211,
+sin Fan-In y con código,descartados,63,0,21,no_code 39; low_coverage 23; download_error 1
+sin Fan-In y con código,aceptados (en la muestra),400,5,61,

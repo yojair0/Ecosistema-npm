@@ -1,0 +1,4239 @@
+# Thresholds of protocol v1, computed by farms/02_signals.py from the reference cohorts.
+# Written once; a rerun must reproduce this file exactly.
+protocol_sha256 = "fd1e56913f1b411a5e7730151bc3f472fefb41cd817d1a9435ed5fd4080e6cb1"
+config_sha256 = "b41ef08b4bb6f20aebc8a79a642a2303a8212d35cd126d27aa666a5591d69ffa"
+chosen_level = 0
+rule_accepted = true
+
+[[level]]
+level = 0
+p_pair = 0.99
+p_single = 0.999
+p_e1 = 0.99
+accepted = true
+e1_threshold = 0.0
+e1_off = false
+e1_n_ref = 1347139
+rate_P1 = 0.0025988857120065162
+marked_P1 = 619
+n_ref_P1 = 238179
+rate_P2 = 0.0014000523760601116
+marked_P2 = 278
+n_ref_P2 = 198564
+rate_D = 0.0005203620413335223
+marked_D = 701
+n_ref_D = 1347139
+
+[[level]]
+level = 1
+p_pair = 0.995
+p_single = 0.9995
+p_e1 = 0.995
+accepted = true
+e1_threshold = 0.0
+e1_off = false
+e1_n_ref = 1347139
+rate_P1 = 0.0011671893827751396
+marked_P1 = 278
+n_ref_P1 = 238179
+rate_P2 = 0.0006547007513950162
+marked_P2 = 130
+n_ref_P2 = 198564
+rate_D = 0.00025684060813323646
+marked_D = 346
+n_ref_D = 1347139
+
+[[level]]
+level = 2
+p_pair = 0.999
+p_single = 0.9999
+p_e1 = 0.999
+accepted = true
+e1_threshold = 0.0
+e1_off = false
+e1_n_ref = 1347139
+rate_P1 = 6.297784439434208e-05
+marked_P1 = 15
+n_ref_P1 = 238179
+rate_P2 = 1.5108478878346528e-05
+marked_P2 = 3
+n_ref_P2 = 198564
+rate_D = 8.16545285972717e-06
+marked_D = 11
+n_ref_D = 1347139
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s1"
+band = -1
+p = 0.99
+n_ref = 238179
+merged = [0, 8]
+threshold = 2.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 0
+p = 0.99
+n_ref = 120871
+merged = [0, 0]
+threshold = 67.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 1
+p = 0.99
+n_ref = 37012
+merged = [1, 1]
+threshold = 13.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 2
+p = 0.99
+n_ref = 28066
+merged = [2, 2]
+threshold = 7.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 3
+p = 0.99
+n_ref = 21439
+merged = [3, 3]
+threshold = 4.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 4
+p = 0.99
+n_ref = 11837
+merged = [4, 4]
+threshold = 2.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 5
+p = 0.99
+n_ref = 8525
+merged = [5, 5]
+threshold = 1.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 6
+p = 0.99
+n_ref = 3687
+merged = [6, 6]
+threshold = 1.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 7
+p = 0.99
+n_ref = 5440
+merged = [7, 7]
+threshold = 1.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 8
+p = 0.99
+n_ref = 1302
+merged = [8, 8]
+threshold = 1.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 0
+p = 0.99
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 1
+p = 0.99
+n_ref = 37012
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 2
+p = 0.99
+n_ref = 28066
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 3
+p = 0.99
+n_ref = 21439
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 4
+p = 0.99
+n_ref = 11837
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 5
+p = 0.99
+n_ref = 8525
+merged = [5, 5]
+threshold = 0.9310344827586207
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 6
+p = 0.99
+n_ref = 3687
+merged = [6, 6]
+threshold = 0.515625
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 7
+p = 0.99
+n_ref = 5440
+merged = [7, 7]
+threshold = 0.6456692913385826
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 8
+p = 0.99
+n_ref = 1302
+merged = [8, 8]
+threshold = 0.16450648055832504
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 0
+p = 0.99
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 1
+p = 0.99
+n_ref = 37012
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 2
+p = 0.99
+n_ref = 28066
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 3
+p = 0.99
+n_ref = 21439
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 4
+p = 0.99
+n_ref = 11837
+merged = [4, 4]
+threshold = 0.9285714285714286
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 5
+p = 0.99
+n_ref = 8525
+merged = [5, 5]
+threshold = 0.9130434782608695
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 6
+p = 0.99
+n_ref = 3687
+merged = [6, 6]
+threshold = 0.851063829787234
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 7
+p = 0.99
+n_ref = 5440
+merged = [7, 7]
+threshold = 0.556910569105691
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 8
+p = 0.99
+n_ref = 1302
+merged = [8, 8]
+threshold = 0.3680511182108626
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P1"
+signal = "s5"
+band = -1
+p = 0.99
+n_ref = 120871
+merged = [0, 8]
+threshold = 2.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s1"
+band = -1
+p = 0.99
+n_ref = 198564
+merged = [0, 8]
+threshold = 2.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 0
+p = 0.99
+n_ref = 96758
+merged = [0, 0]
+threshold = 206.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 1
+p = 0.99
+n_ref = 35819
+merged = [1, 1]
+threshold = 51.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 2
+p = 0.99
+n_ref = 26919
+merged = [2, 2]
+threshold = 14.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 3
+p = 0.99
+n_ref = 19426
+merged = [3, 3]
+threshold = 6.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 4
+p = 0.99
+n_ref = 9695
+merged = [4, 4]
+threshold = 5.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 5
+p = 0.99
+n_ref = 5797
+merged = [5, 5]
+threshold = 1.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 6
+p = 0.99
+n_ref = 1946
+merged = [6, 6]
+threshold = 1.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 7
+p = 0.99
+n_ref = 1960
+merged = [7, 7]
+threshold = 17.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 8
+p = 0.99
+n_ref = 2204
+merged = [7, 8]
+threshold = 17.0
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 0
+p = 0.99
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 1
+p = 0.99
+n_ref = 35819
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 2
+p = 0.99
+n_ref = 26919
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 3
+p = 0.99
+n_ref = 19426
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 4
+p = 0.99
+n_ref = 9695
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 5
+p = 0.99
+n_ref = 5797
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 6
+p = 0.99
+n_ref = 1946
+merged = [6, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 7
+p = 0.99
+n_ref = 1960
+merged = [7, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 8
+p = 0.99
+n_ref = 2204
+merged = [7, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 0
+p = 0.99
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 1
+p = 0.99
+n_ref = 35819
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 2
+p = 0.99
+n_ref = 26919
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 3
+p = 0.99
+n_ref = 19426
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 4
+p = 0.99
+n_ref = 9695
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 5
+p = 0.99
+n_ref = 5797
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 6
+p = 0.99
+n_ref = 1946
+merged = [6, 6]
+threshold = 0.979381443298969
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 7
+p = 0.99
+n_ref = 1960
+merged = [7, 7]
+threshold = 0.9565217391304348
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 8
+p = 0.99
+n_ref = 2204
+merged = [7, 8]
+threshold = 0.9543147208121827
+off = false
+
+[[threshold]]
+level = 0
+path = "dos_señales"
+type = "P2"
+signal = "s5"
+band = -1
+p = 0.99
+n_ref = 96758
+merged = [0, 8]
+threshold = 3.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s1"
+band = -1
+p = 0.999
+n_ref = 238179
+merged = [0, 8]
+threshold = 6.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 0
+p = 0.999
+n_ref = 120871
+merged = [0, 0]
+threshold = 322.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 1
+p = 0.999
+n_ref = 37012
+merged = [1, 1]
+threshold = 31.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 2
+p = 0.999
+n_ref = 28066
+merged = [2, 2]
+threshold = 26.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 3
+p = 0.999
+n_ref = 21439
+merged = [3, 3]
+threshold = 34.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 4
+p = 0.999
+n_ref = 11837
+merged = [4, 4]
+threshold = 16.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 5
+p = 0.999
+n_ref = 8525
+merged = [5, 5]
+threshold = 3.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 6
+p = 0.999
+n_ref = 12212
+merged = [5, 6]
+threshold = 3.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 7
+p = 0.999
+n_ref = 5440
+merged = [7, 7]
+threshold = 4.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 8
+p = 0.999
+n_ref = 6742
+merged = [7, 8]
+threshold = 4.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 0
+p = 0.999
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 1
+p = 0.999
+n_ref = 37012
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 2
+p = 0.999
+n_ref = 28066
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 3
+p = 0.999
+n_ref = 21439
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 4
+p = 0.999
+n_ref = 11837
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 5
+p = 0.999
+n_ref = 8525
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 6
+p = 0.999
+n_ref = 12212
+merged = [5, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 7
+p = 0.999
+n_ref = 5440
+merged = [7, 7]
+threshold = 0.8538461538461538
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 8
+p = 0.999
+n_ref = 6742
+merged = [7, 8]
+threshold = 0.8538461538461538
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 0
+p = 0.999
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 1
+p = 0.999
+n_ref = 37012
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 2
+p = 0.999
+n_ref = 28066
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 3
+p = 0.999
+n_ref = 21439
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 4
+p = 0.999
+n_ref = 11837
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 5
+p = 0.999
+n_ref = 8525
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 6
+p = 0.999
+n_ref = 12212
+merged = [5, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 7
+p = 0.999
+n_ref = 5440
+merged = [7, 7]
+threshold = 0.9207920792079208
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 8
+p = 0.999
+n_ref = 6742
+merged = [7, 8]
+threshold = 0.8854368932038835
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P1"
+signal = "s5"
+band = -1
+p = 0.999
+n_ref = 120871
+merged = [0, 8]
+threshold = 3.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s1"
+band = -1
+p = 0.999
+n_ref = 198564
+merged = [0, 8]
+threshold = 31.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 0
+p = 0.999
+n_ref = 96758
+merged = [0, 0]
+threshold = 396.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 1
+p = 0.999
+n_ref = 35819
+merged = [1, 1]
+threshold = 102.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 2
+p = 0.999
+n_ref = 26919
+merged = [2, 2]
+threshold = 51.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 3
+p = 0.999
+n_ref = 19426
+merged = [3, 3]
+threshold = 17.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 4
+p = 0.999
+n_ref = 9695
+merged = [4, 4]
+threshold = 25.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 5
+p = 0.999
+n_ref = 5797
+merged = [5, 5]
+threshold = 7.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 6
+p = 0.999
+n_ref = 7743
+merged = [5, 6]
+threshold = 5.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 7
+p = 0.999
+n_ref = 9703
+merged = [5, 7]
+threshold = 17.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 8
+p = 0.999
+n_ref = 9947
+merged = [5, 8]
+threshold = 17.0
+off = false
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 0
+p = 0.999
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 1
+p = 0.999
+n_ref = 35819
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 2
+p = 0.999
+n_ref = 26919
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 3
+p = 0.999
+n_ref = 19426
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 4
+p = 0.999
+n_ref = 9695
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 5
+p = 0.999
+n_ref = 5797
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 6
+p = 0.999
+n_ref = 7743
+merged = [5, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 7
+p = 0.999
+n_ref = 9703
+merged = [5, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 8
+p = 0.999
+n_ref = 9947
+merged = [5, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 0
+p = 0.999
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 1
+p = 0.999
+n_ref = 35819
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 2
+p = 0.999
+n_ref = 26919
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 3
+p = 0.999
+n_ref = 19426
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 4
+p = 0.999
+n_ref = 9695
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 5
+p = 0.999
+n_ref = 5797
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 6
+p = 0.999
+n_ref = 7743
+merged = [5, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 7
+p = 0.999
+n_ref = 9703
+merged = [5, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 8
+p = 0.999
+n_ref = 9947
+merged = [5, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 0
+path = "una_señal"
+type = "P2"
+signal = "s5"
+band = -1
+p = 0.999
+n_ref = 96758
+merged = [0, 8]
+threshold = 4.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s1"
+band = -1
+p = 0.995
+n_ref = 238179
+merged = [0, 8]
+threshold = 2.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 0
+p = 0.995
+n_ref = 120871
+merged = [0, 0]
+threshold = 157.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 1
+p = 0.995
+n_ref = 37012
+merged = [1, 1]
+threshold = 16.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 2
+p = 0.995
+n_ref = 28066
+merged = [2, 2]
+threshold = 18.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 3
+p = 0.995
+n_ref = 21439
+merged = [3, 3]
+threshold = 11.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 4
+p = 0.995
+n_ref = 11837
+merged = [4, 4]
+threshold = 4.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 5
+p = 0.995
+n_ref = 8525
+merged = [5, 5]
+threshold = 2.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 6
+p = 0.995
+n_ref = 3687
+merged = [6, 6]
+threshold = 1.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 7
+p = 0.995
+n_ref = 5440
+merged = [7, 7]
+threshold = 1.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 8
+p = 0.995
+n_ref = 1302
+merged = [8, 8]
+threshold = 1.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 0
+p = 0.995
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 1
+p = 0.995
+n_ref = 37012
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 2
+p = 0.995
+n_ref = 28066
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 3
+p = 0.995
+n_ref = 21439
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 4
+p = 0.995
+n_ref = 11837
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 5
+p = 0.995
+n_ref = 8525
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 6
+p = 0.995
+n_ref = 3687
+merged = [6, 6]
+threshold = 0.7205882352941176
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 7
+p = 0.995
+n_ref = 5440
+merged = [7, 7]
+threshold = 0.7454545454545455
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 8
+p = 0.995
+n_ref = 1302
+merged = [8, 8]
+threshold = 0.22229869236063318
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 0
+p = 0.995
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 1
+p = 0.995
+n_ref = 37012
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 2
+p = 0.995
+n_ref = 28066
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 3
+p = 0.995
+n_ref = 21439
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 4
+p = 0.995
+n_ref = 11837
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 5
+p = 0.995
+n_ref = 8525
+merged = [5, 5]
+threshold = 0.9696969696969697
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 6
+p = 0.995
+n_ref = 3687
+merged = [6, 6]
+threshold = 0.9333333333333333
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 7
+p = 0.995
+n_ref = 5440
+merged = [7, 7]
+threshold = 0.6483516483516484
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 8
+p = 0.995
+n_ref = 1302
+merged = [8, 8]
+threshold = 0.3964614551363062
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P1"
+signal = "s5"
+band = -1
+p = 0.995
+n_ref = 120871
+merged = [0, 8]
+threshold = 3.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s1"
+band = -1
+p = 0.995
+n_ref = 198564
+merged = [0, 8]
+threshold = 3.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 0
+p = 0.995
+n_ref = 96758
+merged = [0, 0]
+threshold = 292.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 1
+p = 0.995
+n_ref = 35819
+merged = [1, 1]
+threshold = 83.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 2
+p = 0.995
+n_ref = 26919
+merged = [2, 2]
+threshold = 21.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 3
+p = 0.995
+n_ref = 19426
+merged = [3, 3]
+threshold = 9.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 4
+p = 0.995
+n_ref = 9695
+merged = [4, 4]
+threshold = 11.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 5
+p = 0.995
+n_ref = 5797
+merged = [5, 5]
+threshold = 2.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 6
+p = 0.995
+n_ref = 1946
+merged = [6, 6]
+threshold = 2.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 7
+p = 0.995
+n_ref = 1960
+merged = [7, 7]
+threshold = 17.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 8
+p = 0.995
+n_ref = 2204
+merged = [7, 8]
+threshold = 17.0
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 0
+p = 0.995
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 1
+p = 0.995
+n_ref = 35819
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 2
+p = 0.995
+n_ref = 26919
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 3
+p = 0.995
+n_ref = 19426
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 4
+p = 0.995
+n_ref = 9695
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 5
+p = 0.995
+n_ref = 5797
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 6
+p = 0.995
+n_ref = 1946
+merged = [6, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 7
+p = 0.995
+n_ref = 1960
+merged = [7, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 8
+p = 0.995
+n_ref = 2204
+merged = [7, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 0
+p = 0.995
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 1
+p = 0.995
+n_ref = 35819
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 2
+p = 0.995
+n_ref = 26919
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 3
+p = 0.995
+n_ref = 19426
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 4
+p = 0.995
+n_ref = 9695
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 5
+p = 0.995
+n_ref = 5797
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 6
+p = 0.995
+n_ref = 1946
+merged = [6, 6]
+threshold = 0.9824561403508771
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 7
+p = 0.995
+n_ref = 1960
+merged = [7, 7]
+threshold = 0.9790940766550522
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 8
+p = 0.995
+n_ref = 2204
+merged = [7, 8]
+threshold = 0.9727891156462585
+off = false
+
+[[threshold]]
+level = 1
+path = "dos_señales"
+type = "P2"
+signal = "s5"
+band = -1
+p = 0.995
+n_ref = 96758
+merged = [0, 8]
+threshold = 3.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s1"
+band = -1
+p = 0.9995
+n_ref = 238179
+merged = [0, 8]
+threshold = 10.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 0
+p = 0.9995
+n_ref = 120871
+merged = [0, 0]
+threshold = 322.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 1
+p = 0.9995
+n_ref = 37012
+merged = [1, 1]
+threshold = 37.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 2
+p = 0.9995
+n_ref = 28066
+merged = [2, 2]
+threshold = 26.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 3
+p = 0.9995
+n_ref = 21439
+merged = [3, 3]
+threshold = 34.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 4
+p = 0.9995
+n_ref = 11837
+merged = [4, 4]
+threshold = 16.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 5
+p = 0.9995
+n_ref = 20362
+merged = [4, 5]
+threshold = 16.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 6
+p = 0.9995
+n_ref = 12212
+merged = [5, 6]
+threshold = 7.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 7
+p = 0.9995
+n_ref = 17652
+merged = [5, 7]
+threshold = 5.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 8
+p = 0.9995
+n_ref = 10429
+merged = [6, 8]
+threshold = 4.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 0
+p = 0.9995
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 1
+p = 0.9995
+n_ref = 37012
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 2
+p = 0.9995
+n_ref = 28066
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 3
+p = 0.9995
+n_ref = 21439
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 4
+p = 0.9995
+n_ref = 11837
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 5
+p = 0.9995
+n_ref = 20362
+merged = [4, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 6
+p = 0.9995
+n_ref = 12212
+merged = [5, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 7
+p = 0.9995
+n_ref = 17652
+merged = [5, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 8
+p = 0.9995
+n_ref = 10429
+merged = [6, 8]
+threshold = 0.9666666666666667
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 0
+p = 0.9995
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 1
+p = 0.9995
+n_ref = 37012
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 2
+p = 0.9995
+n_ref = 28066
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 3
+p = 0.9995
+n_ref = 21439
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 4
+p = 0.9995
+n_ref = 11837
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 5
+p = 0.9995
+n_ref = 20362
+merged = [4, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 6
+p = 0.9995
+n_ref = 12212
+merged = [5, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 7
+p = 0.9995
+n_ref = 17652
+merged = [5, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 8
+p = 0.9995
+n_ref = 10429
+merged = [6, 8]
+threshold = 0.984375
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P1"
+signal = "s5"
+band = -1
+p = 0.9995
+n_ref = 120871
+merged = [0, 8]
+threshold = 4.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s1"
+band = -1
+p = 0.9995
+n_ref = 198564
+merged = [0, 8]
+threshold = 69.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 0
+p = 0.9995
+n_ref = 96758
+merged = [0, 0]
+threshold = 396.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 1
+p = 0.9995
+n_ref = 35819
+merged = [1, 1]
+threshold = 102.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 2
+p = 0.9995
+n_ref = 26919
+merged = [2, 2]
+threshold = 51.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 3
+p = 0.9995
+n_ref = 19426
+merged = [3, 3]
+threshold = 17.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 4
+p = 0.9995
+n_ref = 29121
+merged = [3, 4]
+threshold = 25.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 5
+p = 0.9995
+n_ref = 15492
+merged = [4, 5]
+threshold = 25.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 6
+p = 0.9995
+n_ref = 17438
+merged = [4, 6]
+threshold = 25.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 7
+p = 0.9995
+n_ref = 19398
+merged = [4, 7]
+threshold = 25.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 8
+p = 0.9995
+n_ref = 19642
+merged = [4, 8]
+threshold = 25.0
+off = false
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 0
+p = 0.9995
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 1
+p = 0.9995
+n_ref = 35819
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 2
+p = 0.9995
+n_ref = 26919
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 3
+p = 0.9995
+n_ref = 19426
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 4
+p = 0.9995
+n_ref = 29121
+merged = [3, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 5
+p = 0.9995
+n_ref = 15492
+merged = [4, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 6
+p = 0.9995
+n_ref = 17438
+merged = [4, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 7
+p = 0.9995
+n_ref = 19398
+merged = [4, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 8
+p = 0.9995
+n_ref = 19642
+merged = [4, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 0
+p = 0.9995
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 1
+p = 0.9995
+n_ref = 35819
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 2
+p = 0.9995
+n_ref = 26919
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 3
+p = 0.9995
+n_ref = 19426
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 4
+p = 0.9995
+n_ref = 29121
+merged = [3, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 5
+p = 0.9995
+n_ref = 15492
+merged = [4, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 6
+p = 0.9995
+n_ref = 17438
+merged = [4, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 7
+p = 0.9995
+n_ref = 19398
+merged = [4, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 8
+p = 0.9995
+n_ref = 19642
+merged = [4, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 1
+path = "una_señal"
+type = "P2"
+signal = "s5"
+band = -1
+p = 0.9995
+n_ref = 96758
+merged = [0, 8]
+threshold = 4.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s1"
+band = -1
+p = 0.999
+n_ref = 238179
+merged = [0, 8]
+threshold = 6.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 0
+p = 0.999
+n_ref = 120871
+merged = [0, 0]
+threshold = 322.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 1
+p = 0.999
+n_ref = 37012
+merged = [1, 1]
+threshold = 31.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 2
+p = 0.999
+n_ref = 28066
+merged = [2, 2]
+threshold = 26.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 3
+p = 0.999
+n_ref = 21439
+merged = [3, 3]
+threshold = 34.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 4
+p = 0.999
+n_ref = 11837
+merged = [4, 4]
+threshold = 16.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 5
+p = 0.999
+n_ref = 8525
+merged = [5, 5]
+threshold = 3.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 6
+p = 0.999
+n_ref = 12212
+merged = [5, 6]
+threshold = 3.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 7
+p = 0.999
+n_ref = 5440
+merged = [7, 7]
+threshold = 4.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s2"
+band = 8
+p = 0.999
+n_ref = 6742
+merged = [7, 8]
+threshold = 4.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 0
+p = 0.999
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 1
+p = 0.999
+n_ref = 37012
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 2
+p = 0.999
+n_ref = 28066
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 3
+p = 0.999
+n_ref = 21439
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 4
+p = 0.999
+n_ref = 11837
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 5
+p = 0.999
+n_ref = 8525
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 6
+p = 0.999
+n_ref = 12212
+merged = [5, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 7
+p = 0.999
+n_ref = 5440
+merged = [7, 7]
+threshold = 0.8538461538461538
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s3"
+band = 8
+p = 0.999
+n_ref = 6742
+merged = [7, 8]
+threshold = 0.8538461538461538
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 0
+p = 0.999
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 1
+p = 0.999
+n_ref = 37012
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 2
+p = 0.999
+n_ref = 28066
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 3
+p = 0.999
+n_ref = 21439
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 4
+p = 0.999
+n_ref = 11837
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 5
+p = 0.999
+n_ref = 8525
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 6
+p = 0.999
+n_ref = 12212
+merged = [5, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 7
+p = 0.999
+n_ref = 5440
+merged = [7, 7]
+threshold = 0.9207920792079208
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s4"
+band = 8
+p = 0.999
+n_ref = 6742
+merged = [7, 8]
+threshold = 0.8854368932038835
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P1"
+signal = "s5"
+band = -1
+p = 0.999
+n_ref = 120871
+merged = [0, 8]
+threshold = 3.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s1"
+band = -1
+p = 0.999
+n_ref = 198564
+merged = [0, 8]
+threshold = 31.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 0
+p = 0.999
+n_ref = 96758
+merged = [0, 0]
+threshold = 396.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 1
+p = 0.999
+n_ref = 35819
+merged = [1, 1]
+threshold = 102.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 2
+p = 0.999
+n_ref = 26919
+merged = [2, 2]
+threshold = 51.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 3
+p = 0.999
+n_ref = 19426
+merged = [3, 3]
+threshold = 17.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 4
+p = 0.999
+n_ref = 9695
+merged = [4, 4]
+threshold = 25.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 5
+p = 0.999
+n_ref = 5797
+merged = [5, 5]
+threshold = 7.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 6
+p = 0.999
+n_ref = 7743
+merged = [5, 6]
+threshold = 5.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 7
+p = 0.999
+n_ref = 9703
+merged = [5, 7]
+threshold = 17.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s2"
+band = 8
+p = 0.999
+n_ref = 9947
+merged = [5, 8]
+threshold = 17.0
+off = false
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 0
+p = 0.999
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 1
+p = 0.999
+n_ref = 35819
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 2
+p = 0.999
+n_ref = 26919
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 3
+p = 0.999
+n_ref = 19426
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 4
+p = 0.999
+n_ref = 9695
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 5
+p = 0.999
+n_ref = 5797
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 6
+p = 0.999
+n_ref = 7743
+merged = [5, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 7
+p = 0.999
+n_ref = 9703
+merged = [5, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s3"
+band = 8
+p = 0.999
+n_ref = 9947
+merged = [5, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 0
+p = 0.999
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 1
+p = 0.999
+n_ref = 35819
+merged = [1, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 2
+p = 0.999
+n_ref = 26919
+merged = [2, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 3
+p = 0.999
+n_ref = 19426
+merged = [3, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 4
+p = 0.999
+n_ref = 9695
+merged = [4, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 5
+p = 0.999
+n_ref = 5797
+merged = [5, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 6
+p = 0.999
+n_ref = 7743
+merged = [5, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 7
+p = 0.999
+n_ref = 9703
+merged = [5, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s4"
+band = 8
+p = 0.999
+n_ref = 9947
+merged = [5, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "dos_señales"
+type = "P2"
+signal = "s5"
+band = -1
+p = 0.999
+n_ref = 96758
+merged = [0, 8]
+threshold = 4.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s1"
+band = -1
+p = 0.9999
+n_ref = 238179
+merged = [0, 8]
+threshold = 26.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 0
+p = 0.9999
+n_ref = 120871
+merged = [0, 0]
+threshold = 322.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 1
+p = 0.9999
+n_ref = 157883
+merged = [0, 1]
+threshold = 322.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 2
+p = 0.9999
+n_ref = 65078
+merged = [1, 2]
+threshold = 37.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 3
+p = 0.9999
+n_ref = 86517
+merged = [1, 3]
+threshold = 37.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 4
+p = 0.9999
+n_ref = 61342
+merged = [2, 4]
+threshold = 34.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 5
+p = 0.9999
+n_ref = 69867
+merged = [2, 5]
+threshold = 34.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 6
+p = 0.9999
+n_ref = 73554
+merged = [2, 6]
+threshold = 34.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 7
+p = 0.9999
+n_ref = 50928
+merged = [3, 7]
+threshold = 34.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s2"
+band = 8
+p = 0.9999
+n_ref = 52230
+merged = [3, 8]
+threshold = 34.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 0
+p = 0.9999
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 1
+p = 0.9999
+n_ref = 157883
+merged = [0, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 2
+p = 0.9999
+n_ref = 65078
+merged = [1, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 3
+p = 0.9999
+n_ref = 86517
+merged = [1, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 4
+p = 0.9999
+n_ref = 61342
+merged = [2, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 5
+p = 0.9999
+n_ref = 69867
+merged = [2, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 6
+p = 0.9999
+n_ref = 73554
+merged = [2, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 7
+p = 0.9999
+n_ref = 50928
+merged = [3, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s3"
+band = 8
+p = 0.9999
+n_ref = 52230
+merged = [3, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 0
+p = 0.9999
+n_ref = 120871
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 1
+p = 0.9999
+n_ref = 157883
+merged = [0, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 2
+p = 0.9999
+n_ref = 65078
+merged = [1, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 3
+p = 0.9999
+n_ref = 86517
+merged = [1, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 4
+p = 0.9999
+n_ref = 61342
+merged = [2, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 5
+p = 0.9999
+n_ref = 69867
+merged = [2, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 6
+p = 0.9999
+n_ref = 73554
+merged = [2, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 7
+p = 0.9999
+n_ref = 50928
+merged = [3, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s4"
+band = 8
+p = 0.9999
+n_ref = 52230
+merged = [3, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P1"
+signal = "s5"
+band = -1
+p = 0.9999
+n_ref = 120871
+merged = [0, 8]
+threshold = 5.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s1"
+band = -1
+p = 0.9999
+n_ref = 198564
+merged = [0, 8]
+threshold = 87.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 0
+p = 0.9999
+n_ref = 96758
+merged = [0, 0]
+threshold = 396.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 1
+p = 0.9999
+n_ref = 132577
+merged = [0, 1]
+threshold = 396.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 2
+p = 0.9999
+n_ref = 62738
+merged = [1, 2]
+threshold = 102.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 3
+p = 0.9999
+n_ref = 82164
+merged = [1, 3]
+threshold = 102.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 4
+p = 0.9999
+n_ref = 56040
+merged = [2, 4]
+threshold = 51.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 5
+p = 0.9999
+n_ref = 61837
+merged = [2, 5]
+threshold = 51.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 6
+p = 0.9999
+n_ref = 63783
+merged = [2, 6]
+threshold = 51.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 7
+p = 0.9999
+n_ref = 65743
+merged = [2, 7]
+threshold = 51.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s2"
+band = 8
+p = 0.9999
+n_ref = 65987
+merged = [2, 8]
+threshold = 51.0
+off = false
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 0
+p = 0.9999
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 1
+p = 0.9999
+n_ref = 132577
+merged = [0, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 2
+p = 0.9999
+n_ref = 62738
+merged = [1, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 3
+p = 0.9999
+n_ref = 82164
+merged = [1, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 4
+p = 0.9999
+n_ref = 56040
+merged = [2, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 5
+p = 0.9999
+n_ref = 61837
+merged = [2, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 6
+p = 0.9999
+n_ref = 63783
+merged = [2, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 7
+p = 0.9999
+n_ref = 65743
+merged = [2, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s3"
+band = 8
+p = 0.9999
+n_ref = 65987
+merged = [2, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 0
+p = 0.9999
+n_ref = 96758
+merged = [0, 0]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 1
+p = 0.9999
+n_ref = 132577
+merged = [0, 1]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 2
+p = 0.9999
+n_ref = 62738
+merged = [1, 2]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 3
+p = 0.9999
+n_ref = 82164
+merged = [1, 3]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 4
+p = 0.9999
+n_ref = 56040
+merged = [2, 4]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 5
+p = 0.9999
+n_ref = 61837
+merged = [2, 5]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 6
+p = 0.9999
+n_ref = 63783
+merged = [2, 6]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 7
+p = 0.9999
+n_ref = 65743
+merged = [2, 7]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s4"
+band = 8
+p = 0.9999
+n_ref = 65987
+merged = [2, 8]
+threshold = 1.0
+off = true
+
+[[threshold]]
+level = 2
+path = "una_señal"
+type = "P2"
+signal = "s5"
+band = -1
+p = 0.9999
+n_ref = 96758
+merged = [0, 8]
+threshold = 7.0
+off = false

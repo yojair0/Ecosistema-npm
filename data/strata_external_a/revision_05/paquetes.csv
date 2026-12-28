@@ -1,0 +1,2 @@
+name,scope_size,fan_in,fan_in_internal,fan_in_external,familia_en_fan_in,sobra,falta,externo_corregido,cambio_externo,tramo,tramo_corregido,muestra
+@beisen/beisen-scroll-bar,422,72,5,67,3,2,0,69,2,3,3,

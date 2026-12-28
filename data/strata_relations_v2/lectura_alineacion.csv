@@ -1,0 +1,10 @@
+poblacion,de,a,importa,lecturas_que_cambian,detalle,eps2_fuera_del_intervalo_anterior
+G3,base,a,True,2,L-B Mantenedores n_versions: igual que Versiones → menos que Versiones; L-D Palabras clave Fan-In: se mantiene dentro de los tramos → depende del peso de los tramos,6
+G3,a,b,True,1,L-D Edad (años) Fan-In: se mantiene dentro de los tramos → depende del peso de los tramos,8
+G3,b,c,True,3,L-D Edad (años) Fan-In: depende del peso de los tramos → se mantiene dentro de los tramos; L-D Palabras clave Fan-In: depende del peso de los tramos → se mantiene dentro de los tramos; L-D Fan-Out Fan-In: se mantiene dentro de los tramos → la relación es entre tramos,7
+P2,base,a,False,0,,1
+P2,a,b,True,3,L-D Mantenedores Fan-In: se mantiene dentro de los tramos → depende del peso de los tramos; L-D Fan-Out Fan-In: depende del peso de los tramos → la relación es entre tramos; L-D Edad (años) Fan-Out: se mantiene dentro de los tramos → depende del peso de los tramos,7
+P2,b,c,False,0,,0
+G1,base,a,False,0,,5
+G1,a,b,True,2,L-D Mantenedores Fan-In: se mantiene dentro de los tramos → depende del peso de los tramos; L-D Palabras clave Fan-In: se mantiene dentro de los tramos → depende del peso de los tramos,8
+G1,b,c,True,5,L-D Mantenedores Fan-In: depende del peso de los tramos → se mantiene dentro de los tramos; L-D Palabras clave Fan-In: depende del peso de los tramos → se mantiene dentro de los tramos; L-D Fan-Out Fan-In: se mantiene dentro de los tramos → la relación es entre tramos; L-D En GitHub Fan-Out: se mantiene dentro de los tramos → depende del peso de los tramos; L-D Dependientes de desarrollo Fan-Out: depende del peso de los tramos → se mantiene dentro de los tramos,7

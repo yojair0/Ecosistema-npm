@@ -1,0 +1,8 @@
+tramo,muestra,con_cuenta,sin_cuenta,cuentas,cuentas_con_2_o_mas,paquetes_en_esas_cuentas,max_paquetes_por_cuenta,cuentas_en_mas_de_un_tramo
+1,400,394,6,370,7,31,19,
+2,398,397,1,349,12,60,36,
+3,392,389,3,317,20,92,43,
+4,378,378,0,280,20,118,67,
+5,356,356,0,245,28,139,55,
+6,360,359,1,199,38,198,58,
+muestra entera,2284,2273,11,1564,179,888,278,139.0

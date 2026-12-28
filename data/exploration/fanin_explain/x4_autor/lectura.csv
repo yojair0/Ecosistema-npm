@@ -1,0 +1,9 @@
+poblacion,agrupacion,referencia,rho_m1,rho_ref,dif_ic_bajo,dif_ic_alto,supera,estricta_supera,lectura
+principal,cuenta,Versiones,0.41271954343966416,0.1446093491849027,0.1743850670201106,0.32552567871045046,True,True,el autor explica más que el perfil del paquete
+principal,cuenta,Dependientes de desarrollo,0.41271954343966416,0.44762440358235694,-0.12910370107205307,0.018803297613889446,False,False,el autor explica más que el perfil del paquete
+principal,cuenta × año,Versiones,0.483630143208986,0.11437483417506222,0.31555137621248847,0.41848301863701964,True,True,el autor explica más que el perfil del paquete
+principal,cuenta × año,Dependientes de desarrollo,0.483630143208986,0.43143624394678626,-0.00048506079831357404,0.10107900327706487,False,False,el autor explica más que el perfil del paquete
+secundaria,cuenta,Versiones,0.4410460621602272,0.2252155729002008,0.15657469447891323,0.2523260706552548,True,True,el autor explica más que el perfil del paquete
+secundaria,cuenta,Dependientes de desarrollo,0.4410460621602272,0.4092745791742033,-0.024540995652941155,0.0641309979281471,False,False,el autor explica más que el perfil del paquete
+secundaria,cuenta × año,Versiones,0.48797534380813895,0.21328101605598185,0.2417373851250727,0.30891925425382655,True,True,el autor explica más que todo lo anterior
+secundaria,cuenta × año,Dependientes de desarrollo,0.48797534380813895,0.3950957527718704,0.06179797135729284,0.12084392316248965,True,True,el autor explica más que todo lo anterior

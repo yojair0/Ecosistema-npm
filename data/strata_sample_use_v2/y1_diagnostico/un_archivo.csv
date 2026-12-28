@@ -1,0 +1,21 @@
+muestra,tramo,grupo,paquetes,un_archivo,inestabilidad_vacia
+Fan-In > 0,1,externo,154,33,59
+Fan-In > 0,1,externo_A_0,13,3,5
+Fan-In > 0,1,interno,232,54,94
+Fan-In > 0,1,no_se_sabe,1,1,1
+Fan-In > 0,2,externo,318,57,102
+Fan-In > 0,2,externo_A_0,1,0,0
+Fan-In > 0,2,interno,79,14,30
+Fan-In > 0,3,externo,369,99,153
+Fan-In > 0,3,externo_A_0,4,3,3
+Fan-In > 0,3,interno,17,4,6
+Fan-In > 0,3,no_se_sabe,2,0,1
+Fan-In > 0,4,externo,370,88,147
+Fan-In > 0,4,externo_A_0,5,3,3
+Fan-In > 0,4,interno,3,0,0
+Fan-In > 0,5,externo,354,99,162
+Fan-In > 0,5,externo_A_0,2,2,2
+Fan-In > 0,6,externo,358,114,162
+Fan-In > 0,6,interno,1,1,1
+Fan-In > 0,6,no_se_sabe,1,0,0
+sin Fan-In y con código,0,sin_fanin,400,92,175

@@ -1,0 +1,2285 @@
+tramo,order,name,fan_in,fan_in_external,familia,fan_in_external_pob,externo_A,otros,no_se_sabe,solo_fam,grupo,marcado,created_year,scope_size,tramo_externo_A,motivo
+1,2,runno-codemirror-lang-ruby,1,1,0,1,1,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,4,http-transport-stream,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,5,nv-random-utf8-buf,1,1,0,1,1,0.0,0.0,True,interno,False,2026,0,1,(b) interno
+1,7,@web-clone/codegen,2,1,1,1,1,0.0,0.0,True,interno,False,2026,6,1,(b) interno
+1,8,explorer-cli-http,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,9,@nikitajs/network,1,1,1,1,1,0.0,0.0,True,interno,False,2021,18,1,(b) interno
+1,10,ethereum-libraries-token,2,2,0,2,2,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,11,bcn-filter,1,1,0,1,1,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,12,seo0819,1,1,0,1,1,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,13,@ot-builder/prelude,43,1,1,1,1,0.0,0.0,True,interno,False,2020,46,1,(b) interno
+1,14,nodejs-externs,2,2,0,2,2,1.0,0.0,False,externo,False,2014,0,1,
+1,15,@antv/g-web-animations-api,2,1,1,1,1,1.0,0.0,False,externo,False,2022,321,1,
+1,16,rgbooppa,1,1,0,1,1,0.0,0.0,True,interno,False,2024,0,1,(b) interno
+1,17,@adraffy/keccak,4,3,1,3,3,2.0,0.0,False,externo,False,2021,11,1,
+1,18,@sandfox/camlock,1,1,1,1,1,0.0,0.0,True,interno,False,2016,9,1,(b) interno
+1,19,ngrid-gas-select-account,1,1,0,1,1,0.0,0.0,True,interno,False,2013,0,1,(b) interno
+1,20,iobroker.vis-keyboard,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,21,dicom-microscopy-viewer,3,3,0,3,3,3.0,0.0,False,externo,False,2018,0,1,
+1,22,quodfugit,1,1,0,1,1,1.0,0.0,False,externo,False,2024,0,1,
+1,24,moving-volume-calculator,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,25,netchecksum,3,3,0,3,3,1.0,0.0,False,externo,False,2016,0,1,
+1,26,@docusaurus/responsive-loader,3,2,1,2,2,2.0,0.0,False,externo,False,2021,46,1,
+1,27,somalia,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,28,vuepress-plugin-live2d,1,1,0,1,1,1.0,0.0,False,externo,False,2019,0,1,
+1,29,bem-twig-extension,3,3,0,3,3,3.0,0.0,False,externo,False,2019,0,1,
+1,30,mofron-effect-width,1,1,0,1,1,0.0,0.0,True,interno,False,2021,0,1,(b) interno
+1,31,@negative-numbers/twenty-six,2,2,1,2,2,0.0,0.0,True,interno,False,2026,101,1,(b) interno
+1,32,bin-format,2,2,0,2,2,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,33,node-dahua-api,1,1,0,1,1,1.0,0.0,False,externo,False,2016,0,1,
+1,35,@mastra/github,1,1,1,1,1,1.0,0.0,False,externo,False,2024,246,1,
+1,36,tippy.vue,3,3,0,3,3,3.0,0.0,False,externo,False,2021,0,1,
+1,37,@statedelta-apex/derived-states,1,1,1,1,1,0.0,0.0,True,interno,False,2026,11,1,(b) interno
+1,38,aio-entity,1,1,0,1,1,0.0,0.0,True,interno,False,2025,0,1,(b) interno
+1,39,playht,3,3,0,3,3,3.0,0.0,False,externo,False,2023,0,1,
+1,40,no-symlink,1,1,0,1,1,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,41,@aws-solutions-constructs/aws-eventbridge-sqs,2,1,1,1,1,1.0,0.0,False,externo,False,2021,97,1,
+1,42,v8-debugger,2,2,0,2,2,0.0,0.0,True,interno,False,2013,0,1,(b) interno
+1,43,compose-promise,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,44,metering,1,1,0,1,1,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+1,45,@industry-theme/alexandria-docs-panel,1,1,1,1,1,0.0,0.0,True,interno,False,2025,24,1,(b) interno
+1,46,hyperdrive-checkout,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,47,vanilla-elements,1,1,0,1,1,0.0,0.0,True,interno,False,2021,0,1,(b) interno
+1,48,bluehawk,1,1,0,1,1,0.0,0.0,True,interno,False,2021,0,1,(b) interno
+1,49,ddns-webapp,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,50,react-serp-preview,2,2,0,2,2,2.0,0.0,False,externo,False,2018,0,1,
+1,52,@putout/plugin-tape,1,1,1,1,1,0.0,0.0,True,interno,False,2020,302,1,(b) interno
+1,53,unix-head-tail,1,1,0,1,1,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+1,54,rijs.sync,2,2,0,2,2,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,56,@syncfusion/ej2-vue-documenteditor,2,2,1,2,2,2.0,0.0,False,externo,False,2018,287,1,
+1,57,leaflet.axesgrid,1,1,0,1,1,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+1,58,mox,2,2,0,2,2,0.0,0.0,True,interno,False,2013,0,1,(b) interno
+1,59,citizendev-bubble-utils,3,3,0,3,3,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,60,peer-base,2,2,0,2,2,2.0,0.0,False,externo,False,2018,0,1,
+1,62,eel,1,1,0,1,1,0.0,0.0,True,interno,False,2012,0,1,(b) interno
+1,63,bj-rc-picker,1,1,0,1,1,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,64,gyhtest1,1,1,0,1,1,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+1,65,openfin-service-signal,2,2,0,2,2,2.0,0.0,False,externo,False,2019,0,1,
+1,66,eslint-config-egoist,1,1,0,1,1,1.0,0.0,False,externo,False,2016,0,1,
+1,67,linear-presets-length,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,68,@focus4/toolbox,4,1,1,1,1,0.0,0.0,True,interno,False,2019,11,1,(b) interno
+1,69,cpu-pct,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,70,koa-ssl,3,3,0,3,3,3.0,0.0,False,externo,False,2014,0,1,
+1,71,nbd,3,3,0,3,3,3.0,0.0,False,externo,False,2013,0,1,
+1,72,zhike-mobile-button-group,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,73,vue-ads-context,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,74,google-spreadsheet-to-json-enhanced,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,75,create-gtkx,1,1,0,1,1,0.0,0.0,True,interno,False,2026,0,1,(b) interno
+1,76,@misonou/react-dom-client,2,1,1,1,1,0.0,0.0,True,interno,False,2023,10,1,(b) interno
+1,77,pinwheel,2,2,0,2,2,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,78,cubitt-events,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,79,dictionary-be,1,1,0,1,1,1.0,0.0,False,externo,False,2022,0,1,
+1,81,quackage,1,1,0,1,1,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,82,amazon-mws,3,3,0,3,3,3.0,0.0,False,externo,False,2017,0,1,
+1,83,karma-saucelabs-launcher,1,1,0,1,1,1.0,0.0,False,externo,False,2015,0,1,
+1,84,postcss-tag-to-id,2,2,0,2,2,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,85,feathers-saml,1,1,0,1,1,1.0,0.0,False,externo,False,2020,0,1,
+1,86,@music-lyric-kit/plugin-transform-stress,1,1,1,1,1,1.0,0.0,False,externo,False,2026,12,1,
+1,87,@orionpax/top-crawler,2,1,1,1,1,0.0,0.0,True,interno,False,2019,5,1,(b) interno
+1,88,denon-client,1,1,0,1,0,,,,externo_A_0,False,2016,0,0,(a) externo en A 0
+1,89,cordova-plugin-amplify-pay,1,1,0,1,0,,,,externo_A_0,False,2016,0,0,(a) externo en A 0
+1,90,winston-sentry-transport,1,1,0,1,1,1.0,0.0,False,externo,False,2016,0,1,
+1,91,fuopkde,1,1,0,1,1,0.0,0.0,True,interno,False,2024,0,1,(b) interno
+1,92,generator-eslint-config,3,3,0,3,3,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,93,@cryptr/cryptr-config-validation,3,1,1,1,1,1.0,0.0,False,externo,False,2021,7,1,
+1,94,lodash._basebind,2,2,0,2,2,2.0,0.0,False,externo,False,2013,0,1,
+1,95,will-did-set-decorator,1,1,0,1,1,0.0,0.0,True,interno,False,2021,0,1,(b) interno
+1,96,@ts-tools/node,3,3,1,3,3,3.0,0.0,False,externo,False,2018,8,1,
+1,98,@ditojs/admin,2,1,1,1,1,1.0,0.0,False,externo,False,2018,9,1,
+1,100,actuate,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,101,midwife-core-plugins,1,1,0,1,1,0.0,0.0,True,interno,False,2021,0,1,(b) interno
+1,102,w-jsonview-tree,3,3,0,3,3,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+1,103,mehdi-project1,1,1,0,1,1,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,104,get-version-l,2,2,0,2,2,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,105,@iconify/icons-ion,1,1,1,1,1,1.0,0.0,False,externo,False,2019,184,1,
+1,106,node-streams,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,107,string-remove-thousand-separators,2,2,0,2,2,1.0,0.0,False,externo,False,2017,0,1,
+1,109,rollup-plugin-bundle-babel,2,2,0,2,2,1.0,0.0,False,externo,False,2016,0,1,
+1,110,figmasset,1,1,0,1,1,1.0,0.0,False,externo,False,2021,0,1,
+1,111,doro-common,2,2,0,2,2,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,112,exif-ts,3,3,0,3,3,3.0,0.0,False,externo,False,2016,0,1,
+1,113,langchain-core,1,1,0,1,1,1.0,0.0,False,externo,False,2023,0,1,
+1,114,zelikov-tui-image-editor,1,1,0,1,1,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+1,115,@talkweb/editor-bpmn,1,1,1,1,1,1.0,0.0,False,externo,False,2020,5,1,
+1,116,api2client,1,1,0,1,1,0.0,0.0,True,interno,False,2026,0,1,(b) interno
+1,117,romdev-core-fake08,2,2,0,2,2,0.0,0.0,True,interno,False,2026,0,1,(b) interno
+1,118,nowify,1,1,0,1,1,0.0,0.0,True,interno,False,2013,0,1,(b) interno
+1,119,@cinacalendar/core,1,1,1,1,1,0.0,0.0,True,interno,False,2026,17,1,(b) interno
+1,120,http-transform,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,121,zot-ui,1,1,0,1,1,0.0,0.0,True,interno,False,2025,0,1,(b) interno
+1,122,@react-native-ohos/react-native-fast-image,2,2,1,2,2,2.0,0.0,False,externo,False,2025,295,1,
+1,123,redisws.q,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,124,@appbrain/scanner-parser,1,1,1,1,1,0.0,0.0,True,interno,False,2026,7,1,(b) interno
+1,125,mosq-mqtt,1,1,0,1,1,0.0,0.0,True,interno,False,2020,0,1,(b) interno
+1,126,vbb-parse-ticket,1,1,0,1,1,1.0,0.0,False,externo,False,2016,0,1,
+1,127,wavy-sdk,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,128,db82-animation-canvas,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,129,nlpjs,1,1,0,1,1,1.0,0.0,False,externo,False,2013,0,1,
+1,130,connect-cache,2,2,0,2,1,1.0,0.0,False,externo,False,2011,0,1,
+1,131,node-cypher,2,2,0,2,2,2.0,0.0,False,externo,False,2014,0,1,
+1,132,gitclick-provider-bitbucket,1,1,0,1,1,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,133,fs-ensure-link,2,2,0,2,2,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,134,log4ts,1,1,0,1,1,1.0,0.0,False,externo,False,2016,0,1,
+1,135,@edx/reactifex,1,1,1,1,0,,,,externo_A_0,False,2021,74,0,(a) externo en A 0
+1,136,@crownie/swagger-express-ts,2,1,1,1,1,0.0,0.0,True,interno,False,2020,9,1,(b) interno
+1,137,wookashwackomytest-pendzl-tests,1,1,0,1,1,0.0,0.0,True,interno,False,2024,0,1,(b) interno
+1,138,koa-error-callback,1,1,0,1,1,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,139,@lumpcode/cli,1,1,1,1,1,0.0,0.0,True,interno,False,2026,5,1,(b) interno
+1,140,@boldgrid/fourpan,1,1,1,1,0,,,,externo_A_0,False,2021,4,0,(a) externo en A 0
+1,141,profitsss,1,1,0,1,1,1.0,0.0,False,externo,True,2024,0,1,(c) marcado por v1
+1,142,caf_pubsub,3,3,0,3,3,0.0,0.0,True,interno,False,2013,0,1,(b) interno
+1,143,gulp-load-subtasks,3,3,0,3,3,3.0,0.0,False,externo,False,2015,0,1,
+1,144,noise-gate,1,1,0,1,1,1.0,0.0,False,externo,False,2017,0,1,
+1,145,client-firebase,1,1,0,1,1,1.0,0.0,False,externo,False,2013,0,1,
+1,146,susi-client-js,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,147,patrisika-scopes,1,1,0,1,1,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,148,string-some,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,149,sqlex,2,2,0,2,2,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,150,@brainbase-ai/action-linkedin,2,1,1,1,1,1.0,0.0,False,externo,False,2023,46,1,
+1,151,03-ahao062,1,1,0,1,0,,,,externo_A_0,False,2022,0,0,(a) externo en A 0
+1,152,@sguest/roman-js,1,1,0,1,1,1.0,0.0,False,externo,False,2020,1,1,
+1,153,raul,1,1,0,1,1,1.0,0.0,False,externo,False,2015,0,1,
+1,154,level2-base,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,155,nad-controller,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,156,react-native-alert-pro,2,2,0,2,2,2.0,0.0,False,externo,False,2019,0,1,
+1,157,astropack,1,1,0,1,1,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,158,@femessage/upload-to-ali,2,2,1,2,2,2.0,0.0,False,externo,False,2018,29,1,
+1,159,@conformyze/path,7,2,1,2,1,0.0,0.0,True,interno,False,2024,13,1,(b) interno
+1,160,cfx-lib,2,2,0,2,2,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+1,161,xul-elements,1,1,0,1,1,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,162,@forge/ui,2,1,1,1,1,1.0,0.0,False,externo,False,2019,49,1,
+1,163,mdbxmou,1,1,0,1,1,1.0,0.0,False,externo,False,2025,0,1,
+1,164,ove-designable-react-settings-form,1,1,0,1,1,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,165,dropcap.js,1,1,0,1,1,1.0,0.0,False,externo,False,2015,0,1,
+1,167,jquery-touch-events,1,1,0,1,1,1.0,0.0,False,externo,False,2015,0,1,
+1,169,deep-promise,2,2,0,2,2,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,170,volvo-chaz-ui,3,3,0,3,3,3.0,0.0,False,externo,False,2019,0,1,
+1,171,ribosome,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,172,vue-simple-auth,1,1,0,1,1,0.0,0.0,True,interno,False,2020,0,1,(b) interno
+1,173,@jsx-email/all,1,1,1,1,1,1.0,0.0,False,externo,False,2023,30,1,
+1,174,mongoof,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,175,grunt-checkbranch,1,1,0,1,1,0.0,0.0,True,interno,False,2013,0,1,(b) interno
+1,176,hjkadshhjkl-client,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,177,parse-env-chooser,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,178,analog,3,3,0,3,3,3.0,0.0,False,externo,False,2013,0,1,
+1,179,jayin,1,1,0,1,1,1.0,0.0,False,externo,False,2016,0,1,
+1,180,@osolmaz/pi-factory,3,2,1,2,2,0.0,0.0,True,interno,False,2026,6,1,(b) interno
+1,181,workq,1,1,0,1,1,1.0,0.0,False,externo,False,2017,0,1,
+1,182,@cullit/config,2,1,1,1,1,0.0,0.0,True,interno,False,2026,2,1,(b) interno
+1,183,forallasync,2,2,0,2,2,1.0,0.0,False,externo,False,2014,0,1,
+1,184,xlsx-export,1,1,0,1,1,1.0,0.0,False,externo,False,2014,0,1,
+1,185,04egypt-orgchart,1,1,0,1,0,,,,externo_A_0,False,2019,0,0,(a) externo en A 0
+1,186,graphlabs.core.graphs,2,2,0,2,2,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,187,@atjson/schema,1,1,1,1,1,1.0,0.0,False,externo,False,2018,30,1,
+1,188,react-fader,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,189,@tagsamurai/acts-api-services,1,1,1,1,1,1.0,0.0,False,externo,False,2025,5,1,
+1,191,wl-address,1,1,0,1,1,1.0,0.0,False,externo,False,2019,0,1,
+1,193,taiko-accessibility,1,1,0,1,1,1.0,0.0,False,externo,False,2019,0,1,
+1,195,neptune-web-theme,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,196,to-px-by-offset,2,2,0,2,2,0.0,0.0,True,interno,False,2021,0,1,(b) interno
+1,197,json-strictify,3,3,0,3,3,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,198,parity-binary,2,2,0,2,2,0.0,0.0,True,interno,False,2020,0,1,(b) interno
+1,199,iqs-services-gateways-node,2,2,0,2,1,0.0,0.0,True,interno,False,2020,0,1,(b) interno
+1,200,llmasking,1,1,0,1,1,0.0,0.0,True,interno,False,2026,0,1,(b) interno
+1,201,ethical-utility-queue,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,202,@os-design/media,4,1,1,1,1,0.0,0.0,True,interno,False,2021,50,1,(b) interno
+1,203,hls-ts,1,1,0,1,1,1.0,0.0,False,externo,False,2017,0,1,
+1,204,90dc-config,1,1,0,1,1,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,205,truffle-keystore-provider,1,1,0,1,1,1.0,0.0,False,externo,False,2018,0,1,
+1,206,events-es5,2,2,0,2,2,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,207,@4tw/cypress-drag-drop,2,2,1,2,2,2.0,0.0,False,externo,False,2018,13,1,
+1,208,@baseworks/iam,2,1,1,1,1,0.0,0.0,True,interno,False,2026,21,1,(b) interno
+1,209,firebase-crud,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,210,dishi-service,2,2,0,2,2,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,211,wasmi,1,1,0,1,1,1.0,0.0,False,externo,False,2022,0,1,
+1,212,post-bridge-api,1,1,0,1,1,0.0,0.0,True,interno,False,2025,0,1,(b) interno
+1,213,gumup,1,1,0,1,1,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,214,@ltht-react/observation-detail,3,1,1,1,1,1.0,0.0,False,externo,False,2020,64,1,
+1,215,parse-hyperscript_pr1,2,2,0,2,2,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,216,f-promise-async,2,2,0,2,2,1.0,0.0,False,externo,False,2023,0,1,
+1,217,@reactive-dot/react,1,1,1,1,1,1.0,0.0,False,externo,False,2024,10,1,
+1,218,iterm-colors,1,1,0,1,1,1.0,0.0,False,externo,False,2013,0,1,
+1,220,voluptasin,1,1,0,1,1,1.0,0.0,False,externo,False,2024,0,1,
+1,221,brella-transition,1,1,0,1,1,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,222,hamzus-ui,1,1,0,1,1,0.0,0.0,True,interno,False,2025,0,1,(b) interno
+1,223,@girs/clutter-10,5,1,1,1,1,1.0,0.0,False,externo,False,2023,1162,1,
+1,224,scalablevq,1,1,0,1,1,0.0,0.0,True,interno,False,2025,0,1,(b) interno
+1,225,sb_payment_interface,2,2,0,2,2,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,226,@wfp/react,1,1,1,1,0,,,,externo_A_0,False,2023,12,0,(a) externo en A 0
+1,228,handsontable-vn,1,1,0,1,1,0.0,0.0,True,interno,False,2020,0,1,(b) interno
+1,229,@descuff/standard-schema-org,1,1,1,1,1,0.0,0.0,True,interno,False,2026,17,1,(b) interno
+1,230,@adobe/react-native-aepcore,1,1,1,1,1,1.0,0.0,False,externo,False,2021,586,1,
+1,231,use-unused-vars,3,3,0,3,3,0.0,0.0,True,interno,False,2026,0,1,(b) interno
+1,232,soulswap-tines,2,2,0,2,2,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,233,@koteye/kote-gateway-opencode,1,1,0,1,1,0.0,0.0,True,interno,False,2026,1,1,(b) interno
+1,235,actjs-connector-elasticsearch,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,236,@mora/module-parse,2,2,1,2,2,0.0,0.0,True,interno,False,2019,14,1,(b) interno
+1,237,frui-core,2,2,0,2,2,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,238,jtlogger,2,2,0,2,2,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,239,remote-web-worker,1,1,0,1,1,1.0,0.0,False,externo,False,2022,0,1,
+1,240,emoji-pig,2,2,0,2,1,1.0,0.0,False,externo,False,2016,0,1,
+1,241,documark-page-meta,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,242,zslchart-ui,1,1,0,1,1,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,243,@monere/plugin-performance-observer,1,1,1,1,1,0.0,0.0,True,interno,False,2021,15,1,(b) interno
+1,244,node-bitstamp,3,3,0,3,3,2.0,0.0,False,externo,False,2017,0,1,
+1,245,erinrossas,1,1,0,1,1,0.0,0.0,True,interno,False,2024,0,1,(b) interno
+1,246,azure-arm-resourcehealth,2,2,0,2,2,1.0,0.0,False,externo,True,2017,0,1,(c) marcado por v1
+1,248,@speech-sdk/core,1,1,0,1,1,0.0,0.0,True,interno,False,2026,1,1,(b) interno
+1,249,urlset,1,1,0,1,1,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,250,@duckduckgo/autoconsent,3,3,1,3,3,2.0,0.0,False,externo,False,2022,5,1,
+1,251,@doc-detect/types,1,1,1,1,1,0.0,0.0,True,interno,False,2026,2,1,(b) interno
+1,252,mazzaroth-js,3,3,0,3,3,1.0,0.0,False,externo,False,2019,0,1,
+1,253,tripetto-block-calculator,1,1,0,1,1,1.0,0.0,False,externo,False,2021,0,1,
+1,254,@atomic-reactor/reactium-sdk-core,2,1,1,1,1,0.0,0.0,True,interno,False,2019,16,1,(b) interno
+1,255,beforeunload-request,1,1,0,1,1,1.0,0.0,False,externo,False,2019,0,1,
+1,256,react-easy-chart,1,1,0,1,1,1.0,0.0,False,externo,False,2016,0,1,
+1,257,negotiation,1,1,0,1,1,1.0,0.0,False,externo,False,2014,0,1,
+1,258,@tbogard/itunes-search,1,1,0,1,1,1.0,0.0,False,externo,False,2021,1,1,
+1,259,skelenode-swagger,1,1,0,1,1,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,260,@devoteam-nl/open-dora-backstage-plugin,1,1,0,1,1,1.0,0.0,False,externo,False,2023,1,1,
+1,261,@sglkc/kuroshiro-analyzer-kuromoji,1,1,1,1,1,1.0,0.0,False,externo,False,2023,3,1,
+1,262,@ground0/durable-object,1,1,1,1,1,0.0,0.0,True,interno,False,2026,4,1,(b) interno
+1,263,@bprogress/next,2,2,1,2,2,2.0,0.0,False,externo,False,2025,5,1,
+1,264,camelizejs,1,1,0,1,1,1.0,0.0,False,externo,False,2016,0,1,
+1,266,tcc-core,1,1,0,1,1,0.0,0.0,True,interno,False,2020,0,1,(b) interno
+1,267,io.uws,2,2,0,2,2,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,268,@cocos/ccbuild,2,2,1,2,2,2.0,0.0,False,externo,False,2023,44,1,
+1,270,maastrich-logger,1,1,0,1,1,0.0,0.0,True,interno,False,2020,0,1,(b) interno
+1,271,changeling,1,1,0,1,1,0.0,0.0,True,interno,False,2013,0,1,(b) interno
+1,272,@tsgl/webgl-consts,1,1,1,1,1,1.0,0.0,False,externo,False,2020,2,1,
+1,273,gulp-file-inline,2,2,0,2,2,2.0,0.0,False,externo,False,2016,0,1,
+1,274,@parity/product-sdk-keys,10,2,1,2,2,2.0,0.0,False,externo,False,2026,65,1,
+1,276,@unibeautify/beautifier-stylelint,1,1,1,1,1,1.0,0.0,False,externo,False,2018,19,1,
+1,277,@lumis-sh/wasm-css,3,1,1,1,1,1.0,0.0,False,externo,False,2026,147,1,
+1,280,multifeed-index,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,282,respjs-core1,1,1,0,1,1,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,283,arthur-pavlos-string-reversal,3,3,0,3,1,0.0,0.0,True,interno,False,2020,0,1,(b) interno
+1,284,react-input-enhancements,2,2,0,2,2,2.0,0.0,False,externo,False,2015,0,1,
+1,286,@minna-ui/postcss-config,2,1,1,1,1,0.0,0.0,True,interno,False,2018,39,1,(b) interno
+1,287,hdiff,1,1,0,1,1,1.0,0.0,False,externo,False,2013,0,1,
+1,288,quasar-ui-jsonschema-dynaforms,1,1,0,1,1,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,290,alinex-codedoc,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,291,zosx,2,2,0,2,2,0.0,0.0,True,interno,False,2024,0,1,(b) interno
+1,292,coffeemugg,1,1,0,1,1,0.0,1.0,,no_se_sabe,False,2011,0,1,
+1,294,cpuabuse-system,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,295,menprogramarya,1,1,0,1,1,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,296,@sidebutton/server,1,1,1,1,1,0.0,0.0,True,interno,False,2026,2,1,(b) interno
+1,297,visbol,1,1,0,1,1,1.0,0.0,False,externo,False,2017,0,1,
+1,298,unicourse,1,1,0,1,1,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,299,@faivelo/cli,1,1,0,1,1,0.0,0.0,True,interno,False,2026,1,1,(b) interno
+1,300,express-charset,1,1,0,1,1,1.0,0.0,False,externo,False,2021,0,1,
+1,301,typescript-filesort,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,302,magcore-app-personal-account,2,2,0,2,2,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,304,@contentful/create-contentful-app,1,1,1,1,1,0.0,0.0,True,interno,False,2020,161,1,(b) interno
+1,306,zdx-grid,1,1,0,1,1,0.0,0.0,True,interno,False,2026,0,1,(b) interno
+1,307,@dpayoams/format-title,1,1,1,1,1,0.0,0.0,True,interno,False,2023,22,1,(b) interno
+1,308,kitxdiy,1,1,0,1,0,,,,externo_A_0,False,2022,0,0,(a) externo en A 0
+1,309,hop-query-builder,2,2,0,2,2,0.0,0.0,True,interno,False,2023,0,1,(b) interno
+1,310,@js-items/ky,1,1,1,1,1,0.0,0.0,True,interno,False,2019,4,1,(b) interno
+1,311,bitmap-to-boxes,2,2,0,2,2,2.0,0.0,False,externo,False,2014,0,1,
+1,312,jsmicro-is-boolean,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,313,rainbow-bridge-sol,1,1,0,1,0,,,,externo_A_0,False,2020,0,0,(a) externo en A 0
+1,314,nt7502,3,3,0,3,3,1.0,0.0,False,externo,False,2024,0,1,
+1,315,stats-mean,2,2,0,2,2,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,316,buffer-reuse-pool,2,2,0,2,2,2.0,0.0,False,externo,False,2018,0,1,
+1,317,json-instances,2,2,0,2,2,2.0,0.0,False,externo,False,2022,0,1,
+1,318,preact-to-nativescript,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,319,@nimbus-ds/styles,8,1,1,1,1,1.0,0.0,False,externo,False,2022,85,1,
+1,320,@voidvoxel/parse-function,2,2,1,2,2,0.0,0.0,True,interno,False,2024,14,1,(b) interno
+1,321,javi-say-hi-from-skylab,1,1,0,1,1,1.0,0.0,False,externo,False,2020,0,1,
+1,322,@getkoala/js-bloom,2,1,1,1,1,1.0,0.0,False,externo,False,2022,5,1,
+1,324,pushdata-b4bcoin,2,2,0,2,2,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+1,325,springboard-server,1,1,0,1,1,0.0,0.0,True,interno,False,2024,0,1,(b) interno
+1,327,node-wex,2,2,0,2,2,2.0,0.0,False,externo,False,2017,0,1,
+1,328,rss-url-finder,1,1,0,1,1,1.0,0.0,False,externo,False,2023,0,1,
+1,329,get-keycloak-public-key,2,2,0,2,2,2.0,0.0,False,externo,False,2017,0,1,
+1,330,@mw-components/jaeger,6,2,1,2,2,0.0,0.0,True,interno,False,2021,10,1,(b) interno
+1,331,@k2b/sync,2,1,1,1,1,0.0,0.0,True,interno,False,2026,9,1,(b) interno
+1,332,apier-accessverifier,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,333,js-console,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,334,playcanvas-timeout,2,2,0,2,2,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,335,legalesign-ui,2,2,0,2,2,0.0,0.0,True,interno,False,2025,0,1,(b) interno
+1,336,language-detect-exec,1,1,0,1,0,,,,externo_A_0,False,2014,0,0,(a) externo en A 0
+1,337,@zerotal/auth,1,1,1,1,1,0.0,0.0,True,interno,False,2026,25,1,(b) interno
+1,338,@zohodesk/a11y,2,2,1,2,0,,,,externo_A_0,False,2022,99,0,(a) externo en A 0
+1,339,short-jsdoc,1,1,0,1,1,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,340,node-jawn,2,2,0,2,2,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,341,amenov.only,1,1,0,1,1,0.0,0.0,True,interno,False,2021,0,1,(b) interno
+1,343,appium-flutter-driver,1,1,0,1,1,1.0,0.0,False,externo,False,2019,0,1,
+1,344,@web3-storage/handlebars,2,1,1,1,1,1.0,0.0,False,externo,False,2022,40,1,
+1,345,nv-string-52id-map,2,2,0,2,2,0.0,0.0,True,interno,False,2024,0,1,(b) interno
+1,346,pte-interpolation-core,1,1,0,1,1,0.0,0.0,True,interno,False,2026,0,1,(b) interno
+1,347,form-data-encoder-old,2,2,0,2,2,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,348,postcss-only-vars,3,3,0,3,3,1.0,0.0,False,externo,False,2022,0,1,
+1,349,@engram-sdk/wallet,1,1,1,1,1,0.0,0.0,True,interno,False,2026,5,1,(b) interno
+1,350,ai-uuid-v7,1,1,0,1,1,1.0,0.0,False,externo,False,2024,0,1,
+1,351,binary-to-xlsx,1,1,0,1,1,0.0,0.0,True,interno,False,2024,0,1,(b) interno
+1,352,medium-style-confirm,2,2,0,2,2,1.0,0.0,False,externo,False,2016,0,1,
+1,353,node-json-bigint,1,1,0,1,1,0.0,0.0,True,interno,False,2020,0,1,(b) interno
+1,354,achoo,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,356,@designliquido/delegua-estatistica,1,1,1,1,1,0.0,0.0,True,interno,False,2022,35,1,(b) interno
+1,357,lego-build,3,3,0,3,3,1.0,0.0,False,externo,False,2015,0,1,
+1,358,egu-brigid-dobbs,2,2,0,2,2,2.0,0.0,False,externo,False,2024,0,1,
+1,359,dapple-script,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,360,racq,2,2,0,2,2,2.0,0.0,False,externo,False,2014,0,1,
+1,361,redispatch,1,1,0,1,1,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,362,talt,1,1,0,1,1,0.0,0.0,True,interno,False,2021,0,1,(b) interno
+1,363,omelot-scheduler,1,1,0,1,0,,,,externo_A_0,False,2018,0,0,(a) externo en A 0
+1,364,gmi-core,1,1,0,1,0,,,,externo_A_0,False,2022,0,0,(a) externo en A 0
+1,365,primer-page-sections,1,1,0,1,1,1.0,0.0,False,externo,False,2016,0,1,
+1,366,ipfsio,2,2,0,2,2,0.0,0.0,True,interno,False,2021,0,1,(b) interno
+1,367,mongoose-handler-nt,2,2,0,2,2,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,368,jolt.sh,1,1,0,1,1,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+1,369,util-format-x,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,370,node-sqlserver,1,1,0,1,1,1.0,0.0,False,externo,False,2012,0,1,
+1,371,med-im-middleware,1,1,0,1,1,0.0,0.0,True,interno,False,2020,0,1,(b) interno
+1,372,moonlink.js,1,1,0,1,1,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,373,flatten-svg,2,2,0,2,2,2.0,0.0,False,externo,False,2019,0,1,
+1,374,respawn-cluster,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,375,api-resource,2,2,0,2,2,1.0,0.0,False,externo,False,2014,0,1,
+1,376,bacon.react.base,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,377,@vaiftech/client,3,1,1,1,1,0.0,0.0,True,interno,False,2026,6,1,(b) interno
+1,378,nerv-redux,1,1,0,1,1,1.0,0.0,False,externo,False,2017,0,1,
+1,379,hongkong-pollution,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,380,@react-cmpt/use-throttle,2,1,1,1,1,0.0,0.0,True,interno,False,2020,6,1,(b) interno
+1,381,@rme-sdk/core,46,1,1,1,1,0.0,0.0,True,interno,False,2025,61,1,(b) interno
+1,383,jn-utils-lib,1,1,0,1,1,0.0,0.0,True,interno,False,2025,0,1,(b) interno
+1,384,markdown-it-traverse,2,2,0,2,2,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,385,sketch-file,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,386,@houlagins/net-speed,3,3,1,3,3,0.0,0.0,True,interno,False,2020,10,1,(b) interno
+1,387,liferay-module-config-generator,3,3,0,3,3,2.0,0.0,False,externo,False,2015,0,1,
+1,388,powerjinja-object,1,1,0,1,1,0.0,0.0,True,interno,False,2018,0,1,(b) interno
+1,389,anthonytealv,2,2,0,2,2,1.0,0.0,False,externo,False,2024,0,1,
+1,390,why,2,2,0,2,2,2.0,0.0,False,externo,False,2013,0,1,
+1,391,wgsl-debug,1,1,0,1,1,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,392,ember-cli-nouislider,2,2,0,2,2,2.0,0.0,False,externo,False,2015,0,1,
+1,394,qsp,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,396,@abp/zxcvbn,1,1,1,1,1,0.0,0.0,True,interno,False,2023,78,1,(b) interno
+1,397,npm-demo-pkg-andeymei-88,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,398,apollo-codegen-flow-legacy,2,2,0,2,2,2.0,0.0,False,externo,False,2018,0,1,
+1,399,@cloudcannon/editable-regions,1,1,1,1,1,0.0,0.0,True,interno,False,2025,24,1,(b) interno
+1,400,glob-papandreou,1,1,0,1,1,1.0,0.0,False,externo,False,2013,0,1,
+1,401,@quenty/cli-output-helpers,5,1,1,1,1,1.0,0.0,False,externo,False,2022,293,1,
+1,402,util-log-timestamp,1,1,0,1,1,1.0,0.0,False,externo,False,2013,0,1,
+1,403,covershot,1,1,0,1,1,1.0,0.0,False,externo,False,2012,0,1,
+1,404,@web3-utnet-js/utils,7,1,1,1,1,0.0,0.0,True,interno,False,2024,13,1,(b) interno
+1,405,gulp-core-build-typescript,2,2,0,2,2,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,406,@beland/crypto,3,1,1,1,1,1.0,0.0,False,externo,False,2023,28,1,
+1,407,@hexajs/hexa,1,1,0,1,1,0.0,0.0,True,interno,False,2025,1,1,(b) interno
+1,408,isomorphic-blob,1,1,0,1,1,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,409,petitjs,1,1,0,1,1,0.0,0.0,True,interno,False,2022,0,1,(b) interno
+1,411,smartlocks,1,1,0,1,1,0.0,0.0,True,interno,False,2024,0,1,(b) interno
+1,412,jvmpin,1,1,0,1,1,1.0,0.0,False,externo,False,2012,0,1,
+1,413,ovh-iconlib-provider-storage,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,414,@pega/cosmos-react-cs,1,1,1,1,1,1.0,0.0,False,externo,False,2020,36,1,
+1,415,cfgrammar-tool,1,1,0,1,1,1.0,0.0,False,externo,False,2015,0,1,
+1,416,ivy-language,1,1,0,1,1,1.0,0.0,False,externo,False,2022,0,1,
+1,417,@rocketmakers/shell-commands,11,2,1,2,2,1.0,0.0,False,externo,False,2019,78,1,
+1,418,yod,1,1,0,1,1,0.0,0.0,True,interno,False,2015,0,1,(b) interno
+1,419,@legal-labs/pdf-to-png,1,1,1,1,1,1.0,0.0,False,externo,False,2018,9,1,
+1,420,syn-auth,3,3,0,3,3,1.0,0.0,False,externo,False,2016,0,1,
+1,421,secure-chance,1,1,0,1,1,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+1,422,@uiw/react-copy-to-clipboard,1,1,1,1,1,0.0,0.0,True,interno,False,2020,245,1,(b) interno
+1,423,cyto-middleware,3,3,0,3,3,1.0,0.0,False,externo,False,2024,0,1,
+1,425,@marsaud/smb2-promise,2,2,1,2,2,2.0,0.0,False,externo,False,2015,3,1,
+1,426,playwriter,3,3,0,3,3,3.0,0.0,False,externo,False,2025,0,1,
+1,427,skip-iterator,1,1,0,1,1,1.0,0.0,False,externo,False,2014,0,1,
+1,428,reapp-ryd0rz-ui,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,429,typera-idonttrustlikethat-common,2,2,0,2,2,0.0,0.0,True,interno,False,2021,0,1,(b) interno
+1,430,electrode-ota-server-public,1,1,0,1,1,0.0,0.0,True,interno,False,2017,0,1,(b) interno
+1,432,create-use-router,1,1,0,1,1,0.0,0.0,True,interno,False,2020,0,1,(b) interno
+1,433,@labelbee/lb-annotation,2,1,1,1,1,1.0,0.0,False,externo,False,2021,4,1,
+1,434,ransac-linear-fit,1,1,0,1,1,0.0,0.0,True,interno,False,2016,0,1,(b) interno
+1,435,rc-audio,2,2,0,2,2,2.0,0.0,False,externo,False,2018,0,1,
+1,436,spire-plugin-eslint,1,1,0,1,1,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+1,437,@openenergytools/oscd-action-pane,1,1,1,1,1,1.0,0.0,False,externo,False,2025,18,1,
+1,438,readable-http-codes,1,1,0,1,1,1.0,0.0,False,externo,False,2022,0,1,
+1,439,strxml,3,3,0,3,3,2.0,0.0,False,externo,False,2014,0,1,
+1,440,shiny-express-errors,3,3,0,3,3,3.0,0.0,False,externo,False,2015,0,1,
+1,441,masm-winston-logstash,1,1,0,1,1,0.0,0.0,True,interno,False,2014,0,1,(b) interno
+1,442,eslint-config-itrex-react,1,1,0,1,1,0.0,0.0,True,interno,False,2019,0,1,(b) interno
+2,1,rettime,5,5,0,5,5,2.0,0.0,False,externo,False,2024,0,2,
+2,2,simple-js-sha2-256,5,5,0,5,5,1.0,0.0,False,externo,False,2019,0,2,
+2,4,component-align,4,4,0,4,4,0.0,0.0,True,interno,False,2016,0,2,(b) interno
+2,5,cytoscape-svg,9,9,0,9,9,9.0,0.0,False,externo,False,2018,0,2,
+2,6,string-stream,11,11,0,11,11,8.0,0.0,False,externo,False,2013,0,2,
+2,7,@uiw/react-color-hue,15,10,1,10,8,5.0,0.0,False,externo,False,2021,245,2,
+2,8,@dazn/lambda-powertools-logger,19,8,1,8,8,8.0,0.0,False,externo,False,2019,39,2,
+2,9,async-execute,10,10,0,10,10,4.0,0.0,False,externo,False,2018,0,2,
+2,10,react-pdf-fns,4,4,0,4,4,0.0,0.0,True,interno,False,2022,0,2,(b) interno
+2,12,@tanstack/solid-query,15,15,1,15,14,13.0,0.0,False,externo,False,2022,366,2,
+2,13,approvals,5,5,0,5,5,3.0,0.0,False,externo,False,2013,0,2,
+2,14,@wprdc-types/connections,14,14,1,14,14,0.0,0.0,True,interno,False,2022,48,2,(b) interno
+2,15,react-social-media-embed,18,18,0,18,15,15.0,0.0,False,externo,False,2022,0,2,
+2,16,split-string-or-buffer-once-pmb,9,9,0,9,9,0.0,0.0,True,interno,False,2019,0,2,(b) interno
+2,17,@ash.ts/ash,9,9,1,9,8,8.0,0.0,False,externo,False,2019,7,2,
+2,18,cron-cluster,4,4,0,4,2,2.0,0.0,False,externo,False,2015,0,1,(a) baja al tramo 1
+2,19,binary-version-reader,6,6,0,6,6,4.0,0.0,False,externo,False,2015,0,2,
+2,20,ask-sdk-dynamodb-persistence-adapter,9,9,0,9,9,8.0,0.0,False,externo,False,2018,0,2,
+2,21,timeline-state-resolver-types,7,7,0,7,7,3.0,0.0,False,externo,False,2018,0,2,
+2,22,tt-ide-cli,15,15,0,15,14,14.0,0.0,False,externo,False,2020,0,2,
+2,23,appstore-connect-sdk,6,6,0,6,6,5.0,0.0,False,externo,False,2023,0,2,
+2,24,math-float64-from-words,6,6,0,6,6,1.0,0.0,False,externo,False,2016,0,2,
+2,25,textlint-rule-ja-space-after-exclamation,5,5,0,5,5,3.0,0.0,False,externo,False,2016,0,2,
+2,26,ssr-deepclone,9,9,0,9,9,2.0,0.0,False,externo,False,2022,0,2,
+2,27,simple-dropzone,14,14,0,14,14,14.0,0.0,False,externo,False,2018,0,2,
+2,28,node-weixin-settings,9,9,0,9,9,3.0,0.0,False,externo,False,2015,0,2,
+2,29,untildify-commonjs-freda-batz,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,30,urlpars3r,5,5,0,5,5,4.0,0.0,False,externo,False,2024,0,2,
+2,31,pixl-server-web,4,4,0,4,4,3.0,0.0,False,externo,False,2015,0,2,
+2,32,flatten-brunch-map,5,5,0,5,5,2.0,0.0,False,externo,False,2016,0,2,
+2,33,@arr/every,4,4,1,4,4,3.0,0.0,False,externo,False,2017,18,2,
+2,35,@ionic-native/google-maps,9,9,1,9,8,8.0,0.0,False,externo,False,2017,309,2,
+2,36,lodash._objecttypes,9,9,0,9,5,4.0,0.0,False,externo,False,2013,0,2,
+2,37,react-odata,6,6,0,6,6,6.0,0.0,False,externo,False,2017,0,2,
+2,38,evgeny32-data,9,9,0,9,5,5.0,0.0,False,externo,False,2024,0,2,
+2,39,cttv.api,6,6,0,6,6,3.0,3.0,False,externo,False,2015,0,2,
+2,40,pi-lens,4,4,0,4,4,3.0,0.0,False,externo,False,2026,0,2,
+2,41,aps88tea77n,7,7,0,7,7,7.0,0.0,False,externo,False,2024,0,2,
+2,42,ora-maurice-wehner,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,43,@opentelemetry/sql-common,6,4,1,4,4,3.0,1.0,False,externo,False,2023,170,2,
+2,45,ui-container,7,7,0,7,0,,,,externo_A_0,False,2021,0,0,(a) externo en A 0
+2,46,fastbitset,8,8,0,8,8,8.0,0.0,False,externo,False,2015,0,2,
+2,47,gulp-nice-package,6,6,0,6,6,5.0,0.0,False,externo,False,2014,0,2,
+2,48,numbertwenty,4,4,0,4,4,0.0,0.0,True,interno,True,2024,0,2,(b) interno
+2,49,acerift-garap-tea,10,10,0,10,10,2.0,0.0,False,externo,False,2024,0,2,
+2,50,rms-meteor-console,6,6,0,6,6,0.0,0.0,True,interno,False,2018,0,2,(b) interno
+2,51,approximate-number,17,17,0,17,17,13.0,0.0,False,externo,False,2014,0,2,
+2,52,summon-ts,5,5,0,5,5,4.0,0.0,False,externo,False,2024,0,2,
+2,54,@ant-design/happy-work-theme,5,5,1,5,5,5.0,0.0,False,externo,False,2023,95,2,
+2,55,eden-array,5,5,0,5,5,0.0,0.0,True,interno,False,2014,0,2,(b) interno
+2,56,simple-validators,10,10,0,10,10,1.0,0.0,False,externo,False,2022,0,2,
+2,57,amqp-extension,4,4,0,4,4,0.0,0.0,True,interno,False,2021,0,2,(b) interno
+2,58,microseconds,18,18,0,18,18,17.0,0.0,False,externo,False,2014,0,2,
+2,60,osx-battery,7,7,0,7,7,5.0,0.0,False,externo,False,2015,0,2,
+2,61,uupaa.datatype.js,4,4,0,4,4,1.0,0.0,False,externo,False,2014,0,2,
+2,62,craydent.sortby,5,5,0,5,5,0.0,0.0,True,interno,True,2020,0,2,(b) interno
+2,63,spraypaint,8,8,0,8,8,7.0,0.0,False,externo,False,2018,0,2,
+2,64,the,6,6,0,6,6,6.0,0.0,False,externo,False,2013,0,2,
+2,65,translate-api,5,5,0,5,5,5.0,0.0,False,externo,False,2017,0,2,
+2,66,googlevideo,5,5,0,5,5,3.0,0.0,False,externo,False,2024,0,2,
+2,67,tap_parser,5,5,0,5,5,0.0,0.0,True,interno,False,2016,0,2,(b) interno
+2,68,scattermodels,4,4,0,4,3,1.0,0.0,False,externo,False,2018,0,1,(a) baja al tramo 1
+2,69,gatsby-source-airtable,9,9,0,9,9,9.0,0.0,False,externo,False,2017,0,2,
+2,70,minimal-event-emitter,4,4,0,4,4,3.0,0.0,False,externo,False,2015,0,2,
+2,71,ylh-quick-app-ad-sdk,4,4,0,4,4,4.0,0.0,False,externo,False,2023,0,2,
+2,72,orion-common,5,5,0,5,5,0.0,0.0,True,interno,False,2019,0,2,(b) interno
+2,73,dotize,7,7,0,7,7,7.0,0.0,False,externo,False,2015,0,2,
+2,74,digirati-bem-js,4,4,0,4,4,4.0,0.0,False,externo,False,2017,0,2,
+2,76,cool-path,8,8,0,8,8,8.0,0.0,False,externo,False,2019,0,2,
+2,77,random_sum_key,13,13,0,13,13,10.0,0.0,False,externo,False,2024,0,2,
+2,78,vso-node-api,7,7,0,7,6,4.0,0.0,False,externo,False,2015,0,2,
+2,79,graphback,6,6,0,6,6,2.0,0.0,False,externo,False,2019,0,2,
+2,80,@synthetixio/wei,17,14,1,14,14,14.0,0.0,False,externo,False,2021,61,2,
+2,81,@arcblock/forge-wallet,19,13,1,13,13,3.0,0.0,False,externo,False,2019,143,2,
+2,82,beasties,17,17,0,17,17,11.0,0.0,False,externo,False,2024,0,2,
+2,83,base64-emoji,4,4,0,4,4,3.0,0.0,False,externo,False,2015,0,2,
+2,85,mysql2-promise,13,13,0,13,13,13.0,0.0,False,externo,False,2015,0,2,
+2,86,pinf-it-package-insight,6,6,0,6,6,0.0,0.0,True,interno,False,2013,0,2,(b) interno
+2,87,volto-slate,6,6,0,6,6,2.0,0.0,False,externo,False,2020,0,2,
+2,88,deep-core,15,15,0,15,14,0.0,0.0,True,interno,False,2015,0,2,(b) interno
+2,89,raam,4,4,0,4,4,0.0,0.0,True,interno,False,2020,0,2,(b) interno
+2,90,humane-js,15,15,0,15,15,15.0,0.0,False,externo,False,2011,0,2,
+2,91,enml-js,5,5,0,5,5,5.0,0.0,False,externo,False,2013,0,2,
+2,92,argparse-lori-conn,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,93,summarize,4,4,0,4,4,4.0,0.0,False,externo,False,2014,0,2,
+2,94,cls-middleware,4,4,0,4,4,4.0,0.0,False,externo,False,2013,0,2,
+2,95,@pirxpilot/cmake-js,5,4,1,4,4,2.0,0.0,False,externo,False,2018,69,2,
+2,96,eslint-plugin-no-cyrillic-string,4,4,0,4,4,4.0,0.0,False,externo,False,2018,0,2,
+2,97,@azure/monitor-ingestion,5,5,1,5,5,5.0,0.0,False,externo,False,2022,879,2,
+2,98,chatgpt-io,4,4,0,4,4,4.0,0.0,False,externo,False,2022,0,2,
+2,99,revolt,6,6,0,6,6,3.0,0.0,False,externo,False,2014,0,2,
+2,100,planett-style,12,12,0,12,12,0.0,0.0,True,interno,False,2016,0,2,(b) interno
+2,101,azure-arm-cdn,5,5,0,5,5,3.0,0.0,False,externo,False,2016,0,2,
+2,102,ampersand-input-view,10,10,0,10,10,10.0,0.0,False,externo,False,2014,0,2,
+2,103,ssjs-data,4,4,0,4,4,0.0,0.0,True,interno,False,2026,0,2,(b) interno
+2,104,signal,15,15,0,15,15,1.0,0.0,False,externo,False,2012,0,2,
+2,105,datetime-difference,6,6,0,6,6,6.0,0.0,False,externo,False,2017,0,2,
+2,107,pessimist,4,4,0,4,4,4.0,0.0,False,externo,False,2013,0,2,
+2,108,mojave,9,9,0,9,9,3.0,0.0,False,externo,False,2015,0,2,
+2,109,commander-lewis-white,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,110,react-native-dash,17,17,0,17,17,17.0,0.0,False,externo,False,2016,0,2,
+2,111,unique-username-generator,18,18,0,18,18,18.0,0.0,False,externo,False,2021,0,2,
+2,112,aws-embedded-metrics,17,17,0,17,17,16.0,0.0,False,externo,False,2019,0,2,
+2,113,resume-to-html,12,12,0,12,12,10.0,0.0,False,externo,False,2014,0,2,
+2,114,classy-solid,7,7,0,7,7,3.0,0.0,False,externo,False,2022,0,2,
+2,115,semantic-release-replace-plugin,11,11,0,11,11,11.0,0.0,False,externo,False,2023,0,2,
+2,117,omnibelt,5,5,0,5,5,3.0,0.0,False,externo,False,2018,0,2,
+2,118,@dxatscale/sfdc-soup,5,4,1,4,4,4.0,0.0,False,externo,False,2022,8,2,
+2,119,node-sspi,8,8,0,8,7,7.0,0.0,False,externo,False,2014,0,2,
+2,120,uniswap-v2-loader,7,7,0,7,7,0.0,0.0,True,interno,False,2026,0,2,(b) interno
+2,121,@titaniumnetwork-dev/ultraviolet,7,7,0,7,7,7.0,0.0,False,externo,False,2022,1,2,
+2,122,tailwindcss-classnames,13,13,0,13,13,13.0,0.0,False,externo,False,2020,0,2,
+2,123,change-this,6,6,0,6,6,6.0,0.0,False,externo,False,2021,0,2,
+2,124,nested-objects,6,6,0,6,6,5.0,0.0,False,externo,False,2014,0,2,
+2,125,my-awesome-greeter,6,6,0,6,6,6.0,0.0,False,externo,False,2018,0,2,
+2,127,discover-path,4,4,0,4,4,3.0,0.0,False,externo,False,2021,0,2,
+2,128,@spectrum-css/tokens,8,4,1,4,4,4.0,0.0,False,externo,False,2022,119,2,
+2,129,ng2-truncate,8,8,0,8,8,8.0,0.0,False,externo,False,2016,0,2,
+2,130,@salesforce/plugin-limits,6,5,1,5,5,3.0,0.0,False,externo,False,2020,590,2,
+2,131,@openassistant/core,5,4,1,4,4,4.0,0.0,False,externo,False,2024,19,2,
+2,132,@microsoft/eslint-formatter-sarif,7,7,1,7,7,7.0,0.0,False,externo,False,2019,970,2,
+2,133,vue-autonumeric,4,4,0,4,4,4.0,0.0,False,externo,False,2017,0,2,
+2,134,massa-web3-jordan-will,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,135,dblink-core,7,7,0,7,7,0.0,0.0,True,interno,False,2024,0,2,(b) interno
+2,136,tangle-config,6,6,0,6,6,0.0,0.0,True,interno,False,2014,0,2,(b) interno
+2,137,ember-drag-sort,11,11,0,11,11,11.0,0.0,False,externo,False,2017,0,2,
+2,138,@pgpm/object-store,5,4,1,4,4,0.0,0.0,True,interno,False,2026,38,2,(b) interno
+2,139,zana-util,4,4,0,4,4,0.0,0.0,True,interno,False,2015,0,2,(b) interno
+2,142,to-float32,4,4,0,4,4,1.0,0.0,False,externo,False,2017,0,2,
+2,143,bem-mongo,5,5,0,5,5,0.0,0.0,True,interno,False,2016,0,2,(b) interno
+2,144,assert-fn,10,10,0,10,10,0.0,0.0,True,interno,False,2024,0,2,(b) interno
+2,145,bitcoin-tx-hex-to-json,9,9,0,9,9,3.0,0.0,False,externo,False,2015,0,2,
+2,146,caldate,4,4,0,4,4,3.0,0.0,False,externo,False,2016,0,2,
+2,147,@xcrap/extractor,5,5,1,5,5,0.0,0.0,True,interno,False,2026,20,2,(b) interno
+2,148,analsorhost-simple-bs-mrs.-shari,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,149,cheque,5,5,0,5,5,0.0,0.0,True,interno,False,2014,0,2,(b) interno
+2,150,stitch-glenda-hand,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,151,react-latex,6,6,0,6,6,6.0,0.0,False,externo,False,2015,0,2,
+2,152,gulp-remove-logging,4,4,0,4,4,4.0,0.0,False,externo,False,2016,0,2,
+2,153,hongfangze-filestream,7,7,0,7,7,0.0,0.0,True,interno,False,2025,0,2,(b) interno
+2,154,arpeecee,4,4,0,4,4,3.0,0.0,False,externo,False,2020,0,2,
+2,155,sonus,5,5,0,5,5,5.0,0.0,False,externo,False,2016,0,2,
+2,156,@ngify/http,7,4,1,4,4,3.0,0.0,False,externo,False,2021,8,2,
+2,157,@querycap-dev/generate-svg2tsx,4,4,1,4,4,4.0,0.0,False,externo,False,2020,18,2,
+2,158,date-difference,12,12,0,12,12,12.0,0.0,False,externo,False,2015,0,2,
+2,159,le-acme-core,11,11,0,11,11,10.0,0.0,False,externo,False,2016,0,2,
+2,160,@shisongyan/react-org-chart,4,4,1,4,4,4.0,0.0,False,externo,False,2019,2,2,
+2,161,dcms-module-quartz,4,4,0,4,4,1.0,0.0,False,externo,True,2020,0,2,(c) marcado por v1
+2,162,web-tree-sitter-sfapex,5,5,0,5,5,3.0,0.0,False,externo,False,2023,0,2,
+2,163,@helios-lang/compiler,5,4,1,4,4,3.0,0.0,False,externo,False,2023,30,2,
+2,164,lil_,6,6,0,6,6,0.0,0.0,True,interno,False,2012,0,2,(b) interno
+2,165,svg-outline-stroke,6,6,0,6,6,4.0,0.0,False,externo,False,2017,0,2,
+2,166,colon-template,4,4,0,4,4,2.0,0.0,False,externo,False,2016,0,2,
+2,167,@pie-lib/translator,15,9,1,9,9,9.0,0.0,False,externo,False,2023,50,2,
+2,168,micro-spelling-correcter,5,5,0,5,5,5.0,0.0,False,externo,False,2020,0,2,
+2,169,everyday-node,5,5,0,5,5,0.0,0.0,True,interno,False,2022,0,2,(b) interno
+2,170,natgeo-wallpaper-diane-abernathy,8,8,0,8,8,8.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,172,@positive-numbers/six,9,9,1,9,8,0.0,0.0,True,interno,False,2025,102,2,(b) interno
+2,173,urbit-ob,10,10,0,10,10,7.0,0.0,False,externo,False,2018,0,2,
+2,174,ibc-monitor-types,5,5,0,5,5,0.0,0.0,True,interno,False,2021,0,2,(b) interno
+2,175,vuetify-datetime-picker,10,10,0,10,9,9.0,0.0,False,externo,False,2018,0,2,
+2,176,@any-touch/pan,14,14,1,14,14,12.0,0.0,False,externo,False,2020,25,2,
+2,178,devsig-dr.-alexandra,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,179,clipboard-listener,4,4,0,4,4,4.0,0.0,False,externo,False,2020,0,2,
+2,180,tslint-xo,10,10,0,10,10,10.0,0.0,False,externo,False,2017,0,2,
+2,181,humble-localstorage,17,17,0,17,17,13.0,0.0,False,externo,False,2015,0,2,
+2,182,markdown-it-center-text,11,11,0,11,11,10.0,0.0,False,externo,False,2016,0,2,
+2,183,@vvi/log,9,5,1,5,4,0.0,0.0,True,interno,False,2026,20,2,(b) interno
+2,185,@ckeditor/ckeditor5-bookmark,5,5,1,5,5,4.0,0.0,False,externo,False,2024,134,2,
+2,186,@pothos/plugin-scope-auth,5,5,1,5,4,3.0,0.0,False,externo,False,2022,31,2,
+2,187,temper-sip,4,4,0,4,4,4.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,188,loginovy-js,7,7,0,7,6,6.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,189,valid,4,4,0,4,4,2.0,0.0,False,externo,False,2012,0,2,
+2,190,browserslist-config-google,6,6,0,6,6,6.0,0.0,False,externo,False,2017,0,2,
+2,191,@chakra-ui/dom-utils,9,5,1,5,5,5.0,0.0,False,externo,False,2022,169,2,
+2,192,html-substring,4,4,0,4,4,4.0,0.0,False,externo,False,2018,0,2,
+2,193,monads-io-lyle-lesch,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,194,myreactnativeweb,7,7,0,7,7,0.0,0.0,True,interno,False,2024,0,2,(b) interno
+2,195,@mmomtchev/prebuild-install,5,4,1,4,4,2.0,0.0,False,externo,False,2024,16,2,
+2,196,missionlog-dave-denesik-wisoky,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,197,process-streams,5,5,0,5,5,4.0,0.0,False,externo,False,2014,0,2,
+2,198,lice-js,4,4,0,4,4,4.0,0.0,False,externo,False,2013,0,2,
+2,199,atem-state,4,4,0,4,4,4.0,0.0,False,externo,False,2018,0,2,
+2,200,bootstrap-validator,10,10,0,10,10,10.0,0.0,False,externo,False,2015,0,2,
+2,203,astraljs-ms.-lydia,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,204,@jsdevtools/version-bump-prompt,5,5,1,5,5,4.0,0.0,False,externo,False,2020,25,2,
+2,205,takoland-orville-schuppe,8,8,0,8,8,8.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,206,cm-apptudio-ui,5,5,0,5,3,1.0,0.0,False,externo,False,2018,0,1,(a) baja al tramo 1
+2,207,@xieyuheng/test-runner,11,5,1,5,5,0.0,0.0,True,interno,False,2020,67,2,(b) interno
+2,208,enb-postcss,5,5,0,5,5,5.0,0.0,False,externo,False,2015,0,2,
+2,209,oya-ann,6,6,0,6,6,0.0,0.0,True,interno,False,2018,0,2,(b) interno
+2,210,@ganache/secp256k1,8,5,1,5,5,5.0,0.0,False,externo,False,2021,22,2,
+2,211,cloudform,10,10,0,10,10,10.0,0.0,False,externo,False,2017,0,2,
+2,212,jsx-dom-cjs,8,8,0,8,8,8.0,0.0,False,externo,False,2021,0,2,
+2,213,@x-oasis/default-value,5,4,1,4,4,1.0,0.0,False,externo,False,2023,76,2,
+2,214,node-web-stream-adapters,7,7,0,7,7,2.0,0.0,False,externo,False,2024,0,2,
+2,215,synonomous,4,4,0,4,4,3.0,0.0,False,externo,False,2018,0,2,
+2,216,commander-doris-von,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,217,strata,7,7,0,7,7,7.0,0.0,False,externo,False,2011,0,2,
+2,218,mui-phone-number,4,4,0,4,4,4.0,0.0,False,externo,False,2021,0,2,
+2,219,owski-apply,4,4,0,4,4,0.0,0.0,True,interno,False,2015,0,2,(b) interno
+2,220,secure-web-storage,10,10,0,10,10,10.0,0.0,False,externo,False,2017,0,2,
+2,221,pixel-getter,5,5,0,5,5,4.0,0.0,False,externo,False,2014,0,2,
+2,222,@pubsweet/model-user,4,4,1,4,4,4.0,0.0,False,externo,False,2018,30,2,
+2,223,@ioredis/commands,18,18,1,18,16,13.0,2.0,False,externo,False,2022,3,2,
+2,224,@pnpm/fs.find-packages,8,6,1,6,6,5.0,1.0,False,externo,False,2022,462,2,
+2,225,unws,10,10,0,10,10,10.0,0.0,False,externo,False,2023,0,2,
+2,226,@styled-system/layout,5,5,1,5,5,4.0,0.0,False,externo,False,2019,20,2,
+2,227,node-unifi,12,12,0,12,12,12.0,0.0,False,externo,False,2017,0,2,
+2,228,sprucecss-jill-reynolds,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,230,cypress-terminal-report,5,5,0,5,5,5.0,0.0,False,externo,False,2020,0,2,
+2,231,pip-services4-gcp-node,9,9,0,9,9,0.0,0.0,True,interno,False,2023,0,2,(b) interno
+2,232,upload-widget-jerald-russel,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,233,rescript-schema,6,6,0,6,6,5.0,0.0,False,externo,False,2023,0,2,
+2,234,@xuanvufsv/imgpack,5,4,1,4,4,1.0,0.0,False,externo,False,2024,2,2,
+2,235,searchtabular,9,9,0,9,9,8.0,0.0,False,externo,False,2016,0,2,
+2,236,@preact-signals/safe-react,14,14,1,14,14,14.0,0.0,False,externo,False,2023,4,2,
+2,237,sbx-react-tooltip,6,6,0,6,6,0.0,0.0,True,interno,False,2020,0,2,(b) interno
+2,238,@react-email/img,11,9,1,9,7,7.0,0.0,False,externo,False,2022,31,2,
+2,239,digirati-annotation-components,5,5,0,5,5,0.0,0.0,True,interno,False,2017,0,2,(b) interno
+2,240,mozilla-runner,5,5,0,5,5,4.0,0.0,False,externo,False,2013,0,2,
+2,241,@canton-network/wallet-sdk,9,5,1,5,5,5.0,0.0,False,externo,False,2025,47,2,
+2,242,@becklyn/translator,6,6,1,6,6,6.0,0.0,False,externo,False,2019,34,2,
+2,243,run-middleware,8,8,0,8,8,8.0,0.0,False,externo,False,2016,0,2,
+2,244,cabal-client,7,7,0,7,7,5.0,0.0,False,externo,False,2019,0,2,
+2,245,@zcorky/is,27,15,1,15,15,0.0,0.0,True,interno,False,2018,62,2,(b) interno
+2,246,s3-append,4,4,0,4,4,3.0,0.0,False,externo,False,2016,0,2,
+2,247,object-assign-x,4,4,0,4,4,0.0,0.0,True,interno,False,2017,0,2,(b) interno
+2,248,@parcel/reporter-bundle-analyzer,6,6,1,6,6,6.0,0.0,False,externo,False,2020,210,2,
+2,249,nvison-obj-class,8,8,0,8,8,0.0,0.0,True,interno,False,2021,0,2,(b) interno
+2,250,smoosh,11,11,0,11,11,9.0,2.0,False,externo,False,2011,0,2,
+2,251,electrode-archetype-opt-sass,4,4,0,4,4,2.0,0.0,False,externo,False,2018,0,2,
+2,252,windows.data.xml.dom,5,5,0,5,5,0.0,0.0,True,interno,False,2014,0,2,(b) interno
+2,253,corejs-typeahead,16,16,0,16,15,15.0,0.0,False,externo,False,2016,0,2,
+2,254,@progress/kendo-dropdowns-vue-wrapper,7,7,1,7,4,4.0,0.0,False,externo,False,2017,287,2,
+2,255,svn-project-root,7,7,0,7,7,4.0,0.0,False,externo,False,2014,0,2,
+2,257,@web3modal/scaffold-utils,23,14,1,14,14,14.0,0.0,False,externo,False,2023,48,2,
+2,259,react-html-id,9,9,0,9,8,8.0,0.0,False,externo,False,2017,0,2,
+2,260,inquirer-checkbox-search,4,4,0,4,4,4.0,0.0,False,externo,False,2017,0,2,
+2,261,ts-stream,12,12,0,12,12,12.0,0.0,False,externo,False,2015,0,2,
+2,262,rustbn-wasm,5,5,0,5,5,4.0,0.0,False,externo,False,2023,0,2,
+2,264,hercule,6,6,0,6,6,6.0,0.0,False,externo,False,2014,0,2,
+2,265,sha256-hmac-key-2019-context,4,4,0,4,4,4.0,0.0,False,externo,False,2021,0,2,
+2,266,jsonml-to-react-component,6,6,0,6,5,5.0,0.0,False,externo,False,2016,0,2,
+2,267,tcomb-form-native,8,8,0,8,8,7.0,0.0,False,externo,False,2015,0,2,
+2,268,@vitest/mocker,15,13,1,13,11,6.0,0.0,False,externo,False,2024,22,2,
+2,269,@carbon/charts-svelte,4,4,1,4,4,4.0,0.0,False,externo,False,2020,93,2,
+2,270,supports-color-gerald-macgyver,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,271,computed-styles,7,7,0,7,7,5.0,0.0,False,externo,False,2015,0,2,
+2,273,markdox,14,14,0,14,14,14.0,0.0,False,externo,False,2012,0,2,
+2,274,slana,6,6,0,6,6,2.0,0.0,False,externo,False,2016,0,2,
+2,275,@realm/fetch,4,4,1,4,4,3.0,0.0,False,externo,False,2024,11,2,
+2,276,twlv-logger,7,7,0,7,7,0.0,0.0,True,interno,False,2017,0,2,(b) interno
+2,277,nestjs-config-lib,6,6,0,6,6,0.0,0.0,True,interno,False,2023,0,2,(b) interno
+2,278,load-cfg,6,6,0,6,6,5.0,0.0,False,externo,False,2018,0,2,
+2,280,database-ql,5,5,0,5,5,3.0,0.0,False,externo,False,2021,0,2,
+2,281,xueyan-react-style,6,6,0,6,6,0.0,0.0,True,interno,False,2022,0,2,(b) interno
+2,282,easy-email-extensions,7,7,0,7,7,7.0,0.0,False,externo,False,2021,0,2,
+2,283,lit-connect-modal,18,18,0,18,18,18.0,0.0,False,externo,False,2022,0,2,
+2,284,herb-build-utils,7,7,0,7,7,0.0,0.0,True,interno,False,2019,0,2,(b) interno
+2,285,@tinyhttp/logger,8,8,1,8,8,8.0,0.0,False,externo,False,2020,32,2,
+2,286,@nrwl/next,10,10,1,10,10,10.0,0.0,False,externo,False,2019,56,2,
+2,287,@react-spectrum/label,5,4,1,4,4,3.0,0.0,False,externo,False,2020,72,2,
+2,288,ergo-agent-pay,6,6,0,6,6,0.0,0.0,True,interno,False,2026,0,2,(b) interno
+2,289,ht,5,5,0,5,5,5.0,0.0,False,externo,False,2013,0,2,
+2,290,rehype-remove-empty-attribute,6,6,0,6,6,5.0,0.0,False,externo,False,2016,0,2,
+2,291,manifetch,4,4,0,4,4,0.0,0.0,True,interno,False,2021,0,2,(b) interno
+2,292,xrpl-accountlib,6,6,0,6,6,6.0,0.0,False,externo,False,2019,0,2,
+2,293,@heroui/link,12,12,1,12,11,11.0,0.0,False,externo,False,2025,95,2,
+2,294,fibrous,13,13,0,13,12,11.0,1.0,False,externo,False,2012,0,2,
+2,295,pdf3json,4,4,0,4,4,3.0,0.0,False,externo,False,2014,0,2,
+2,296,function-exec-sync,5,5,0,5,5,0.0,0.0,True,interno,False,2022,0,2,(b) interno
+2,297,@titanium/turbo,57,12,1,12,12,0.0,0.0,True,interno,False,2019,52,2,(b) interno
+2,298,@kartotherian/tilelive-tmsource,6,5,1,5,5,0.0,0.0,True,interno,False,2018,34,2,(b) interno
+2,299,thunderstorm-willard-lesch,9,9,0,9,9,8.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,300,@moolam/contract-conformance,8,4,1,4,4,0.0,0.0,True,interno,False,2026,15,2,(b) interno
+2,301,retext-syntax-mentions,9,9,0,9,9,9.0,0.0,False,externo,False,2016,0,2,
+2,302,@makestory/config,13,12,1,12,12,0.0,0.0,True,interno,False,2024,3,2,(b) interno
+2,303,react-native-shake,12,12,0,12,11,11.0,0.0,False,externo,False,2017,0,2,
+2,304,nomocas-utils,8,8,0,8,8,0.0,0.0,True,interno,False,2016,0,2,(b) interno
+2,305,@pksilen/reactive-js,4,4,0,4,4,0.0,0.0,True,interno,False,2020,1,2,(b) interno
+2,306,buffer-json-encoding,10,10,0,10,9,9.0,0.0,False,externo,False,2019,0,2,
+2,307,@iframely/embed.js,12,12,0,12,12,12.0,0.0,False,externo,False,2018,1,2,
+2,308,jojs,8,8,0,8,8,8.0,0.0,False,externo,False,2019,0,2,
+2,309,demo-npm-jesse-2,5,5,0,5,5,5.0,0.0,False,externo,False,2023,0,2,
+2,310,gatsby-plugin-polyfill-io,8,8,0,8,7,7.0,0.0,False,externo,False,2018,0,2,
+2,311,grab-bcv,5,5,0,5,5,5.0,0.0,False,externo,False,2026,0,2,
+2,312,@tarojs/plugin-platform-harmony-hybrid,14,14,1,14,14,14.0,0.0,False,externo,False,2024,140,2,
+2,314,@reecelucas/react-use-hotkeys,8,8,1,8,8,8.0,0.0,False,externo,False,2019,2,2,
+2,315,populate-env,6,6,0,6,6,0.0,0.0,True,interno,False,2022,0,2,(b) interno
+2,316,@zendeskgarden/react-dropdowns,6,6,1,6,6,6.0,0.0,False,externo,False,2019,83,2,
+2,317,mimetypes,5,5,0,5,5,4.0,0.0,False,externo,False,2014,0,2,
+2,318,seditor-core,5,5,0,5,5,0.0,0.0,True,interno,False,2026,0,2,(b) interno
+2,320,webpack-merge-and-include-globally,7,7,0,7,7,7.0,0.0,False,externo,False,2017,0,2,
+2,322,typed-jsonfile,7,7,0,7,7,1.0,0.0,False,externo,False,2021,0,2,
+2,323,@gnolang/tm2-js-client,5,4,1,4,4,4.0,0.0,False,externo,False,2023,5,2,
+2,324,pxls,5,5,0,5,5,0.0,0.0,True,interno,False,2018,0,2,(b) interno
+2,325,@push.rocks/npmextra,5,4,1,4,4,0.0,0.0,True,interno,False,2023,184,2,(b) interno
+2,326,laxar-uikit,5,5,0,5,5,0.0,0.0,True,interno,False,2015,0,2,(b) interno
+2,327,react-native-navbar,11,11,0,11,11,11.0,0.0,False,externo,False,2015,0,2,
+2,328,@deno/sham-weakref,5,5,1,5,5,5.0,0.0,False,externo,False,2022,26,2,
+2,329,vigour-event,4,4,0,4,4,0.0,0.0,True,interno,False,2016,0,2,(b) interno
+2,330,react-eva-icons,8,8,0,8,8,8.0,0.0,False,externo,False,2018,0,2,
+2,331,@shushu.pro/adapter,5,4,1,4,3,0.0,0.0,True,interno,False,2020,20,1,(a) baja al tramo 1
+2,332,vue-propsync,6,6,0,6,6,6.0,0.0,False,externo,False,2018,0,2,
+2,333,profanity-util,4,4,0,4,4,3.0,0.0,False,externo,False,2014,0,2,
+2,334,node-pdftk,14,14,0,14,13,13.0,0.0,False,externo,False,2017,0,2,
+2,335,sprotty-theia,6,6,0,6,6,4.0,0.0,False,externo,False,2018,0,2,
+2,336,ravencore-lib,7,7,0,7,7,3.0,0.0,False,externo,False,2018,0,2,
+2,337,styles,7,7,0,7,6,6.0,0.0,False,externo,False,2013,0,2,
+2,338,svg-classic-sprite-loader,4,4,0,4,4,3.0,0.0,False,externo,False,2018,0,2,
+2,339,expressio,4,4,0,4,4,0.0,0.0,True,interno,False,2017,0,2,(b) interno
+2,340,inspect-property,4,4,0,4,4,3.0,0.0,False,externo,True,2017,0,2,(c) marcado por v1
+2,341,askingbot3,17,17,0,17,17,16.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,342,@improbable-eng/grpc-web-react-native-transport,4,4,1,4,4,4.0,0.0,False,externo,False,2019,4,2,
+2,344,allong.es,5,5,0,5,5,4.0,0.0,False,externo,False,2013,0,2,
+2,345,rackspace-shared-utils,6,6,0,6,6,6.0,0.0,False,externo,False,2012,0,2,
+2,346,ssb-marked,10,10,0,10,10,7.0,0.0,False,externo,False,2015,0,2,
+2,348,winston-meta-wrapper,17,17,0,17,17,5.0,0.0,False,externo,False,2016,0,2,
+2,350,ember-sinon,9,9,0,9,9,9.0,0.0,False,externo,False,2014,0,2,
+2,351,react-easy-infinite-scroll-hook,8,8,0,8,8,8.0,0.0,False,externo,False,2022,0,2,
+2,352,@nfteyez/sol-rayz,9,8,1,8,8,8.0,0.0,False,externo,False,2021,3,2,
+2,353,officecrypto-tool,8,8,0,8,8,7.0,0.0,False,externo,False,2023,0,2,
+2,354,numcal,16,16,0,16,16,0.0,0.0,True,interno,False,2015,0,2,(b) interno
+2,355,ass-compiler,12,12,0,12,12,12.0,0.0,False,externo,False,2017,0,2,
+2,356,caccl-send-request,8,8,0,8,8,0.0,0.0,True,interno,False,2018,0,2,(b) interno
+2,357,happiness,4,4,0,4,4,4.0,0.0,False,externo,False,2015,0,2,
+2,358,react-native-iap,10,10,0,10,10,10.0,0.0,False,externo,False,2017,0,2,
+2,359,quickjs-emscripten-sync,7,7,0,7,7,6.0,0.0,False,externo,False,2021,0,2,
+2,360,commonform-hash,6,6,0,6,6,0.0,0.0,True,interno,False,2015,0,2,(b) interno
+2,361,toredo-list-aodpi,15,15,0,15,15,15.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,363,gatsby-plugin-disqus,13,13,0,13,13,13.0,0.0,False,externo,False,2019,0,2,
+2,364,docparse-bills-imacros,4,4,0,4,4,0.0,0.0,True,interno,False,2013,0,2,(b) interno
+2,365,@iconify-json/emojione-v1,4,4,1,4,2,2.0,0.0,False,externo,False,2021,238,1,(a) baja al tramo 1
+2,366,@mojojs/path,12,7,1,7,7,4.0,0.0,False,externo,False,2021,12,2,
+2,367,pareto-application-api,11,11,0,11,11,0.0,0.0,True,interno,False,2026,0,2,(b) interno
+2,368,storybook-addon-intl,4,4,0,4,4,4.0,0.0,False,externo,False,2017,0,2,
+2,369,@dopplerhq/node-sdk,7,7,1,7,7,7.0,0.0,False,externo,False,2023,4,2,
+2,370,@executor-js/sdk,15,4,1,4,4,4.0,0.0,False,externo,False,2026,19,2,
+2,371,ng-annotate-patched,15,15,0,15,15,15.0,0.0,False,externo,False,2017,0,2,
+2,372,msw-cecilia-mayert,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,373,tiny-injector,6,6,0,6,6,0.0,0.0,True,interno,False,2022,0,2,(b) interno
+2,374,can-types,10,10,0,10,10,10.0,0.0,False,externo,False,2016,0,2,
+2,375,firan-logging-mr.-james,18,18,0,18,18,18.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,376,babel-plugin-flow-runtime,15,15,0,15,15,15.0,0.0,False,externo,False,2016,0,2,
+2,377,@mathieustan/vue-datepicker,4,4,1,4,4,4.0,0.0,False,externo,False,2019,4,2,
+2,378,screwdriver-config-parser,5,5,0,5,5,2.0,0.0,False,externo,False,2016,0,2,
+2,379,ip-anonymize,11,11,0,11,11,11.0,0.0,False,externo,False,2018,0,2,
+2,380,refcounter,5,5,0,5,5,4.0,0.0,False,externo,False,2024,0,2,
+2,381,md5hex,16,16,0,16,12,12.0,0.0,False,externo,False,2015,0,2,
+2,382,@beisen-phoenix/tag,14,8,1,8,8,2.0,0.0,False,externo,False,2019,188,2,
+2,383,csv-parse-sara-walter,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,384,apib2swagger,9,9,0,9,9,9.0,0.0,False,externo,False,2015,0,2,
+2,385,glsl-token-depth,6,6,0,6,6,4.0,0.0,False,externo,False,2014,0,2,
+2,386,@hono/trpc-server,15,15,1,15,14,12.0,0.0,False,externo,False,2023,55,2,
+2,387,glsl-read-float,5,5,0,5,5,4.0,0.0,False,externo,False,2014,0,2,
+2,388,node-duration,4,4,0,4,4,4.0,0.0,False,externo,False,2019,0,2,
+2,389,emmy-dom-lester-bogan,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,390,sa-prototype,4,4,0,4,4,0.0,0.0,True,interno,False,2016,0,2,(b) interno
+2,391,astraljs-melba-altenwerth,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,392,@cloudflare/speedtest,8,8,1,8,8,8.0,0.0,False,externo,False,2023,258,2,
+2,394,@lit-protocol/sdk-browser,8,8,1,8,7,7.0,0.0,False,externo,False,2022,160,2,
+2,395,dotaccess,7,7,0,7,7,7.0,0.0,False,externo,False,2011,0,2,
+2,396,btxcore-lib,4,4,0,4,4,0.0,0.0,True,interno,False,2018,0,2,(b) interno
+2,397,@comunica/actor-query-operation-path-inv,20,10,1,10,9,9.0,0.0,False,externo,False,2018,535,2,
+2,398,ntrprt,5,5,0,5,5,0.0,0.0,True,interno,False,2017,0,2,(b) interno
+2,399,electron-connect,8,8,0,8,8,8.0,0.0,False,externo,False,2015,0,2,
+2,400,nv-vali-is-safe-func-code,12,12,0,12,12,0.0,0.0,True,interno,False,2022,0,2,(b) interno
+2,401,find-file-sync,4,4,0,4,4,4.0,0.0,False,externo,False,2013,0,2,
+2,402,qiao-zip,6,6,0,6,6,0.0,0.0,True,interno,False,2022,0,2,(b) interno
+2,403,browserify-global-shim,8,8,0,8,8,8.0,0.0,False,externo,False,2014,0,2,
+2,404,vader-guard,8,8,0,8,8,0.0,0.0,True,interno,False,2024,0,2,(b) interno
+2,405,babel-plugin-transform-regexp-constructors,18,18,0,18,17,16.0,1.0,False,externo,False,2016,0,2,
+2,406,@babel/plugin-transform-dynamic-import,16,15,1,15,15,12.0,0.0,False,externo,False,2023,241,2,
+2,407,upload-js-vickie-wilkinson,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,408,ginkgoch-map,6,6,0,6,6,0.0,0.0,True,interno,False,2019,0,2,(b) interno
+2,409,@envelop/instrumentation,7,6,1,6,6,3.0,0.0,False,externo,False,2025,46,2,
+2,410,humanize-time,6,6,0,6,4,4.0,0.0,False,externo,False,2014,0,2,
+2,411,the-component-constants,7,7,0,7,7,0.0,0.0,True,interno,False,2017,0,2,(b) interno
+2,412,twelve-to-twentyfour,5,5,0,5,5,2.0,0.0,False,externo,False,2015,0,2,
+2,413,@sd-jwt/jwt-status-list,6,6,1,6,6,4.0,0.0,False,externo,False,2024,10,2,
+2,414,@saasquatch/stencil-hooks,30,18,1,18,17,16.0,0.0,False,externo,False,2020,78,2,
+2,415,smart-table-json-pointer,5,5,0,5,5,0.0,0.0,True,interno,False,2017,0,2,(b) interno
+2,416,@dotlottie/dotlottie-js,7,6,1,6,6,6.0,0.0,False,externo,False,2023,4,2,
+2,417,code-push-cli,4,4,0,4,4,4.0,0.0,False,externo,False,2015,0,2,
+2,418,@howiefh/ant-path-matcher,8,8,1,8,8,8.0,0.0,False,externo,False,2021,2,2,
+2,419,ast-transform,4,4,0,4,4,2.0,0.0,False,externo,False,2014,0,2,
+2,420,awesome-qr,6,6,0,6,5,5.0,0.0,False,externo,False,2017,0,2,
+2,423,slicks-bee-margie-boyer,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,424,jsml-davidystephenson,4,4,0,4,4,0.0,0.0,True,interno,False,2018,0,2,(b) interno
+2,426,sizeitup-rosemary-walker,9,9,0,9,9,9.0,0.0,False,externo,True,2024,0,2,(c) marcado por v1
+2,427,victory-area,10,10,0,10,10,9.0,0.0,False,externo,False,2015,0,2,
+2,428,eslint-config-inferno-app,4,4,0,4,4,3.0,0.0,False,externo,False,2016,0,2,
+2,429,@nuxtjs/leaflet,8,8,1,8,8,8.0,0.0,False,externo,False,2024,134,2,
+2,430,@sanity/core-loader,9,5,1,5,5,3.0,0.0,False,externo,False,2023,257,2,
+2,431,tslint-no-focused-test,11,11,0,11,11,11.0,0.0,False,externo,False,2018,0,2,
+2,432,@vx/glyph,11,9,1,9,9,9.0,0.0,False,externo,False,2017,35,2,
+2,433,auth0-password-policies,7,7,0,7,7,6.0,0.0,False,externo,False,2018,0,2,
+3,1,dbus-next,44,44,0,44,43,42.0,0.0,False,externo,False,2019,0,3,
+3,2,fullname,67,67,0,67,66,64.0,1.0,False,externo,False,2014,0,3,
+3,3,ember-lodash,39,39,0,39,38,38.0,0.0,False,externo,False,2015,0,3,
+3,4,filepath,24,24,0,24,24,18.0,0.0,False,externo,False,2013,0,3,
+3,5,react-photo-gallery,29,29,0,29,28,28.0,0.0,False,externo,False,2015,0,3,
+3,6,yml-loader,21,21,0,21,20,20.0,0.0,False,externo,False,2016,0,3,
+3,7,@syncfusion/ej2-calendars,46,32,1,32,32,32.0,0.0,False,externo,False,2017,287,3,
+3,8,@secretlint/secretlint-rule-preset-recommend,65,63,1,63,61,43.0,0.0,False,externo,False,2020,57,3,
+3,9,packery,30,30,0,30,29,28.0,0.0,False,externo,False,2014,0,3,
+3,10,private-parts,21,21,0,21,21,20.0,0.0,False,externo,False,2014,0,3,
+3,11,recorder-js,23,23,0,23,23,23.0,0.0,False,externo,False,2017,0,3,
+3,12,bpmn-js-color-picker,29,29,0,29,26,26.0,0.0,False,externo,False,2021,0,3,
+3,13,react-native-orientation,59,59,0,59,57,57.0,0.0,False,externo,False,2015,0,3,
+3,15,deta,27,27,0,27,26,26.0,0.0,False,externo,False,2020,0,3,
+3,16,jsonml-to-react-element,31,31,0,31,31,31.0,0.0,False,externo,False,2017,0,3,
+3,17,@remotion/media-utils,36,34,1,34,34,34.0,0.0,False,externo,False,2021,83,3,
+3,18,@deepseek-ai/dsh-tool-jobs,26,25,1,25,23,23.0,0.0,False,externo,False,2026,334,3,
+3,19,@ptomasroos/react-native-multi-slider,45,45,1,45,42,42.0,0.0,False,externo,False,2016,3,3,
+3,20,highlight-words,38,38,0,38,38,37.0,1.0,False,externo,False,2019,0,3,
+3,21,react-style-object-to-css,23,23,0,23,23,23.0,0.0,False,externo,False,2018,0,3,
+3,22,react-ranger,23,23,0,23,22,22.0,0.0,False,externo,False,2014,0,3,
+3,23,bromagenbuerger865mean,34,34,0,34,4,4.0,0.0,False,externo,False,2024,0,2,(a) baja al tramo 2
+3,24,pull-window,25,25,0,25,25,20.0,0.0,False,externo,False,2013,0,3,
+3,25,bintrees,61,61,0,61,60,60.0,0.0,False,externo,False,2011,0,3,
+3,26,mock-socket,56,56,0,56,54,54.0,0.0,False,externo,False,2014,0,3,
+3,27,@jupyter-widgets/controls,71,68,1,68,66,66.0,0.0,False,externo,False,2017,10,3,
+3,28,@ionic-native/file-transfer,29,29,1,29,26,26.0,0.0,False,externo,False,2017,309,3,
+3,29,ios-sim,25,25,0,25,24,24.0,0.0,False,externo,False,2013,0,3,
+3,31,promisecallback,28,28,0,28,28,28.0,0.0,False,externo,False,2014,0,3,
+3,32,@standard-community/standard-json,29,29,1,29,27,18.0,0.0,False,externo,False,2025,2,3,
+3,33,@xstate/store,49,43,1,43,43,33.0,0.0,False,externo,False,2024,23,3,
+3,34,@viem/anvil,31,31,0,31,31,31.0,0.0,False,externo,False,2023,1,3,
+3,35,@wry/context,20,19,1,19,17,15.0,0.0,False,externo,False,2019,7,2,(a) baja al tramo 2
+3,36,apollo-env,31,31,0,31,31,28.0,0.0,False,externo,False,2018,0,3,
+3,37,cspell-lib,34,34,0,34,34,24.0,0.0,False,externo,False,2017,0,3,
+3,38,vue-html-to-paper,20,20,0,20,20,20.0,0.0,False,externo,False,2018,0,3,
+3,39,vuvuzela,24,24,0,24,24,24.0,0.0,False,externo,False,2014,0,3,
+3,40,stream-parser,30,30,0,30,30,26.0,0.0,False,externo,False,2013,0,3,
+3,41,avro-js,21,21,0,21,21,21.0,0.0,False,externo,False,2016,0,3,
+3,42,squirrelly,58,58,0,58,54,54.0,0.0,False,externo,False,2017,0,3,
+3,43,vue-pagination-2,22,22,0,22,22,20.0,0.0,False,externo,False,2016,0,3,
+3,44,title,64,64,0,64,63,63.0,0.0,False,externo,False,2013,0,3,
+3,45,slicks-bee-geoffrey-hoppe,19,19,0,19,19,19.0,0.0,False,externo,True,2024,0,3,(c) marcado por v1
+3,46,a11y-focus-store,26,26,0,26,26,26.0,0.0,False,externo,False,2015,0,3,
+3,47,i18n-react,21,21,0,21,19,19.0,0.0,False,externo,False,2015,0,3,
+3,48,@material/circular-progress,26,24,1,24,24,23.0,0.0,False,externo,False,2020,121,3,
+3,50,gulp-modernizr,26,26,0,26,26,26.0,0.0,False,externo,False,2014,0,3,
+3,51,recharts-scale,60,60,0,60,60,60.0,0.0,False,externo,False,2015,0,3,
+3,52,easevalidation,19,19,0,19,19,0.0,0.0,True,interno,False,2018,0,3,(b) interno
+3,53,@tresjs/core,21,19,1,19,19,19.0,0.0,False,externo,False,2022,11,3,
+3,55,inline-style-parser,43,43,0,43,39,36.0,0.0,False,externo,False,2019,0,3,
+3,56,@auth/prisma-adapter,48,48,1,48,47,46.0,1.0,False,externo,False,2023,33,3,
+3,57,ldlist1,68,68,0,68,58,40.0,0.0,False,externo,True,2024,0,3,(c) marcado por v1
+3,58,@pixi/ticker,36,35,1,35,35,35.0,0.0,False,externo,False,2018,134,3,
+3,59,wappalyzer,20,20,0,20,20,20.0,0.0,False,externo,False,2015,0,3,
+3,60,@platejs/link,29,29,1,29,29,28.0,1.0,False,externo,False,2025,54,3,
+3,61,mongo,54,54,0,54,54,53.0,1.0,False,externo,False,2012,0,3,
+3,62,shescape,22,22,0,22,22,18.0,0.0,False,externo,False,2020,0,3,
+3,63,bhttp,34,34,0,34,34,32.0,0.0,False,externo,False,2015,0,3,
+3,64,fyndiq-styles-colors,24,24,0,24,24,1.0,0.0,False,externo,False,2017,0,3,
+3,65,micromark-extension-mdx-expression,20,20,0,20,18,16.0,0.0,False,externo,False,2020,0,2,(a) baja al tramo 2
+3,66,@wordpress/hooks,77,62,1,62,59,59.0,0.0,False,externo,False,2017,127,3,
+3,67,gulp-remember,53,53,0,53,51,51.0,0.0,False,externo,False,2014,0,3,
+3,68,sanity-plugin-utils,23,23,0,23,23,16.0,0.0,False,externo,False,2022,0,3,
+3,69,@iconify-json/svg-spinners,38,38,1,38,38,38.0,0.0,False,externo,False,2023,238,3,
+3,70,marked-mangle,34,34,0,34,33,28.0,0.0,False,externo,False,2023,0,3,
+3,71,libp2p-secio,51,51,0,51,50,50.0,0.0,False,externo,False,2016,0,3,
+3,73,gulp-live-server,30,30,0,30,30,30.0,0.0,False,externo,False,2015,0,3,
+3,74,@harmansate/simple-sky,31,31,0,31,31,31.0,0.0,False,externo,False,2024,1,3,
+3,75,@solana/codecs-strings,59,46,1,46,44,39.0,0.0,False,externo,False,2023,205,3,
+3,76,moveto,21,21,0,21,21,21.0,0.0,False,externo,False,2017,0,3,
+3,77,distributions,22,22,0,22,22,21.0,0.0,False,externo,False,2013,0,3,
+3,78,home-config,34,34,0,34,34,34.0,0.0,False,externo,False,2014,0,3,
+3,79,@material-tailwind/react,68,68,1,68,68,68.0,0.0,False,externo,False,2021,2,3,
+3,80,sails-util,46,46,0,46,46,45.0,0.0,False,externo,False,2012,0,3,
+3,81,trieve-ts-sdk,23,23,0,23,23,19.0,0.0,False,externo,False,2024,0,3,
+3,82,egg-jwt,25,25,0,25,24,24.0,0.0,False,externo,False,2016,0,3,
+3,83,ember-cli-deploy-build,27,27,0,27,27,26.0,0.0,False,externo,False,2015,0,3,
+3,84,codemirror-formatting,52,52,0,52,52,47.0,4.0,False,externo,False,2016,0,3,
+3,85,datadog-metrics,53,53,0,53,50,50.0,0.0,False,externo,False,2014,0,3,
+3,86,emojic,48,48,0,48,47,46.0,0.0,False,externo,False,2015,0,3,
+3,87,ramda-extension,38,38,0,38,38,12.0,0.0,False,externo,False,2016,0,3,
+3,88,@handsontable/vue,55,55,1,55,52,52.0,0.0,False,externo,False,2018,12,3,
+3,89,await-spawn,65,65,0,65,65,64.0,1.0,False,externo,False,2017,0,3,
+3,91,@n8n/config,42,32,1,32,32,28.0,0.0,False,externo,False,2024,73,3,
+3,92,oh-vue-icons,26,26,0,26,25,24.0,0.0,False,externo,False,2020,0,3,
+3,93,darkreader,29,29,0,29,28,27.0,1.0,False,externo,False,2019,0,3,
+3,94,twrnc,56,56,0,56,55,55.0,0.0,False,externo,False,2021,0,3,
+3,95,@0x/types,90,55,1,55,54,52.0,0.0,False,externo,False,2018,80,3,
+3,96,clivas,31,31,0,31,31,27.0,0.0,False,externo,False,2012,0,3,
+3,97,tldraw,36,36,0,36,35,24.0,0.0,False,externo,False,2024,0,3,
+3,98,@tauri-apps/plugin-opener,36,36,1,36,34,30.0,0.0,False,externo,False,2024,70,3,
+3,99,@dojo/framework,27,24,1,24,24,22.0,0.0,False,externo,False,2018,31,3,
+3,100,gulp-beautify,60,60,0,60,59,59.0,0.0,False,externo,False,2013,0,3,
+3,101,@maplibre/vt-pbf,23,22,1,22,21,17.0,0.0,False,externo,False,2025,15,3,
+3,103,hirestime,36,36,0,36,33,28.0,1.0,False,externo,False,2013,0,3,
+3,104,marker-clusterer-plus,57,57,0,57,57,57.0,0.0,False,externo,False,2014,0,3,
+3,105,set-harmonic-interval,27,27,0,27,27,25.0,1.0,False,externo,False,2019,0,3,
+3,106,structure-root-model,31,31,0,31,31,11.0,0.0,False,externo,False,2016,0,3,
+3,107,human-readable,59,59,0,59,55,55.0,0.0,False,externo,False,2017,0,3,
+3,108,@vercel/detect-agent,43,43,1,43,42,17.0,0.0,False,externo,False,2025,152,3,
+3,109,get-proxy,31,31,0,31,30,28.0,0.0,False,externo,False,2015,0,3,
+3,110,@osmonauts/lcd,55,55,1,55,55,44.0,0.0,False,externo,False,2022,12,3,
+3,111,craydent.isregexp,20,20,0,20,20,0.0,0.0,True,interno,False,2020,0,3,(b) interno
+3,112,mui-tel-input,43,43,0,43,40,40.0,0.0,False,externo,False,2022,0,3,
+3,113,dgeni-packages,29,29,0,29,29,29.0,0.0,False,externo,False,2014,0,3,
+3,114,quick-format-unescaped,50,50,0,50,47,47.0,0.0,False,externo,False,2016,0,3,
+3,115,sizzle,52,52,0,52,50,50.0,0.0,False,externo,False,2011,0,3,
+3,116,bweb,21,21,0,21,21,20.0,0.0,False,externo,False,2017,0,3,
+3,117,rollup-plugin-typescript-paths,55,55,0,55,54,53.0,1.0,False,externo,False,2019,0,3,
+3,118,process-on-spawn,33,33,0,33,33,31.0,1.0,False,externo,False,2019,0,3,
+3,119,latest-semver,19,19,0,19,18,18.0,0.0,False,externo,False,2017,0,2,(a) baja al tramo 2
+3,120,http-call,50,50,0,50,50,49.0,0.0,False,externo,False,2017,0,3,
+3,121,rmc-list-view,54,54,0,54,54,53.0,1.0,False,externo,False,2016,0,3,
+3,122,eslint-config-vue,26,26,0,26,26,26.0,0.0,False,externo,False,2016,0,3,
+3,123,appium-android-driver,26,26,0,26,26,23.0,0.0,False,externo,False,2015,0,3,
+3,124,css-font-parser,28,28,0,28,27,27.0,0.0,False,externo,False,2013,0,3,
+3,125,direct-word-hardly-grandmother,65,65,0,65,65,55.0,0.0,False,externo,False,2024,0,3,
+3,126,stream-consume,34,34,0,34,22,22.0,0.0,False,externo,False,2014,0,3,
+3,127,wa-sqlite,20,20,0,20,20,20.0,0.0,False,externo,False,2024,0,3,
+3,128,remark-lint-maximum-line-length,28,28,0,28,28,25.0,1.0,False,externo,False,2017,0,3,
+3,129,middy,41,41,0,41,38,38.0,0.0,False,externo,False,2017,0,3,
+3,130,koa-cash,20,20,0,20,20,19.0,0.0,False,externo,False,2014,0,3,
+3,131,star-tea,44,44,0,44,44,27.0,0.0,False,externo,False,2024,0,3,
+3,132,pug-cli,21,21,0,21,16,16.0,0.0,False,externo,False,2015,0,2,(a) baja al tramo 2
+3,133,parse-database-url,39,39,0,39,39,39.0,0.0,False,externo,False,2013,0,3,
+3,134,@google/gemini-cli-core,35,34,1,34,34,34.0,0.0,False,externo,False,2025,52,3,
+3,135,leek,30,30,0,30,30,30.0,0.0,False,externo,False,2014,0,3,
+3,136,data2xml,68,68,0,68,68,40.0,1.0,False,externo,False,2011,0,3,
+3,137,pinia-orm,20,20,0,20,20,18.0,0.0,False,externo,False,2022,0,3,
+3,138,@notifee/react-native,25,25,0,25,24,24.0,0.0,False,externo,False,2020,1,3,
+3,139,ethr-did,37,37,0,37,35,33.0,0.0,False,externo,False,2018,0,3,
+3,140,value-equal,43,43,0,43,43,43.0,0.0,False,externo,False,2016,0,3,
+3,141,prisma-client-lib,23,23,0,23,23,22.0,0.0,False,externo,False,2018,0,3,
+3,143,feathers-hooks,54,54,0,54,52,50.0,0.0,False,externo,False,2014,0,3,
+3,144,cssnano-preset-lite,23,23,0,23,23,22.0,0.0,False,externo,False,2020,0,3,
+3,145,simple-module,44,44,0,44,44,36.0,0.0,False,externo,False,2013,0,3,
+3,148,filepond-plugin-image-transform,25,25,0,25,25,25.0,0.0,False,externo,False,2018,0,3,
+3,149,@emotion/native,64,64,1,64,60,60.0,0.0,False,externo,False,2018,42,3,
+3,150,superfatcat,60,60,0,60,0,,,,externo_A_0,False,2024,0,0,(a) externo en A 0
+3,151,@fluidframework/runtime-definitions,64,25,1,25,24,13.0,0.0,False,externo,False,2020,128,3,
+3,152,babel-plugin-transform-proto-to-assign,43,43,0,43,43,43.0,0.0,False,externo,False,2015,0,3,
+3,153,rollup-plugin-auto-external,65,65,0,65,63,62.0,1.0,False,externo,False,2017,0,3,
+3,154,path-posix,37,37,0,37,37,36.0,1.0,False,externo,False,2015,0,3,
+3,155,electrode-ota-server-oss-util,28,28,0,28,28,0.0,0.0,True,interno,False,2023,0,3,(b) interno
+3,156,vue-js-toggle-button,47,47,0,47,46,46.0,0.0,False,externo,False,2017,0,3,
+3,157,@wtto00/html2canvas,36,36,1,36,36,36.0,0.0,False,externo,False,2023,10,3,
+3,158,@backstage/plugin-app-react,40,37,1,37,37,24.0,0.0,False,externo,False,2026,332,3,
+3,159,simple-keyboard-layouts,26,26,0,26,22,22.0,0.0,False,externo,False,2018,0,3,
+3,160,flex-tools,36,36,0,36,36,22.0,0.0,False,externo,False,2022,0,3,
+3,161,log-util,27,27,0,27,27,18.0,0.0,False,externo,False,2015,0,3,
+3,162,jquery.easing,46,46,0,46,44,44.0,0.0,False,externo,False,2015,0,3,
+3,163,@tonconnect/protocol,26,24,1,24,24,24.0,0.0,False,externo,False,2022,8,3,
+3,164,base64-loader,54,54,0,54,48,48.0,0.0,False,externo,False,2015,0,3,
+3,165,@atlaskit/toggle,24,19,1,19,18,18.0,0.0,False,externo,False,2017,530,2,(a) baja al tramo 2
+3,166,namirasoft-core,59,59,0,59,58,0.0,0.0,True,interno,False,2023,0,3,(b) interno
+3,168,list.js,28,28,0,28,26,26.0,0.0,False,externo,False,2014,0,3,
+3,169,dog-names,30,30,0,30,28,28.0,0.0,False,externo,False,2015,0,3,
+3,170,text-encoding-shim,37,37,0,37,37,37.0,0.0,False,externo,False,2016,0,3,
+3,171,feathers-authentication,31,31,0,31,30,30.0,0.0,False,externo,False,2015,0,3,
+3,172,@vaadin/item,33,19,1,19,16,15.0,0.0,False,externo,False,2021,200,2,(a) baja al tramo 2
+3,173,@wdio/config,26,22,1,22,22,20.0,0.0,False,externo,False,2018,79,3,
+3,174,donah_calculate,66,66,0,66,16,16.0,0.0,False,externo,True,2024,0,2,(a) baja al tramo 2
+3,175,1-liners,23,23,0,23,23,22.0,0.0,False,externo,False,2015,0,3,
+3,176,@aws-cdk/aws-apigatewayv2,25,22,1,22,22,22.0,0.0,False,externo,False,2020,379,3,
+3,177,react-splitter-layout,25,25,0,25,17,17.0,0.0,False,externo,False,2016,0,2,(a) baja al tramo 2
+3,178,@xyflow/svelte,29,29,1,29,29,23.0,0.0,False,externo,False,2023,6,3,
+3,179,@eslint/config-helpers,70,69,1,69,69,40.0,2.0,False,externo,False,2025,17,3,
+3,180,ngtemplate-loader,22,22,0,22,22,22.0,0.0,False,externo,False,2014,0,3,
+3,181,blockchain-hub,30,30,0,30,30,0.0,0.0,True,interno,False,2024,0,3,(b) interno
+3,182,md5-node,49,49,0,49,49,48.0,0.0,False,externo,False,2014,0,3,
+3,183,json-lint,28,28,0,28,28,27.0,0.0,False,externo,False,2012,0,3,
+3,184,lodash._reescape,23,23,0,23,12,11.0,0.0,False,externo,False,2015,0,2,(a) baja al tramo 2
+3,185,lstream,23,23,0,23,22,19.0,0.0,False,externo,False,2013,0,3,
+3,186,mini-signals,22,22,0,22,22,21.0,0.0,False,externo,False,2015,0,3,
+3,187,flattie,22,22,0,22,22,22.0,0.0,False,externo,False,2020,0,3,
+3,188,science-floor-carbon9,69,69,0,69,0,,,,externo_A_0,False,2024,0,0,(a) externo en A 0
+3,189,statistics,20,20,0,20,20,14.0,1.0,False,externo,False,2011,0,3,
+3,190,@nextui-org/system,35,29,1,29,28,28.0,0.0,False,externo,False,2023,95,3,
+3,191,react-shadow-root,20,20,0,20,17,17.0,0.0,False,externo,False,2018,0,2,(a) baja al tramo 2
+3,192,enchanted_glimpse,21,21,0,21,21,21.0,0.0,False,externo,True,2024,0,3,(c) marcado por v1
+3,193,pcmli.umbrella.uni-core,23,23,0,23,23,0.0,0.0,True,interno,False,2017,0,3,(b) interno
+3,194,cherio,24,24,0,24,23,23.0,0.0,False,externo,False,2015,0,3,
+3,195,react-images-viewer,20,20,0,20,18,18.0,0.0,False,externo,False,2018,0,2,(a) baja al tramo 2
+3,196,mnid,20,20,0,20,20,20.0,0.0,False,externo,False,2017,0,3,
+3,197,jeet,19,19,0,19,19,19.0,0.0,False,externo,False,2013,0,3,
+3,198,turf-point,52,52,0,52,51,47.0,0.0,False,externo,False,2014,0,3,
+3,199,enzyme-adapter-utils,30,30,0,30,30,22.0,0.0,False,externo,False,2017,0,3,
+3,200,zuul,60,60,0,60,59,59.0,0.0,False,externo,False,2012,0,3,
+3,201,pomelo-loader,48,48,0,48,48,46.0,1.0,False,externo,False,2012,0,3,
+3,202,mailgen,29,29,0,29,29,28.0,0.0,False,externo,False,2016,0,3,
+3,203,vantage,20,20,0,20,20,19.0,0.0,False,externo,False,2015,0,3,
+3,204,rpscript-interface,69,69,0,69,69,0.0,0.0,True,interno,False,2018,0,3,(b) interno
+3,205,validate.io-contains,22,22,0,22,22,2.0,0.0,False,externo,False,2015,0,3,
+3,207,coreenmo-debounce-throttle-functions,38,38,0,38,37,29.0,0.0,False,externo,True,2024,0,3,(c) marcado por v1
+3,208,@drftgyhuji7npm/fuga-molestiae-illo,21,21,1,21,21,21.0,0.0,False,externo,False,2024,75,3,
+3,209,brolog,52,52,0,52,52,36.0,0.0,False,externo,False,2016,0,3,
+3,210,@taquito/utils,78,65,1,65,64,62.0,0.0,False,externo,False,2019,26,3,
+3,211,@gluestack-ui/themed,21,20,1,20,19,19.0,0.0,False,externo,False,2023,65,3,
+3,212,@ui5/logger,47,38,1,38,38,38.0,0.0,False,externo,False,2018,47,3,
+3,213,@ckeditor/ckeditor5-inspector,28,26,1,26,25,25.0,0.0,False,externo,False,2019,134,3,
+3,214,react-devtools,31,31,0,31,30,30.0,0.0,False,externo,False,2017,0,3,
+3,215,configparser,61,61,0,61,61,61.0,0.0,False,externo,False,2017,0,3,
+3,216,cron-schedule,36,36,0,36,35,31.0,0.0,False,externo,False,2020,0,3,
+3,217,fingerprint-injector,32,32,0,32,31,28.0,1.0,False,externo,False,2021,0,3,
+3,219,hello-stegosaurus,25,25,0,25,25,6.0,0.0,False,externo,False,2024,0,3,
+3,220,something-serious-may,66,66,0,66,66,60.0,0.0,False,externo,False,2024,0,3,
+3,221,capnweb,50,50,0,50,50,33.0,0.0,False,externo,False,2025,0,3,
+3,222,vega-scale,32,32,0,32,32,23.0,0.0,False,externo,False,2016,0,3,
+3,223,vinyl-sourcemap,32,32,0,32,32,31.0,0.0,False,externo,False,2017,0,3,
+3,224,dictionary-en,36,36,0,36,36,36.0,0.0,False,externo,False,2020,0,3,
+3,225,call-limit,27,27,0,27,26,26.0,0.0,False,externo,False,2015,0,3,
+3,226,cypress-file-upload,34,34,0,34,31,31.0,0.0,False,externo,False,2019,0,3,
+3,227,mbtiles,32,32,0,32,29,29.0,0.0,False,externo,False,2011,0,3,
+3,228,rollup-plugin-obfuscator,27,27,0,27,27,26.0,1.0,False,externo,False,2019,0,3,
+3,229,angularx-social-login,19,19,0,19,18,18.0,0.0,False,externo,False,2018,0,2,(a) baja al tramo 2
+3,230,graphology-traversal,55,55,0,55,54,53.0,0.0,False,externo,False,2020,0,3,
+3,231,@node-oauth/oauth2-server,21,20,1,20,20,20.0,0.0,False,externo,False,2021,3,3,
+3,232,hast-util-from-parse5,57,57,0,57,55,53.0,0.0,False,externo,False,2016,0,3,
+3,233,tweetnacl-ts,23,23,0,23,21,21.0,0.0,False,externo,False,2018,0,3,
+3,234,object-traversal,30,30,0,30,30,29.0,1.0,False,externo,False,2021,0,3,
+3,235,polymer-build,26,26,0,26,25,23.0,0.0,False,externo,False,2014,0,3,
+3,236,postcss-message-helpers,46,46,0,46,46,46.0,0.0,False,externo,False,2014,0,3,
+3,237,remark-lint-maximum-heading-length,21,21,0,21,21,18.0,1.0,False,externo,False,2017,0,3,
+3,238,@aws-sdk/util-user-agent-node,271,57,1,57,50,50.0,0.0,False,externo,False,2019,1049,3,
+3,239,@semic/common,61,21,1,21,21,0.0,0.0,True,interno,False,2023,65,3,(b) interno
+3,240,asn1.js-rfc5280,53,53,0,53,53,50.0,0.0,False,externo,False,2016,0,3,
+3,241,camaro,27,27,0,27,25,23.0,0.0,False,externo,False,2017,0,3,
+3,242,glob-gitignore,59,59,0,59,54,51.0,0.0,False,externo,False,2017,0,3,
+3,243,brigger-fypro,33,33,0,33,3,2.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+3,244,match-stream,19,19,0,19,19,18.0,0.0,False,externo,False,2013,0,3,
+3,245,to-ico,58,58,0,58,58,57.0,0.0,False,externo,False,2016,0,3,
+3,246,constants,28,28,0,28,28,28.0,0.0,False,externo,False,2011,0,3,
+3,247,sui-nft-beta,20,20,0,20,0,,,,externo_A_0,False,2024,0,0,(a) externo en A 0
+3,248,simple-update-in,30,30,0,30,30,26.0,0.0,False,externo,False,2018,0,3,
+3,249,vanette_upgraded,66,66,0,66,16,16.0,0.0,False,externo,True,2024,0,2,(a) baja al tramo 2
+3,251,rpc-utils,33,33,0,33,32,22.0,0.0,False,externo,False,2020,0,3,
+3,252,lynxfaktor,60,60,0,60,0,,,,externo_A_0,False,2024,0,0,(a) externo en A 0
+3,253,olstencorathers67alysis,54,54,0,54,4,4.0,0.0,False,externo,False,2024,0,2,(a) baja al tramo 2
+3,254,doginals,27,27,0,27,27,22.0,0.0,False,externo,False,2024,0,3,
+3,255,datatables.net-zf,22,22,0,22,22,5.0,0.0,False,externo,False,2015,0,3,
+3,256,radiant_serenade,19,19,0,19,19,16.0,0.0,False,externo,False,2024,0,3,
+3,257,react-scrollable-feed,24,24,0,24,23,23.0,0.0,False,externo,False,2018,0,3,
+3,258,jsverify,30,30,0,30,30,29.0,0.0,False,externo,False,2013,0,3,
+3,259,unterzuberwhildin739random,35,35,0,35,5,5.0,0.0,False,externo,False,2024,0,2,(a) baja al tramo 2
+3,260,occt-import-js,27,27,0,27,27,27.0,0.0,False,externo,False,2022,0,3,
+3,261,agentic-flow,22,22,0,22,19,7.0,0.0,False,externo,False,2025,0,3,
+3,262,jest-html-reporters,35,35,0,35,34,34.0,0.0,False,externo,False,2018,0,3,
+3,263,@hapi/h2o2,50,50,1,50,49,49.0,0.0,False,externo,False,2019,74,3,
+3,264,cornerstone-core,46,46,0,46,45,44.0,0.0,False,externo,False,2017,0,3,
+3,265,@react-aria/toast,25,25,1,25,23,23.0,0.0,False,externo,False,2023,59,3,
+3,266,localenv,19,19,0,19,19,17.0,1.0,False,externo,False,2014,0,3,
+3,267,hast-util-to-estree,50,50,0,50,47,45.0,0.0,False,externo,False,2020,0,3,
+3,268,@matrix-org/matrix-sdk-crypto-wasm,48,48,1,48,48,43.0,0.0,False,externo,False,2023,23,3,
+3,269,spacetrim,43,43,0,43,43,1.0,0.0,False,externo,False,2021,0,3,
+3,270,ui-box,66,66,0,66,65,64.0,0.0,False,externo,False,2017,0,3,
+3,271,@builder/app-helpers,27,24,1,24,23,8.0,0.0,False,externo,False,2020,28,3,
+3,272,@tamagui/shorthands,45,39,1,39,39,39.0,0.0,False,externo,False,2022,223,3,
+3,273,webrtc-swarm,26,26,0,26,26,25.0,0.0,False,externo,False,2015,0,3,
+3,274,node-blink1,24,24,0,24,24,22.0,0.0,False,externo,False,2012,0,3,
+3,275,strict-event-emitter,69,69,0,69,67,64.0,0.0,False,externo,False,2020,0,3,
+3,276,@testrtc/watchrtc-sdk,22,22,1,22,18,18.0,0.0,False,externo,False,2020,3,2,(a) baja al tramo 2
+3,277,remark-lint-no-unneeded-full-reference-link,29,29,0,29,29,28.0,0.0,False,externo,False,2019,0,3,
+3,280,readdir-glob,37,37,0,37,37,37.0,0.0,False,externo,False,2020,0,3,
+3,282,x-broil-gadzooks,55,55,0,55,55,50.0,0.0,False,externo,True,2024,0,3,(c) marcado por v1
+3,283,@safecoin/safe-token,30,23,1,23,23,22.0,0.0,False,externo,False,2021,32,3,
+3,284,parse-function,52,52,0,52,51,49.0,0.0,False,externo,False,2015,0,3,
+3,285,canonb.soft,66,66,0,66,16,16.0,0.0,False,externo,True,2024,0,2,(a) baja al tramo 2
+3,287,@google-cloud/container,27,27,1,27,27,27.0,0.0,False,externo,False,2017,290,3,
+3,288,value-event,25,25,0,25,24,24.0,0.0,False,externo,False,2014,0,3,
+3,289,@gnosis.pm/safe-core-sdk,30,29,1,29,29,29.0,0.0,False,externo,False,2021,71,3,
+3,291,lore-utils,21,21,0,21,21,0.0,0.0,True,interno,False,2016,0,3,(b) interno
+3,292,flipchain,19,19,0,19,18,0.0,0.0,True,interno,False,2017,0,2,(a) baja al tramo 2
+3,293,less-bundle-promise,32,32,0,32,32,30.0,0.0,False,externo,False,2018,0,3,
+3,294,@xmpp/debug,25,24,1,24,22,21.0,0.0,False,externo,False,2017,41,3,
+3,295,hello-mule,61,61,0,61,61,18.0,0.0,False,externo,False,2024,0,3,
+3,296,@vitest/browser-playwright,19,19,1,19,17,15.0,0.0,False,externo,False,2025,22,2,(a) baja al tramo 2
+3,297,c32check,46,46,0,46,46,45.0,0.0,False,externo,False,2018,0,3,
+3,298,pouchdb-browser,66,66,0,66,65,65.0,0.0,False,externo,False,2016,0,3,
+3,299,@radix-ui/react-menu,53,50,1,50,49,43.0,0.0,False,externo,False,2020,71,3,
+3,300,wyvern-schemas,58,58,0,58,53,53.0,0.0,False,externo,False,2018,0,3,
+3,301,rosenstock.oolong,66,66,0,66,16,16.0,0.0,False,externo,True,2024,0,2,(a) baja al tramo 2
+3,302,sifter,28,28,0,28,28,28.0,0.0,False,externo,False,2013,0,3,
+3,303,digital-objects,21,21,0,21,21,0.0,0.0,True,interno,False,2026,0,3,(b) interno
+3,304,cianomoomaw374random,63,63,0,63,13,13.0,0.0,False,externo,False,2024,0,2,(a) baja al tramo 2
+3,305,ink-syntax-highlight,28,28,0,28,28,28.0,0.0,False,externo,False,2020,0,3,
+3,306,truffle-compile,25,25,0,25,25,22.0,0.0,False,externo,False,2017,0,3,
+3,307,1matrix-wormhole-sdk-connect,27,27,0,27,27,0.0,0.0,True,interno,False,2025,0,3,(b) interno
+3,308,@nestjs-modules/ioredis,22,22,1,22,22,19.0,0.0,False,externo,False,2020,2,3,
+3,309,titlecase,59,59,0,59,59,59.0,0.0,False,externo,False,2014,0,3,
+3,311,intel-hex,24,24,0,24,24,24.0,0.0,False,externo,False,2013,0,3,
+3,314,pouchdb-replication,38,38,0,38,37,37.0,0.0,False,externo,False,2016,0,3,
+3,315,file-manager,20,20,0,20,20,18.0,0.0,False,externo,False,2013,0,3,
+3,316,winston-console-format,32,32,0,32,32,32.0,0.0,False,externo,False,2019,0,3,
+3,317,is-number-like,23,23,0,23,20,18.0,0.0,False,externo,False,2016,0,3,
+3,318,@zcorky/delay,38,35,1,35,35,0.0,0.0,True,interno,False,2018,62,3,(b) interno
+3,320,@giphy/react-components,31,31,1,31,25,23.0,1.0,False,externo,False,2019,14,3,
+3,321,dugite,21,21,0,21,21,21.0,0.0,False,externo,False,2017,0,3,
+3,322,@magic-ext/oauth,24,24,1,24,24,24.0,0.0,False,externo,False,2020,42,3,
+3,323,graphql-shield,51,51,0,51,49,49.0,0.0,False,externo,False,2018,0,3,
+3,324,divesync,27,27,0,27,27,0.0,27.0,,no_se_sabe,False,2011,0,3,
+3,325,rework-visit,35,35,0,35,35,35.0,0.0,False,externo,False,2013,0,3,
+3,326,feathers-nedb,27,27,0,27,26,24.0,0.0,False,externo,False,2015,0,3,
+3,327,fs-extended,55,55,0,55,55,55.0,0.0,False,externo,False,2013,0,3,
+3,328,defaultcss,31,31,0,31,31,29.0,0.0,False,externo,False,2014,0,3,
+3,329,@ensdomains/dnsprovejs,67,62,1,62,22,22.0,0.0,False,externo,False,2018,63,3,
+3,330,@aptos-labs/wallet-standard,63,56,1,56,54,48.0,0.0,False,externo,False,2024,51,3,
+3,331,tstl,58,58,0,58,57,32.0,0.0,False,externo,False,2016,0,3,
+3,334,markdown-draft-js,28,28,0,28,27,27.0,0.0,False,externo,False,2016,0,3,
+3,335,lower-case-first,52,52,0,52,51,51.0,0.0,False,externo,False,2015,0,3,
+3,336,vega-dataflow,49,49,0,49,48,32.0,0.0,False,externo,False,2015,0,3,
+3,337,storm.npm.publish,66,66,0,66,16,16.0,0.0,False,externo,True,2024,0,2,(a) baja al tramo 2
+3,338,@ngrx/component-store,23,23,1,23,22,22.0,0.0,False,externo,False,2020,18,3,
+3,339,make-cancellable-promise,42,42,0,42,41,40.0,0.0,False,externo,False,2019,0,3,
+3,340,@web3modal/standalone,42,42,1,42,40,40.0,0.0,False,externo,False,2022,48,3,
+3,341,@sapphire/utilities,68,61,1,61,61,61.0,0.0,False,externo,False,2020,44,3,
+3,343,phantom-limb,31,31,0,31,30,30.0,0.0,False,externo,False,2013,0,3,
+3,344,alawmulaw,19,19,0,19,19,19.0,0.0,False,externo,False,2018,0,3,
+3,345,@auto-it/core,66,36,1,36,36,18.0,0.0,False,externo,False,2019,33,3,
+3,346,escape-quotes,21,21,0,21,21,21.0,0.0,False,externo,False,2016,0,3,
+3,347,configurable,22,22,0,22,22,0.0,22.0,,no_se_sabe,False,2012,0,3,
+3,348,web-ext,37,37,0,37,36,36.0,0.0,False,externo,False,2016,0,3,
+3,349,@wprdc-types/viz,24,22,1,22,22,0.0,0.0,True,interno,False,2021,48,3,(b) interno
+3,350,@rdfjs/environment,24,23,1,23,23,21.0,0.0,False,externo,False,2021,30,3,
+3,352,is-elevated,54,54,0,54,52,52.0,0.0,False,externo,False,2015,0,3,
+3,353,tea-enthusiast,23,23,0,23,2,2.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+3,354,buoy-text,22,22,0,22,22,14.0,0.0,False,externo,False,2018,0,3,
+3,355,gulp-error-handle,19,19,0,19,18,18.0,0.0,False,externo,False,2017,0,2,(a) baja al tramo 2
+3,356,fast-folder-size,39,39,0,39,39,39.0,0.0,False,externo,False,2021,0,3,
+3,357,main-loop,33,33,0,33,32,32.0,0.0,False,externo,False,2014,0,3,
+3,358,js-polyfills,20,20,0,20,19,19.0,0.0,False,externo,False,2015,0,3,
+3,359,ksuid,51,51,0,51,51,51.0,0.0,False,externo,False,2017,0,3,
+3,360,lsr,21,21,0,21,21,11.0,0.0,False,externo,False,2013,0,3,
+3,361,wol,25,25,0,25,25,25.0,0.0,False,externo,False,2016,0,3,
+3,362,magdalen-kuvalisu,66,66,0,66,66,65.0,0.0,False,externo,True,2024,0,3,(c) marcado por v1
+3,363,tinyld,43,43,0,43,43,43.0,0.0,False,externo,False,2021,0,3,
+3,364,togeojson,39,39,0,39,39,34.0,1.0,False,externo,False,2012,0,3,
+3,365,ronin,34,34,0,34,32,27.0,0.0,False,externo,False,2013,0,3,
+3,367,usearch,24,24,0,24,24,22.0,0.0,False,externo,False,2023,0,3,
+3,368,@logtail/winston,28,28,1,28,27,26.0,0.0,False,externo,False,2021,12,3,
+3,369,talisman,35,35,0,35,34,34.0,0.0,False,externo,False,2016,0,3,
+3,370,@loaders.gl/arrow,21,20,1,20,20,20.0,0.0,False,externo,False,2019,61,3,
+3,371,babel-plugin-rewire,29,29,0,29,29,29.0,0.0,False,externo,False,2015,0,3,
+3,372,oneline,23,23,0,23,23,22.0,0.0,False,externo,False,2015,0,3,
+3,373,@tencentcloud/tui-core,61,41,1,41,40,40.0,0.0,False,externo,False,2023,83,3,
+3,374,gulp-uglifyjs,28,28,0,28,27,27.0,0.0,False,externo,False,2014,0,3,
+3,375,rabbot,29,29,0,29,29,29.0,0.0,False,externo,False,2016,0,3,
+3,376,ldfang5,34,34,0,34,34,20.0,0.0,False,externo,True,2024,0,3,(c) marcado por v1
+3,377,@stoplight/types,96,64,1,64,64,56.0,8.0,False,externo,False,2018,122,3,
+3,378,@x402/mcp,37,37,1,37,35,30.0,0.0,False,externo,False,2026,23,3,
+3,379,color-name-list,27,27,0,27,27,25.0,0.0,False,externo,False,2017,0,3,
+3,380,lodash.lowercase,34,34,0,34,33,33.0,0.0,False,externo,False,2016,0,3,
+3,381,@replit/codemirror-indentation-markers,38,38,1,38,37,37.0,0.0,False,externo,False,2022,65,3,
+3,382,mdast-util-mdx-expression,33,33,0,33,29,25.0,0.0,False,externo,False,2020,0,3,
+3,383,@opentelemetry/instrumentation-mysql,34,33,1,33,33,30.0,0.0,False,externo,False,2021,170,3,
+3,384,ol-contextmenu,31,31,0,31,31,31.0,0.0,False,externo,False,2017,0,3,
+3,385,git-parse,19,19,0,19,18,18.0,0.0,False,externo,False,2018,0,2,(a) baja al tramo 2
+3,386,rxjs-spy,26,26,0,26,23,23.0,0.0,False,externo,False,2017,0,3,
+3,387,three-trackballcontrols,24,24,0,24,23,23.0,0.0,False,externo,False,2016,0,3,
+3,388,structr,44,44,0,44,42,4.0,1.0,False,externo,False,2011,0,3,
+3,389,blockchain-palpatine,19,19,0,19,19,0.0,0.0,True,interno,False,2024,0,3,(b) interno
+3,390,swagger-editor,20,20,0,20,19,19.0,0.0,False,externo,False,2014,0,3,
+3,391,async-task-mgr,31,31,0,31,31,29.0,0.0,False,externo,False,2014,0,3,
+3,392,@twa-dev/types,24,23,1,23,23,23.0,0.0,False,externo,False,2022,7,3,
+3,393,azure-iothub,35,35,0,35,35,35.0,0.0,False,externo,False,2015,0,3,
+3,394,@protobufjs/inquire,64,64,1,64,64,64.0,0.0,False,externo,False,2016,12,3,
+3,395,@shopify/restyle,62,60,1,60,60,60.0,0.0,False,externo,False,2020,417,3,
+3,396,alcalzone-shared,39,39,0,39,39,31.0,0.0,False,externo,False,2018,0,3,
+3,397,@fastify/express,20,20,1,20,19,19.0,0.0,False,externo,False,2022,87,3,
+3,398,hexo-generator-tag,40,40,0,40,40,40.0,0.0,False,externo,False,2014,0,3,
+3,399,co-gather,29,29,0,29,29,28.0,0.0,False,externo,False,2014,0,3,
+3,400,hello-surgery,24,24,0,24,24,6.0,0.0,False,externo,False,2024,0,3,
+3,401,postcss-plugin-rpx2vw,43,43,0,43,43,35.0,0.0,False,externo,False,2019,0,3,
+3,402,react-intersection-observer-hook,20,20,0,20,20,19.0,0.0,False,externo,False,2019,0,3,
+3,403,nexmo,32,32,0,32,30,29.0,0.0,False,externo,False,2011,0,3,
+3,404,digital-dreamers,53,53,0,53,53,0.0,0.0,True,interno,True,2024,0,3,(b) interno
+3,405,rollup-plugin-bundle-size,63,63,0,63,63,63.0,0.0,False,externo,False,2016,0,3,
+3,406,@uifabric/styling,39,29,1,29,29,26.0,0.0,False,externo,False,2017,36,3,
+3,407,rolldown-string,34,34,0,34,34,10.0,0.0,False,externo,False,2025,0,3,
+3,408,polyfill,20,20,0,20,20,19.0,0.0,False,externo,False,2013,0,3,
+3,409,@primno/dpapi,19,19,1,19,18,17.0,1.0,False,externo,False,2022,5,2,(a) baja al tramo 2
+3,411,weex-styler,35,35,0,35,34,34.0,0.0,False,externo,False,2016,0,3,
+3,412,flipfile,28,28,0,28,27,0.0,0.0,True,interno,False,2017,0,3,(b) interno
+3,413,string-fn,19,19,0,19,19,5.0,0.0,False,externo,False,2017,0,3,
+3,414,webpack-hot-server-middleware,51,51,0,51,51,51.0,0.0,False,externo,False,2016,0,3,
+3,415,eslint-plugin-react-redux,34,34,0,34,32,32.0,0.0,False,externo,False,2017,0,3,
+3,416,libp2p-webrtc-star,40,40,0,40,37,37.0,0.0,False,externo,False,2016,0,3,
+3,417,style-search,41,41,0,41,41,41.0,0.0,False,externo,False,2016,0,3,
+3,418,taiko_cleaner,34,34,0,34,34,34.0,0.0,False,externo,True,2024,0,3,(c) marcado por v1
+3,419,@aws-lambda-powertools/batch,42,42,1,42,41,39.0,0.0,False,externo,False,2023,14,3,
+3,420,cross-spawn-extra,26,26,0,26,26,3.0,0.0,False,externo,False,2018,0,3,
+3,421,gulp-uglifycss,62,62,0,62,61,59.0,2.0,False,externo,False,2014,0,3,
+4,1,typedarray-pool,99,99,0,99,99,69.0,0.0,False,externo,False,2013,0,4,
+4,4,@nivo/bar,139,137,1,137,130,128.0,0.0,False,externo,False,2017,48,4,
+4,5,set-immediate-shim,91,91,0,91,84,83.0,0.0,False,externo,False,2014,0,4,
+4,6,snowflake-sdk,172,172,0,172,168,167.0,0.0,False,externo,False,2017,0,4,
+4,7,sails,140,140,0,140,133,131.0,2.0,False,externo,False,2013,0,4,
+4,8,table-layout,70,70,0,70,67,62.0,0.0,False,externo,False,2016,0,3,(a) baja al tramo 3
+4,9,bittorrent-dht,71,71,0,71,71,65.0,0.0,False,externo,False,2013,0,4,
+4,11,apify-client,142,142,0,142,139,133.0,0.0,False,externo,False,2017,0,4,
+4,12,@ladle/react,123,123,1,123,123,123.0,0.0,False,externo,False,2021,4,4,
+4,13,format-util,165,165,0,165,148,143.0,4.0,False,externo,False,2015,0,4,
+4,14,react-datetime-picker,84,84,0,84,80,77.0,0.0,False,externo,False,2015,0,4,
+4,15,img-loader,151,151,0,151,144,144.0,0.0,False,externo,False,2015,0,4,
+4,16,fs-plus,192,192,0,192,192,183.0,0.0,False,externo,False,2013,0,4,
+4,17,multipipe,193,193,0,193,179,171.0,4.0,False,externo,False,2014,0,4,
+4,18,gcp-metadata,78,78,0,78,68,59.0,0.0,False,externo,False,2016,0,3,(a) baja al tramo 3
+4,19,encode32,82,82,0,82,82,82.0,0.0,False,externo,False,2012,0,4,
+4,20,hello-cube,144,144,0,144,143,61.0,0.0,False,externo,False,2024,0,4,
+4,21,@tarojs/taro-tt,95,95,1,95,95,95.0,0.0,False,externo,False,2018,140,4,
+4,22,etpl,75,75,0,75,74,68.0,0.0,False,externo,False,2013,0,4,
+4,23,seed-random,73,73,0,73,73,72.0,1.0,False,externo,False,2012,0,4,
+4,24,lacy-nitzschek-eth,119,119,0,119,119,119.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,25,pip-services3-aws-node,147,147,0,147,146,146.0,0.0,False,externo,False,2019,0,4,
+4,26,ansi-gray,136,136,0,136,131,127.0,0.0,False,externo,False,2015,0,4,
+4,27,rebound,116,116,0,116,113,113.0,0.0,False,externo,False,2013,0,4,
+4,28,level-js,103,103,0,103,102,101.0,0.0,False,externo,False,2013,0,4,
+4,30,@mapbox/geojson-area,93,91,1,91,88,88.0,0.0,False,externo,False,2016,336,4,
+4,31,@anthropic-ai/bedrock-sdk,199,199,1,199,193,178.0,1.0,False,externo,False,2023,30,4,
+4,32,hello-cower,145,145,0,145,144,61.0,0.0,False,externo,False,2024,0,4,
+4,33,vscode-json-languageservice,97,97,0,97,95,94.0,0.0,False,externo,False,2016,0,4,
+4,34,koa-connect,135,135,0,135,133,133.0,0.0,False,externo,False,2014,0,4,
+4,35,web-ifc,79,79,0,79,78,78.0,0.0,False,externo,False,2021,0,4,
+4,36,@dgiot/dgiot-topo,108,108,1,108,0,,,,externo_A_0,False,2021,12,0,(a) externo en A 0
+4,37,gatsby-plugin-typography,76,76,0,76,74,74.0,0.0,False,externo,False,2017,0,4,
+4,38,explain-error,90,90,0,90,89,81.0,0.0,False,externo,False,2014,0,4,
+4,39,ref-struct,170,170,0,170,165,162.0,0.0,False,externo,False,2012,0,4,
+4,40,sum-nghiatunglat,133,133,0,133,132,128.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,41,yargs-interactive,73,73,0,73,73,72.0,0.0,False,externo,False,2017,0,4,
+4,42,mmlist,90,90,0,90,80,60.0,0.0,False,externo,False,2024,0,4,
+4,43,publint,116,116,0,116,116,83.0,1.0,False,externo,False,2022,0,4,
+4,44,iced-runtime,76,76,0,76,76,42.0,0.0,False,externo,False,2014,0,4,
+4,46,woshinidada,89,89,0,89,3,2.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+4,48,koa2-connect,102,102,0,102,101,101.0,0.0,False,externo,False,2017,0,4,
+4,49,resolve-package-path,106,106,0,106,103,103.0,0.0,False,externo,False,2019,0,4,
+4,50,eslint-plugin-deprecation,100,100,0,100,98,97.0,1.0,False,externo,False,2020,0,4,
+4,51,io-ts-types,198,198,0,198,193,191.0,1.0,False,externo,False,2017,0,4,
+4,52,rollup-plugin-clear,79,79,0,79,78,78.0,0.0,False,externo,False,2018,0,4,
+4,53,browser-pack,103,103,0,103,100,95.0,1.0,False,externo,False,2013,0,4,
+4,54,seek-bzip,74,74,0,74,73,73.0,0.0,False,externo,False,2013,0,4,
+4,55,nice-grpc-common,104,104,0,104,103,94.0,0.0,False,externo,False,2021,0,4,
+4,56,typography,131,131,0,131,128,127.0,0.0,False,externo,False,2015,0,4,
+4,57,convert-units,180,180,0,180,174,173.0,1.0,False,externo,False,2013,0,4,
+4,58,semaphore-async-await,93,93,0,93,93,90.0,0.0,False,externo,False,2016,0,4,
+4,59,axios-cache-adapter,81,81,0,81,78,78.0,0.0,False,externo,False,2017,0,4,
+4,60,eslint-config-egg,164,164,0,164,162,162.0,0.0,False,externo,False,2015,0,4,
+4,61,h3-js,157,157,0,157,155,154.0,0.0,False,externo,False,2018,0,4,
+4,62,vega-util,73,73,0,73,73,46.0,0.0,False,externo,False,2016,0,4,
+4,63,@luma.gl/constants,84,78,1,78,78,74.0,0.0,False,externo,False,2019,23,4,
+4,64,@babel/plugin-transform-block-scoping,100,98,1,98,98,95.0,0.0,False,externo,False,2017,241,4,
+4,65,testcontainers,198,198,0,198,195,151.0,1.0,False,externo,False,2018,0,4,
+4,66,@browserbasehq/stagehand,95,89,1,89,87,76.0,0.0,False,externo,False,2024,16,4,
+4,67,@segment/analytics-next,124,121,1,121,115,102.0,0.0,False,externo,False,2021,263,4,
+4,69,sum-jamessmith0,133,133,0,133,132,127.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,70,snappyjs,106,106,0,106,106,106.0,0.0,False,externo,False,2016,0,4,
+4,71,prettier-plugin-astro,88,88,0,88,87,68.0,0.0,False,externo,False,2021,0,4,
+4,72,react-lite-youtube-embed,70,70,0,70,68,67.0,0.0,False,externo,False,2019,0,3,(a) baja al tramo 3
+4,73,tsconfck,79,79,0,79,78,78.0,0.0,False,externo,False,2021,0,4,
+4,74,humanize,99,99,0,99,96,96.0,0.0,False,externo,False,2012,0,4,
+4,75,@blocknote/core,101,87,1,87,84,76.0,0.0,False,externo,False,2022,20,4,
+4,76,@codemirror/lang-java,157,156,1,156,153,153.0,0.0,False,externo,False,2020,51,4,
+4,77,sharedb,82,82,0,82,82,78.0,0.0,False,externo,False,2015,0,4,
+4,78,memoize,78,78,0,78,78,75.0,2.0,False,externo,False,2011,0,4,
+4,79,fast-url-parser,72,72,0,72,70,70.0,0.0,False,externo,False,2013,0,4,
+4,80,@typescript-eslint/type-utils,91,89,1,89,89,59.0,0.0,False,externo,False,2022,14,4,
+4,81,smooth-scroll-into-view-if-needed,141,141,0,141,139,137.0,2.0,False,externo,False,2018,0,4,
+4,82,@material/mwc-textfield,136,135,1,135,134,134.0,0.0,False,externo,False,2019,121,4,
+4,83,pend,196,196,0,196,193,182.0,0.0,False,externo,False,2013,0,4,
+4,84,paths-js,114,114,0,114,113,113.0,0.0,False,externo,False,2013,0,4,
+4,85,merge-source-map,133,133,0,133,129,127.0,0.0,False,externo,False,2016,0,4,
+4,86,find-free-port,127,127,0,127,125,123.0,0.0,False,externo,False,2014,0,4,
+4,87,graphql-parse-resolve-info,87,87,0,87,86,85.0,0.0,False,externo,False,2017,0,4,
+4,88,incur,141,141,0,141,135,92.0,0.0,False,externo,False,2026,0,4,
+4,89,@quentystudios/jest-lua,88,88,1,88,86,86.0,0.0,False,externo,False,2025,3,4,
+4,90,rdf-ext,130,130,0,130,130,87.0,0.0,False,externo,False,2014,0,4,
+4,91,lenis,130,130,0,130,129,125.0,4.0,False,externo,False,2023,0,4,
+4,92,constate,85,85,0,85,80,76.0,0.0,False,externo,False,2018,0,4,
+4,93,ssh-config,100,100,0,100,99,84.0,0.0,False,externo,False,2015,0,4,
+4,94,what-input,96,96,0,96,94,93.0,1.0,False,externo,False,2015,0,4,
+4,95,node-ansi-logger,72,72,0,72,72,32.0,0.0,False,externo,False,2024,0,4,
+4,96,is-retry-allowed,130,130,0,130,128,128.0,0.0,False,externo,False,2016,0,4,
+4,97,vue-cookie,147,147,0,147,137,137.0,0.0,False,externo,False,2016,0,4,
+4,98,git-rev-sync,195,195,0,195,192,192.0,0.0,False,externo,False,2014,0,4,
+4,99,cborg,155,155,0,155,152,106.0,0.0,False,externo,False,2021,0,4,
+4,100,sum-orangebrownies,134,134,0,134,133,129.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,101,emojione,136,136,0,136,133,133.0,0.0,False,externo,False,2014,0,4,
+4,103,@ant-design/charts,164,164,1,164,155,155.0,0.0,False,externo,False,2020,95,4,
+4,104,@feathersjs/commons,104,85,1,85,83,75.0,0.0,False,externo,False,2017,39,4,
+4,105,mqtt-packet,89,89,0,89,89,88.0,0.0,False,externo,False,2014,0,4,
+4,106,webdriver-manager,111,111,0,111,108,107.0,0.0,False,externo,False,2014,0,4,
+4,107,react-intl-universal,81,81,0,81,75,75.0,0.0,False,externo,False,2017,0,4,
+4,108,@rushstack/ts-command-line,84,72,1,72,72,68.0,0.0,False,externo,False,2020,85,4,
+4,109,react-native-pager-view,189,189,0,189,170,170.0,0.0,False,externo,False,2021,0,4,
+4,110,@uniswap/v4-sdk,90,86,1,86,85,79.0,0.0,False,externo,False,2024,73,4,
+4,111,eslint-plugin-svelte,159,159,0,159,158,128.0,3.0,False,externo,False,2021,0,4,
+4,112,split-on-first,115,115,0,115,115,113.0,0.0,False,externo,False,2019,0,4,
+4,113,vue2-leaflet,120,120,0,120,117,117.0,0.0,False,externo,False,2016,0,4,
+4,114,react-use-websocket,116,116,0,116,108,108.0,0.0,False,externo,False,2019,0,4,
+4,115,b-validate,80,80,0,80,78,78.0,0.0,False,externo,False,2019,0,4,
+4,116,parse-diff,166,166,0,166,166,163.0,0.0,False,externo,False,2014,0,4,
+4,117,react-fast-marquee,114,114,0,114,110,110.0,0.0,False,externo,False,2020,0,4,
+4,118,@google-cloud/logging-winston,166,165,1,165,159,156.0,1.0,False,externo,False,2017,290,4,
+4,119,involved-web3-shadow-hunter8,162,162,0,162,0,,,,externo_A_0,False,2024,0,0,(a) externo en A 0
+4,120,lightweight-charts,167,167,0,167,155,154.0,1.0,False,externo,False,2019,0,4,
+4,121,buffer-equal-constant-time,109,109,0,109,99,99.0,0.0,False,externo,False,2013,0,4,
+4,122,@cloudflare/cabidela,178,178,1,178,178,178.0,0.0,False,externo,False,2025,258,4,
+4,123,babel-plugin-syntax-class-properties,188,188,0,188,187,185.0,1.0,False,externo,False,2015,0,4,
+4,124,@tanstack/vue-virtual,115,115,1,115,115,98.0,0.0,False,externo,False,2022,366,4,
+4,125,@uiw/codemirror-theme-vscode,78,77,1,77,74,66.0,0.0,False,externo,False,2022,245,4,
+4,126,tsoa,84,84,0,84,79,79.0,0.0,False,externo,False,2016,0,4,
+4,127,@truffle/contract,86,83,1,83,81,81.0,0.0,False,externo,False,2019,66,4,
+4,128,@tldraw/vec,78,75,1,75,75,75.0,0.0,False,externo,False,2021,33,4,
+4,129,buckinwildman,134,134,0,134,133,133.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,130,breakpoint-sass,89,89,0,89,87,85.0,0.0,False,externo,False,2015,0,4,
+4,131,gaussian,71,71,0,71,70,69.0,1.0,False,externo,False,2012,0,4,
+4,132,after,148,148,0,148,141,136.0,1.0,False,externo,False,2011,0,4,
+4,133,@nomiclabs/hardhat-waffle,124,124,1,124,123,122.0,1.0,False,externo,False,2020,31,4,
+4,134,react-native-communications,156,156,0,156,153,153.0,0.0,False,externo,False,2015,0,4,
+4,135,tarball-extract,104,104,0,104,104,104.0,0.0,False,externo,False,2013,0,4,
+4,136,eslint-config-alloy,92,92,0,92,92,92.0,0.0,False,externo,False,2017,0,4,
+4,137,standard-engine,119,119,0,119,116,114.0,0.0,False,externo,False,2015,0,4,
+4,138,meshblu,105,105,0,105,105,52.0,0.0,False,externo,False,2014,0,4,
+4,139,json-source-map,95,95,0,95,95,95.0,0.0,False,externo,False,2017,0,4,
+4,140,@datadog/browser-rum,71,70,1,70,60,60.0,0.0,False,externo,False,2019,230,3,(a) baja al tramo 3
+4,141,@crabas0npm/enim-animi-iure,144,144,1,144,144,144.0,0.0,False,externo,False,2024,1866,4,
+4,142,react-flip-move,102,102,0,102,97,96.0,1.0,False,externo,False,2016,0,4,
+4,143,react-contexify,113,113,0,113,111,111.0,0.0,False,externo,False,2016,0,4,
+4,144,prettier-plugin-svelte,179,179,0,179,176,153.0,2.0,False,externo,False,2018,0,4,
+4,145,@typescript/vfs,93,91,1,91,90,90.0,0.0,False,externo,False,2020,37,4,
+4,146,@salesforce/source-deploy-retrieve,113,96,1,96,95,94.0,0.0,False,externo,False,2020,590,4,
+4,147,kentot-lah-app,82,82,0,82,0,,,,externo_A_0,True,2024,0,0,(a) externo en A 0
+4,148,wix-rich-content-common,70,70,0,70,67,23.0,0.0,False,externo,False,2018,0,3,(a) baja al tramo 3
+4,149,@panva/hkdf,113,113,1,113,113,111.0,2.0,False,externo,False,2021,6,4,
+4,150,edge,79,79,0,79,79,78.0,0.0,False,externo,False,2013,0,4,
+4,151,number-to-words,126,126,0,126,124,124.0,0.0,False,externo,False,2015,0,4,
+4,152,relative,172,172,0,172,170,143.0,0.0,False,externo,False,2014,0,4,
+4,153,@udecode/plate-common,101,77,1,77,76,75.0,1.0,False,externo,False,2021,187,4,
+4,154,@rc-component/mini-decimal,90,89,1,89,86,85.0,0.0,False,externo,False,2022,48,4,
+4,155,@vaadin/vaadin-lumo-styles,93,85,1,85,82,80.0,0.0,False,externo,False,2018,200,4,
+4,156,@mendable/firecrawl-js,186,186,1,186,182,171.0,1.0,False,externo,False,2024,6,4,
+4,157,borc,86,86,0,86,84,83.0,0.0,False,externo,False,2016,0,4,
+4,159,payment,112,112,0,112,111,110.0,0.0,False,externo,False,2014,0,4,
+4,160,libp2p-mplex,81,81,0,81,79,78.0,0.0,False,externo,False,2018,0,4,
+4,161,nerf-dart,88,88,0,88,86,86.0,0.0,False,externo,False,2015,0,4,
+4,162,uniqs,90,90,0,90,90,87.0,0.0,False,externo,False,2014,0,4,
+4,163,xlsx-js-style,153,153,0,153,149,149.0,0.0,False,externo,False,2021,0,4,
+4,164,quickjs-emscripten-core,81,81,0,81,77,75.0,1.0,False,externo,False,2023,0,4,
+4,165,@firebase/firestore,76,75,1,75,74,73.0,0.0,False,externo,False,2017,56,4,
+4,166,parchment,197,197,0,197,196,193.0,1.0,False,externo,False,2015,0,4,
+4,167,vite-plugin-md,109,109,0,109,105,104.0,0.0,False,externo,False,2020,0,4,
+4,169,react-native-share,82,82,0,82,77,77.0,0.0,False,externo,False,2015,0,4,
+4,171,apify,79,79,0,79,76,75.0,0.0,False,externo,False,2013,0,4,
+4,172,mdast-util-toc,109,109,0,109,108,107.0,0.0,False,externo,False,2016,0,4,
+4,173,ra-core,118,118,0,118,117,111.0,0.0,False,externo,False,2018,0,4,
+4,174,newtype-ts,135,135,0,135,133,132.0,0.0,False,externo,False,2017,0,4,
+4,175,peggy,135,135,0,135,134,121.0,0.0,False,externo,False,2012,0,4,
+4,176,wo55mainban,146,146,0,146,146,144.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,177,@redux-devtools/extension,96,96,1,96,93,91.0,2.0,False,externo,False,2021,18,4,
+4,178,react-plotly.js,205,205,0,205,197,197.0,0.0,False,externo,False,2017,0,4,
+4,179,vuejs-datepicker,136,136,0,136,133,133.0,0.0,False,externo,False,2016,0,4,
+4,180,@docusaurus/utils-validation,141,121,1,121,120,108.0,0.0,False,externo,False,2020,46,4,
+4,181,sum-screwads,134,134,0,134,133,132.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,182,zip-stream,121,121,0,121,118,114.0,0.0,False,externo,False,2014,0,4,
+4,183,metro-babel-register,139,139,0,139,137,137.0,0.0,False,externo,False,2018,0,4,
+4,184,vux-blazy,85,85,0,85,85,85.0,0.0,False,externo,False,2016,0,4,
+4,185,wonka,123,123,0,123,115,91.0,0.0,False,externo,False,2018,0,4,
+4,186,unsplash-js,70,70,0,70,68,64.0,2.0,False,externo,False,2015,0,3,(a) baja al tramo 3
+4,187,uglifycss,191,191,0,191,185,183.0,2.0,False,externo,False,2011,0,4,
+4,188,sum-firetvs,134,134,0,134,133,129.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,189,vue-codemirror-lite,161,161,0,161,157,157.0,0.0,False,externo,False,2017,0,4,
+4,190,sk-core,97,97,0,97,96,0.0,0.0,True,interno,False,2021,0,4,(b) interno
+4,191,react-archer,204,204,0,204,203,203.0,0.0,False,externo,False,2018,0,4,
+4,192,hungnam457,191,191,0,191,190,190.0,0.0,False,externo,False,2024,0,4,
+4,193,react-native-maps,178,178,0,178,167,166.0,0.0,False,externo,False,2016,0,4,
+4,194,find-versions,192,192,0,192,189,186.0,0.0,False,externo,False,2014,0,4,
+4,195,broccoli-persistent-filter,116,116,0,116,112,103.0,0.0,False,externo,False,2015,0,4,
+4,196,loopback,167,167,0,167,161,161.0,0.0,False,externo,False,2013,0,4,
+4,197,leva,122,122,0,122,116,115.0,1.0,False,externo,False,2021,0,4,
+4,198,@moncici/proxy,81,78,1,78,78,78.0,0.0,False,externo,False,2024,11,4,
+4,199,react-native-base64,90,90,0,90,87,87.0,0.0,False,externo,False,2018,0,4,
+4,200,@effect/experimental,83,83,1,83,83,60.0,1.0,False,externo,False,2023,84,4,
+4,201,react-native-orientation-locker,77,77,0,77,71,71.0,0.0,False,externo,False,2017,0,4,
+4,202,ink-table,159,159,0,159,158,158.0,0.0,False,externo,False,2017,0,4,
+4,203,twitter-text,88,88,0,88,86,85.0,1.0,False,externo,False,2011,0,4,
+4,204,@semantic-release/gitlab,104,103,1,103,100,100.0,0.0,False,externo,False,2018,19,4,
+4,206,humboldt-redwood-01,134,134,0,134,133,129.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,208,@vitejs/plugin-legacy,205,205,1,205,198,193.0,1.0,False,externo,False,2021,21,4,
+4,209,cached-path-relative,92,92,0,92,92,91.0,0.0,False,externo,False,2016,0,4,
+4,210,jquery-ui-dist,156,156,0,156,150,150.0,0.0,False,externo,False,2016,0,4,
+4,211,@polymer/iron-ajax,127,123,1,123,121,121.0,0.0,False,externo,False,2016,123,4,
+4,212,draggabilly,105,105,0,105,103,103.0,0.0,False,externo,False,2014,0,4,
+4,213,zhlist,90,90,0,90,79,40.0,0.0,False,externo,False,2024,0,4,
+4,214,eureka-js-client,85,85,0,85,82,82.0,0.0,False,externo,False,2015,0,4,
+4,215,compute-scroll-into-view,191,191,0,191,188,187.0,0.0,False,externo,False,2018,0,4,
+4,216,sum-b-sky,134,134,0,134,133,128.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,217,immediate,105,105,0,105,105,103.0,0.0,False,externo,False,2013,0,4,
+4,218,humanize-url,135,135,0,135,134,130.0,0.0,False,externo,False,2015,0,4,
+4,219,@solid-primitives/scheduled,90,89,1,89,62,59.0,0.0,False,externo,False,2022,117,3,(a) baja al tramo 3
+4,221,css-in-js-utils,112,112,0,112,105,59.0,0.0,False,externo,False,2017,0,4,
+4,222,best-system-cronos-app,82,82,0,82,0,,,,externo_A_0,True,2024,0,0,(a) externo en A 0
+4,223,@gltf-transform/functions,127,126,1,126,123,122.0,1.0,False,externo,False,2021,6,4,
+4,224,babel-helper-optimise-call-expression,146,146,0,146,144,142.0,0.0,False,externo,False,2015,0,4,
+4,225,svgo-loader,164,164,0,164,160,159.0,1.0,False,externo,False,2014,0,4,
+4,226,react-autobind,72,72,0,72,68,68.0,0.0,False,externo,False,2016,0,3,(a) baja al tramo 3
+4,227,observ,100,100,0,100,99,93.0,0.0,False,externo,False,2013,0,4,
+4,228,rmc-cascader,77,77,0,77,76,75.0,1.0,False,externo,False,2016,0,4,
+4,229,@lucide/vue,161,161,1,161,160,123.0,0.0,False,externo,False,2026,9,4,
+4,230,pl-hello-charlie,91,91,0,91,91,3.0,0.0,False,externo,False,2024,0,4,
+4,232,wrtc,206,206,0,206,201,201.0,0.0,False,externo,False,2013,0,4,
+4,233,sum-tomtom84,134,134,0,134,133,128.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,234,change-case-all,172,172,0,172,170,170.0,0.0,False,externo,False,2020,0,4,
+4,235,gulp-tslint,120,120,0,120,114,113.0,1.0,False,externo,False,2014,0,4,
+4,236,china-area-data,86,86,0,86,85,85.0,0.0,False,externo,False,2016,0,4,
+4,237,options,154,154,0,154,149,146.0,2.0,False,externo,False,2011,0,4,
+4,238,jest-transform-stub,97,97,0,97,93,92.0,1.0,False,externo,False,2018,0,4,
+4,239,runscript,98,98,0,98,98,92.0,0.0,False,externo,False,2016,0,4,
+4,240,race-win-ability-mile,92,92,0,92,92,83.0,0.0,False,externo,False,2024,0,4,
+4,241,simple-is,80,80,0,80,77,75.0,0.0,False,externo,False,2013,0,4,
+4,243,lodash.once,171,171,0,171,168,167.0,1.0,False,externo,False,2013,0,4,
+4,244,@tiptap/extension-floating-menu,171,171,1,171,163,146.0,1.0,False,externo,False,2021,88,4,
+4,245,@turf/union,97,96,1,96,94,84.0,0.0,False,externo,False,2016,126,4,
+4,246,i18next-chained-backend,77,77,0,77,72,72.0,0.0,False,externo,False,2018,0,4,
+4,247,node-vault,128,128,0,128,125,116.0,1.0,False,externo,False,2015,0,4,
+4,248,points-on-curve,165,165,0,165,162,160.0,0.0,False,externo,False,2020,0,4,
+4,249,simple-swizzle,109,109,0,109,108,108.0,0.0,False,externo,False,2016,0,4,
+4,250,@svgr/plugin-jsx,208,204,1,204,203,202.0,1.0,False,externo,False,2018,18,4,
+4,251,stylelint-config-styled-components,136,136,0,136,134,134.0,0.0,False,externo,False,2017,0,4,
+4,252,domify,162,162,0,162,160,160.0,0.0,False,externo,False,2012,0,4,
+4,253,vue-clipboard3,156,156,0,156,148,148.0,0.0,False,externo,False,2020,0,4,
+4,254,@octokit/auth-app,207,205,1,205,203,169.0,0.0,False,externo,False,2019,90,4,
+4,255,recyclerlistview,127,127,0,127,126,125.0,1.0,False,externo,False,2017,0,4,
+4,256,@directus/sdk,155,151,1,151,149,138.0,1.0,False,externo,False,2021,60,4,
+4,257,electron-context-menu,77,77,0,77,74,73.0,0.0,False,externo,False,2016,0,4,
+4,258,@vue/babel-preset-app,167,166,1,166,164,163.0,1.0,False,externo,False,2018,110,4,
+4,259,dd-trace,155,155,0,155,120,108.0,1.0,False,externo,False,2018,0,4,
+4,260,rollup-plugin-buble,167,167,0,167,166,165.0,1.0,False,externo,False,2016,0,4,
+4,261,@electron-forge/shared-types,123,86,1,86,86,85.0,0.0,False,externo,False,2018,52,4,
+4,263,use-image,89,89,0,89,88,87.0,0.0,False,externo,False,2019,0,4,
+4,264,logfmt,70,70,0,70,69,66.0,0.0,False,externo,False,2013,0,3,(a) baja al tramo 3
+4,266,@rollup/plugin-inject,205,205,1,205,202,202.0,0.0,False,externo,False,2019,63,4,
+4,268,apollo-server-env,77,77,0,77,77,63.0,0.0,False,externo,False,2018,0,4,
+4,269,@storybook/react-vite,128,122,1,122,101,97.0,0.0,False,externo,False,2022,232,4,
+4,270,wabt,76,76,0,76,75,75.0,0.0,False,externo,False,2017,0,4,
+4,271,@veramo/core,201,197,1,197,189,183.0,4.0,False,externo,False,2020,38,4,
+4,272,@iconify-json/carbon,91,91,1,91,89,89.0,0.0,False,externo,False,2021,238,4,
+4,273,logdown,79,79,0,79,78,74.0,0.0,False,externo,False,2015,0,4,
+4,274,@langfuse/otel,87,85,1,85,84,61.0,0.0,False,externo,False,2025,13,4,
+4,275,hatd_get_eth,126,126,0,126,126,126.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,276,nonce,132,132,0,132,127,123.0,0.0,False,externo,False,2012,0,4,
+4,277,key-did-resolver,139,139,0,139,137,137.0,0.0,False,externo,False,2020,0,4,
+4,278,rc-virtual-list,185,185,0,185,179,177.0,0.0,False,externo,False,2019,0,4,
+4,279,json-to-ts,70,70,0,70,70,70.0,0.0,False,externo,False,2017,0,4,
+4,280,react-instantsearch-dom,70,70,0,70,67,67.0,0.0,False,externo,False,2018,0,3,(a) baja al tramo 3
+4,281,react-rangeslider,77,77,0,77,69,68.0,1.0,False,externo,False,2015,0,3,(a) baja al tramo 3
+4,282,next-mdx-remote,158,158,0,158,150,150.0,0.0,False,externo,False,2020,0,4,
+4,283,zip-lib,83,83,0,83,83,74.0,0.0,False,externo,False,2019,0,4,
+4,284,@fastify/compress,158,158,1,158,157,157.0,0.0,False,externo,False,2022,87,4,
+4,285,npm-pick-manifest,119,119,0,119,116,111.0,0.0,False,externo,False,2017,0,4,
+4,286,appdata-path,70,70,0,70,70,70.0,0.0,False,externo,False,2017,0,4,
+4,287,@medusajs/utils,99,86,1,86,86,86.0,0.0,False,externo,False,2023,103,4,
+4,288,typanion,152,152,0,152,150,144.0,1.0,False,externo,False,2020,0,4,
+4,289,eval,168,168,0,168,161,159.0,0.0,False,externo,False,2012,0,4,
+4,290,buffer-alloc,89,89,0,89,82,80.0,0.0,False,externo,False,2016,0,4,
+4,291,ember-css-modules,71,71,0,71,69,69.0,0.0,False,externo,False,2016,0,3,(a) baja al tramo 3
+4,292,@vuepress/utils,171,158,1,158,158,158.0,0.0,False,externo,False,2020,90,4,
+4,293,lodash.flow,145,145,0,145,141,141.0,0.0,False,externo,False,2015,0,4,
+4,294,chartjs-plugin-zoom,100,100,0,100,99,99.0,0.0,False,externo,False,2016,0,4,
+4,295,get-parameter-names,90,90,0,90,90,89.0,0.0,False,externo,False,2013,0,4,
+4,296,finding-one-piece-game,82,82,0,82,0,,,,externo_A_0,True,2024,0,0,(a) externo en A 0
+4,297,sum-erikan,134,134,0,134,133,128.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,298,webpack-notifier,130,130,0,130,125,125.0,0.0,False,externo,False,2015,0,4,
+4,299,@clutch-creator/react-extension,148,147,1,147,139,139.0,0.0,False,externo,False,2020,9,4,
+4,300,dagre-d3,77,77,0,77,75,75.0,0.0,False,externo,False,2013,0,4,
+4,301,to-markdown,106,106,0,106,106,106.0,0.0,False,externo,False,2012,0,4,
+4,302,unicode-trie,71,71,0,71,66,62.0,0.0,False,externo,False,2014,0,3,(a) baja al tramo 3
+4,303,temporary,119,119,0,119,115,113.0,1.0,False,externo,False,2012,0,4,
+4,304,gm-crypto,76,76,0,76,75,73.0,2.0,False,externo,False,2020,0,4,
+4,305,@nestjs-modules/mailer,82,82,1,82,81,79.0,0.0,False,externo,False,2020,2,4,
+4,306,char-spinner,70,70,0,70,68,68.0,0.0,False,externo,False,2014,0,3,(a) baja al tramo 3
+4,307,moshe-murphyn,94,94,0,94,94,93.0,0.0,False,externo,True,2024,0,4,(c) marcado por v1
+4,308,build-url,82,82,0,82,79,79.0,0.0,False,externo,False,2015,0,4,
+4,309,rdf-parse,73,73,0,73,72,66.0,1.0,False,externo,False,2019,0,4,
+4,310,wenel-appid,91,91,0,91,91,82.0,0.0,False,externo,False,2024,0,4,
+4,311,pg-pool,103,103,0,103,100,99.0,0.0,False,externo,False,2016,0,4,
+4,313,tailwindcss-radix,136,136,0,136,133,133.0,0.0,False,externo,False,2021,0,4,
+4,314,modbus-serial,156,156,0,156,155,153.0,0.0,False,externo,False,2015,0,4,
+4,315,read-cmd-shim,107,107,0,107,105,102.0,0.0,False,externo,False,2015,0,4,
+4,316,classname,92,92,0,92,92,92.0,0.0,False,externo,False,2015,0,4,
+4,317,aws-xray-sdk-core,97,97,0,97,91,90.0,0.0,False,externo,False,2017,0,4,
+4,318,import-global,125,125,0,125,125,125.0,0.0,False,externo,False,2017,0,4,
+4,319,pouchdb-adapter-http,79,79,0,79,77,77.0,0.0,False,externo,False,2016,0,4,
+4,320,proxy-polyfill,131,131,0,131,127,127.0,0.0,False,externo,False,2016,0,4,
+4,321,rfc6902,99,99,0,99,94,93.0,1.0,False,externo,False,2014,0,4,
+4,322,rollup-plugin-svg,129,129,0,129,128,127.0,0.0,False,externo,False,2017,0,4,
+4,323,await-exec,70,70,0,70,70,67.0,1.0,False,externo,False,2017,0,4,
+4,324,style-to-object,142,142,0,142,139,124.0,1.0,False,externo,False,2017,0,4,
+4,325,@commitlint/load,160,156,1,156,154,153.0,1.0,False,externo,False,2018,33,4,
+4,326,@aws-cdk/aws-ecs,85,79,1,79,79,79.0,0.0,False,externo,False,2018,379,4,
+4,327,jspack,84,84,0,84,83,81.0,2.0,False,externo,False,2011,0,4,
+4,328,is-in-ci,74,74,0,74,71,69.0,0.0,False,externo,False,2023,0,4,
+4,330,@stylistic/stylelint-plugin,132,131,1,131,130,112.0,0.0,False,externo,False,2023,9,4,
+4,331,estree-util-value-to-estree,111,111,0,111,110,88.0,0.0,False,externo,False,2021,0,4,
+4,332,posthtml-render,130,130,0,130,129,122.0,0.0,False,externo,False,2015,0,4,
+4,333,@ckeditor/ckeditor5-clipboard,130,111,1,111,110,109.0,0.0,False,externo,False,2017,134,4,
+4,334,@beisen-phoenix/button,115,85,1,85,84,4.0,0.0,False,externo,False,2019,188,4,
+4,335,async-redis,108,108,0,108,102,102.0,0.0,False,externo,False,2017,0,4,
+4,336,@colors/colors,176,176,0,176,174,170.0,2.0,False,externo,False,2022,1,4,
+4,337,@ai-sdk/cohere,149,149,1,149,117,96.0,0.0,False,externo,False,2024,87,4,
+4,338,hap-nodejs,89,89,0,89,88,83.0,1.0,False,externo,False,2015,0,4,
+4,340,lodash.uniqwith,90,90,0,90,90,90.0,0.0,False,externo,False,2016,0,4,
+4,342,locutus,124,124,0,124,122,119.0,0.0,False,externo,False,2016,0,4,
+4,343,prerender-spa-plugin,94,94,0,94,93,93.0,0.0,False,externo,False,2016,0,4,
+4,345,extend2,166,166,0,166,165,161.0,0.0,False,externo,False,2017,0,4,
+4,346,@arco-design/web-vue,114,113,1,113,111,111.0,0.0,False,externo,False,2021,268,4,
+4,348,streaming-iterables,86,86,0,86,85,81.0,0.0,False,externo,False,2018,0,4,
+4,349,@web3-react/url,94,94,1,94,82,82.0,0.0,False,externo,False,2022,33,4,
+4,350,jpjs,96,96,0,96,95,95.0,0.0,False,externo,False,2019,0,4,
+4,351,ed2curve,124,124,0,124,120,120.0,0.0,False,externo,False,2014,0,4,
+4,352,swagger-typescript-api,133,133,0,133,132,128.0,0.0,False,externo,False,2020,0,4,
+4,353,@jup-ag/api,72,71,1,71,64,63.0,0.0,False,externo,False,2022,54,3,(a) baja al tramo 3
+4,354,overlayscrollbars-react,148,148,0,148,141,141.0,0.0,False,externo,False,2019,0,4,
+4,355,currency-symbol-map,158,158,0,158,148,148.0,0.0,False,externo,False,2014,0,4,
+4,356,asoakedacorn,95,95,0,95,95,81.0,0.0,False,externo,False,2024,0,4,
+4,357,property-information,143,143,0,143,138,128.0,0.0,False,externo,False,2015,0,4,
+4,358,ramda-fantasy,80,80,0,80,80,78.0,0.0,False,externo,False,2015,0,4,
+4,359,@vuelidate/core,164,163,1,163,162,162.0,0.0,False,externo,False,2019,3,4,
+4,360,wretch,107,107,0,107,104,98.0,0.0,False,externo,False,2017,0,4,
+4,361,iconsax-react,72,72,0,72,69,69.0,0.0,False,externo,False,2021,0,3,(a) baja al tramo 3
+4,362,ergo-lib-wasm-nodejs,72,72,0,72,72,72.0,0.0,False,externo,False,2020,0,4,
+4,363,dinero.js,97,97,0,97,90,78.0,0.0,False,externo,False,2018,0,4,
+4,364,transformation-matrix,137,137,0,137,136,134.0,1.0,False,externo,False,2015,0,4,
+4,365,babel-plugin-transform-remove-strict-mode,159,159,0,159,156,156.0,0.0,False,externo,False,2016,0,4,
+4,366,@rdfjs/dataset,78,76,1,76,76,71.0,0.0,False,externo,False,2019,30,4,
+4,367,postprocessing,169,169,0,169,164,154.0,0.0,False,externo,False,2015,0,4,
+4,368,react-js-pagination,72,72,0,72,68,68.0,0.0,False,externo,False,2015,0,3,(a) baja al tramo 3
+4,369,hyperid,120,120,0,120,119,114.0,1.0,False,externo,False,2016,0,4,
+4,370,electron-window-state,95,95,0,95,91,91.0,0.0,False,externo,False,2015,0,4,
+4,371,@geoman-io/leaflet-geoman-free,76,76,1,76,76,76.0,0.0,False,externo,False,2019,4,4,
+4,372,mdi-material-ui,86,86,0,86,85,85.0,0.0,False,externo,False,2017,0,4,
+4,373,sql,76,76,0,76,76,74.0,1.0,False,externo,False,2011,0,4,
+4,374,vfile-reporter,159,159,0,159,157,153.0,1.0,False,externo,False,2015,0,4,
+4,375,lil-gui,109,109,0,109,108,108.0,0.0,False,externo,False,2019,0,4,
+4,376,@floating-ui/react-dom-interactions,97,97,1,97,94,93.0,1.0,False,externo,False,2022,9,4,
+4,377,director,109,109,0,109,107,100.0,6.0,False,externo,False,2011,0,4,
+4,378,script-ext-html-webpack-plugin,153,153,0,153,151,151.0,0.0,False,externo,False,2016,0,4,
+4,379,@codesandbox/sandpack-react,86,86,1,86,82,79.0,1.0,False,externo,False,2021,21,4,
+4,380,gulp-terser,127,127,0,127,126,126.0,0.0,False,externo,False,2018,0,4,
+4,381,cwebp-bin,76,76,0,76,74,72.0,0.0,False,externo,False,2014,0,4,
+4,382,gulp-gh-pages,98,98,0,98,97,97.0,0.0,False,externo,False,2014,0,4,
+4,383,@10xly/create-is-eq-fn,201,201,1,201,201,0.0,0.0,True,interno,True,2026,5,4,(b) interno
+4,384,lodash.isinteger,89,89,0,89,84,84.0,0.0,False,externo,False,2016,0,4,
+4,385,@elysiajs/eden,77,77,1,77,74,60.0,1.0,False,externo,False,2022,21,4,
+4,386,@graphql-tools/delegate,95,89,1,89,88,85.0,0.0,False,externo,False,2020,56,4,
+4,388,run-loop-til-success,83,83,0,83,83,82.0,0.0,False,externo,False,2024,0,4,
+4,389,subschema-prop-types,79,79,0,79,79,0.0,0.0,True,interno,True,2016,0,4,(b) interno
+4,391,loopback-boot,115,115,0,115,110,109.0,0.0,False,externo,False,2014,0,4,
+4,393,cordova-ios,75,75,0,75,66,66.0,0.0,False,externo,False,2014,0,3,(a) baja al tramo 3
+4,394,db-migrate,105,105,0,105,93,92.0,0.0,False,externo,False,2011,0,4,
+4,395,json-schema-typed,93,93,0,93,81,81.0,0.0,False,externo,False,2019,0,4,
+4,396,css-mqpacker,141,141,0,141,140,139.0,0.0,False,externo,False,2014,0,4,
+4,397,rn-fetch-blob,155,155,0,155,150,150.0,0.0,False,externo,False,2018,0,4,
+4,398,run-queue,195,195,0,195,195,191.0,0.0,False,externo,False,2017,0,4,
+4,399,next-seo,130,130,0,130,121,121.0,0.0,False,externo,False,2018,0,4,
+4,400,protobufjs-cli,70,70,0,70,69,64.0,0.0,False,externo,False,2022,0,3,(a) baja al tramo 3
+4,402,exifreader,116,116,0,116,113,109.0,1.0,False,externo,False,2016,0,4,
+4,403,aes-decrypter,80,80,0,80,78,78.0,0.0,False,externo,False,2016,0,4,
+4,404,mpath,105,105,0,105,104,100.0,0.0,False,externo,False,2012,0,4,
+4,405,chromium-pickle-js,72,72,0,72,72,72.0,0.0,False,externo,False,2015,0,4,
+4,406,color-hash,100,100,0,100,96,96.0,0.0,False,externo,False,2015,0,4,
+4,407,path-parser,73,73,0,73,73,72.0,0.0,False,externo,False,2015,0,4,
+5,2,@ckeditor/ckeditor5-html-support,281,276,1,276,275,274.0,0.0,False,externo,False,2021,134,5,
+5,3,seamless-immutable,417,417,0,417,400,399.0,0.0,False,externo,False,2014,0,5,
+5,4,toastr,263,263,0,263,255,254.0,1.0,False,externo,False,2014,0,5,
+5,5,ngx-perfect-scrollbar,408,408,0,408,385,385.0,0.0,False,externo,False,2017,0,5,
+5,6,benchmark,246,246,0,246,241,240.0,1.0,False,externo,False,2010,0,5,
+5,9,restler,393,393,0,393,387,375.0,12.0,False,externo,False,2011,0,5,
+5,11,@aws-sdk/client-cloudformation,340,340,1,340,337,336.0,1.0,False,externo,False,2020,1049,5,
+5,13,feedparser,280,280,0,280,276,273.0,2.0,False,externo,False,2011,0,5,
+5,14,cp-file,246,246,0,246,239,239.0,0.0,False,externo,False,2014,0,5,
+5,15,@js-joda/core,320,320,1,320,307,303.0,4.0,False,externo,False,2019,37,5,
+5,16,vue-count-to,408,408,0,408,392,391.0,1.0,False,externo,False,2017,0,5,
+5,18,p-throttle,271,271,0,271,270,270.0,0.0,False,externo,False,2016,0,5,
+5,19,random-js,267,267,0,267,265,265.0,0.0,False,externo,False,2014,0,5,
+5,21,degenerator,272,272,0,272,258,257.0,0.0,False,externo,False,2013,0,5,
+5,22,live-server,277,277,0,277,271,269.0,2.0,False,externo,False,2012,0,5,
+5,23,buffer-xor,387,387,0,387,384,384.0,0.0,False,externo,False,2015,0,5,
+5,24,temp_yang001,260,260,0,260,0,,,,externo_A_0,False,2024,0,0,(a) externo en A 0
+5,25,forever,371,371,0,371,358,350.0,8.0,False,externo,False,2010,0,5,
+5,26,babel-plugin-transform-es2015-unicode-regex,304,304,0,304,302,301.0,0.0,False,externo,False,2015,0,5,
+5,28,pptxgenjs,395,395,0,395,381,376.0,5.0,False,externo,False,2016,0,5,
+5,29,node-zookeeper-client,252,252,0,252,252,252.0,0.0,False,externo,False,2013,0,5,
+5,30,svgpath,213,213,0,213,211,209.0,0.0,False,externo,False,2013,0,5,
+5,31,es6-object-assign,246,246,0,246,232,232.0,0.0,False,externo,False,2015,0,5,
+5,32,rango-types,267,267,0,267,266,264.0,0.0,False,externo,False,2023,0,5,
+5,34,recipe-manager,213,213,0,213,10,9.0,0.0,False,externo,False,2024,0,2,(a) baja al tramo 2
+5,35,stream-to-array,228,228,0,228,223,216.0,0.0,False,externo,False,2013,0,5,
+5,36,websocket-driver,431,431,0,431,421,420.0,0.0,False,externo,False,2013,0,5,
+5,39,driver.js,376,376,0,376,350,349.0,1.0,False,externo,False,2018,0,5,
+5,40,tree-sitter-cpp,231,231,0,231,223,221.0,1.0,False,externo,False,2017,0,5,
+5,41,wide-align,319,319,0,319,313,313.0,0.0,False,externo,False,2015,0,5,
+5,42,openurl,321,321,0,321,314,314.0,0.0,False,externo,False,2012,0,5,
+5,44,stylelint-webpack-plugin,340,340,0,340,335,334.0,0.0,False,externo,False,2016,0,5,
+5,45,jsqr,490,490,0,490,479,479.0,0.0,False,externo,False,2015,0,5,
+5,46,mem,464,464,0,464,456,453.0,1.0,False,externo,False,2013,0,5,
+5,49,@buape/carbon,213,213,1,213,212,209.0,0.0,False,externo,False,2024,14,5,
+5,50,vue-select,293,293,0,293,284,280.0,4.0,False,externo,False,2015,0,5,
+5,51,eslint-config-turbo,423,423,0,423,421,402.0,3.0,False,externo,False,2022,0,5,
+5,52,square-area-calculator-tea,279,279,0,279,76,68.0,0.0,False,externo,False,2024,0,4,(a) baja al tramo 4
+5,55,@jupyterlab/docregistry,328,279,1,279,277,244.0,0.0,False,externo,False,2017,169,5,
+5,56,mv,445,445,0,445,440,438.0,1.0,False,externo,False,2012,0,5,
+5,57,css-prefers-color-scheme,219,219,0,219,219,217.0,0.0,False,externo,False,2018,0,5,
+5,58,cfb,410,410,0,410,409,403.0,2.0,False,externo,False,2013,0,5,
+5,59,get-pixels,273,273,0,273,272,270.0,0.0,False,externo,False,2013,0,5,
+5,60,cipher-base,314,314,0,314,309,309.0,0.0,False,externo,False,2015,0,5,
+5,61,shell-oooooyoung,466,466,0,466,286,285.0,0.0,False,externo,True,2024,0,5,(c) marcado por v1
+5,62,http-parser-js,484,484,0,484,473,473.0,0.0,False,externo,False,2012,0,5,
+5,65,happy-dom,314,314,0,314,305,261.0,1.0,False,externo,False,2019,0,5,
+5,66,ecstatic,304,304,0,304,303,296.0,7.0,False,externo,False,2011,0,5,
+5,67,auth0-js,218,218,0,218,205,202.0,0.0,False,externo,False,2013,0,4,(a) baja al tramo 4
+5,68,gitconfiglocal,371,371,0,371,359,358.0,0.0,False,externo,False,2013,0,5,
+5,69,overlayscrollbars,259,259,0,259,247,247.0,0.0,False,externo,False,2017,0,5,
+5,70,repeating,305,305,0,305,292,292.0,0.0,False,externo,False,2014,0,5,
+5,72,@sap-cloud-sdk/odata-v2,413,412,1,412,412,412.0,0.0,False,externo,False,2021,22,5,
+5,73,pubsub-js,471,471,0,471,456,456.0,0.0,False,externo,False,2013,0,5,
+5,74,react-use-measure,416,416,0,416,405,402.0,2.0,False,externo,False,2019,0,5,
+5,76,metro-resolver,404,404,0,404,391,387.0,0.0,False,externo,False,2018,0,5,
+5,77,babel-plugin-transform-es2015-duplicate-keys,226,226,0,226,224,222.0,1.0,False,externo,False,2016,0,5,
+5,78,murmurhash,215,215,0,215,207,207.0,0.0,False,externo,False,2012,0,5,
+5,79,browserify-rsa,265,265,0,265,259,258.0,0.0,False,externo,False,2014,0,5,
+5,80,findit,289,289,0,289,287,272.0,10.0,False,externo,False,2011,0,5,
+5,82,@metamask/eth-sig-util,438,425,1,425,409,399.0,0.0,False,externo,False,2021,386,5,
+5,83,jwk-to-pem,410,410,0,410,395,395.0,0.0,False,externo,False,2015,0,5,
+5,85,istextorbinary,318,318,0,318,312,310.0,0.0,False,externo,False,2013,0,5,
+5,86,eslint-plugin-no-only-tests,459,459,0,459,457,410.0,1.0,False,externo,False,2016,0,5,
+5,87,balancetracking,291,291,0,291,291,290.0,0.0,False,externo,False,2024,0,5,
+5,88,strk-price-check,239,239,0,239,54,47.0,0.0,False,externo,True,2024,0,3,(a) baja al tramo 3
+5,89,less-middleware,276,276,0,276,271,264.0,7.0,False,externo,False,2012,0,5,
+5,90,@jest/globals,314,314,1,314,301,300.0,0.0,False,externo,False,2020,21,5,
+5,91,url-parse-lax,231,231,0,231,227,227.0,0.0,False,externo,False,2015,0,5,
+5,92,ttf2woff,275,275,0,275,274,272.0,2.0,False,externo,False,2013,0,5,
+5,93,@hot-loader/react-dom,260,260,0,260,256,256.0,0.0,False,externo,False,2018,1,5,
+5,94,fibonacci-list-generator-tea,266,266,0,266,63,59.0,0.0,False,externo,False,2024,0,3,(a) baja al tramo 3
+5,96,fs-extra-promise,267,267,0,267,266,262.0,0.0,False,externo,False,2014,0,5,
+5,97,@svgr/core,322,318,1,318,316,315.0,1.0,False,externo,False,2018,18,5,
+5,99,kue,248,248,0,248,241,240.0,0.0,False,externo,False,2011,0,5,
+5,100,metro,463,463,0,463,448,444.0,0.0,False,externo,False,2011,0,5,
+5,101,@inquirer/input,384,383,1,383,380,326.0,2.0,False,externo,False,2019,19,5,
+5,103,react-visibility-sensor,307,307,0,307,296,296.0,0.0,False,externo,False,2014,0,5,
+5,104,libxmljs,247,247,0,247,244,236.0,6.0,False,externo,False,2011,0,5,
+5,106,@react-pdf/renderer,320,320,1,320,311,295.0,2.0,False,externo,False,2018,35,5,
+5,107,sum-dangtthuynhi,338,338,0,338,136,134.0,0.0,False,externo,False,2024,0,4,(a) baja al tramo 4
+5,108,mint-ui,277,277,0,277,275,275.0,0.0,False,externo,False,2016,0,5,
+5,109,smoothscroll-polyfill,324,324,0,324,311,310.0,1.0,False,externo,False,2015,0,5,
+5,111,@phosphor/widgets,404,401,1,401,400,395.0,0.0,False,externo,False,2017,18,5,
+5,112,stacktrace-js,257,257,0,257,249,249.0,0.0,False,externo,False,2011,0,5,
+5,113,@google-cloud/secret-manager,261,260,1,260,251,248.0,2.0,False,externo,False,2019,290,5,
+5,115,flexsearch,313,313,0,313,302,301.0,0.0,False,externo,False,2018,0,5,
+5,116,@amap/amap-jsapi-loader,483,483,1,483,469,467.0,2.0,False,externo,False,2020,11,5,
+5,117,popmotion,380,380,0,380,379,365.0,0.0,False,externo,False,2015,0,5,
+5,118,useragent,338,338,0,338,335,326.0,9.0,False,externo,False,2010,0,5,
+5,119,blake2b,214,214,0,214,210,209.0,1.0,False,externo,False,2017,0,5,
+5,120,@griffel/react,272,271,1,271,271,183.0,0.0,False,externo,False,2022,19,5,
+5,121,@ant-design/pro-components,426,424,1,424,405,403.0,1.0,False,externo,False,2022,95,5,
+5,122,lottie-react,467,467,0,467,443,440.0,3.0,False,externo,False,2017,0,5,
+5,123,chevrotain,445,445,0,445,439,396.0,2.0,False,externo,False,2015,0,5,
+5,124,@react-native-picker/picker,361,361,0,361,348,347.0,1.0,False,externo,False,2020,1,5,
+5,125,@vue/compiler-dom,410,403,1,403,397,354.0,1.0,False,externo,False,2019,110,5,
+5,126,workbox-google-analytics,246,246,0,246,242,241.0,0.0,False,externo,False,2017,0,5,
+5,128,@turf/area,276,271,1,271,259,239.0,0.0,False,externo,False,2016,126,5,
+5,130,@fastify/cookie,318,316,1,316,303,299.0,4.0,False,externo,False,2022,87,5,
+5,131,for-own,251,251,0,251,236,225.0,0.0,False,externo,False,2014,0,5,
+5,132,task-scheduler-tea,214,214,0,214,11,9.0,0.0,False,externo,False,2024,0,2,(a) baja al tramo 2
+5,133,private,315,315,0,315,276,274.0,0.0,False,externo,False,2013,0,5,
+5,134,chess.js,214,214,0,214,211,210.0,1.0,False,externo,False,2011,0,5,
+5,135,uuidv7,262,262,0,262,256,254.0,2.0,False,externo,False,2021,0,5,
+5,136,naive-ui,356,356,0,356,348,347.0,1.0,False,externo,False,2020,0,5,
+5,137,whatsapp-rust-bridge,312,312,0,312,284,254.0,29.0,False,externo,False,2025,0,5,
+5,138,metro-source-map,427,427,0,427,414,408.0,0.0,False,externo,False,2017,0,5,
+5,139,conventional-changelog-writer,434,434,0,434,420,418.0,0.0,False,externo,False,2015,0,5,
+5,140,@simplewebauthn/server,365,365,1,365,361,291.0,4.0,False,externo,False,2020,5,5,
+5,141,even-sum-calculator,219,219,0,219,16,9.0,0.0,False,externo,False,2024,0,2,(a) baja al tramo 2
+5,142,@ethersproject/abstract-provider,505,501,1,501,483,479.0,0.0,False,externo,False,2019,43,5,
+5,143,marked-highlight,269,269,0,269,266,234.0,2.0,False,externo,False,2023,0,5,
+5,144,typia,302,302,0,302,299,248.0,0.0,False,externo,False,2022,0,5,
+5,147,morphdom,225,225,0,225,214,214.0,0.0,False,externo,False,2015,0,5,
+5,148,is-inside-container,250,250,0,250,233,231.0,0.0,False,externo,False,2023,0,5,
+5,149,browser-resolve,296,296,0,296,287,284.0,0.0,False,externo,False,2013,0,5,
+5,150,babel-plugin-transform-vue-jsx,335,335,0,335,329,329.0,0.0,False,externo,False,2016,0,5,
+5,151,react-medium-image-zoom,238,238,0,238,233,221.0,0.0,False,externo,False,2016,0,5,
+5,153,d3-ease,441,441,0,441,432,430.0,0.0,False,externo,False,2014,0,5,
+5,154,sitemap,339,339,0,339,327,325.0,2.0,False,externo,False,2011,0,5,
+5,155,highcharts-react-official,405,405,0,405,388,387.0,1.0,False,externo,False,2018,0,5,
+5,156,eosjs,385,385,0,385,380,378.0,1.0,False,externo,False,2017,0,5,
+5,157,@openrouter/ai-sdk-provider,444,444,1,444,410,346.0,1.0,False,externo,False,2024,10,5,
+5,158,@styled-system/prop-types,219,219,1,219,216,215.0,0.0,False,externo,False,2019,20,5,
+5,159,@nuxtjs/axios,273,271,1,271,269,267.0,2.0,False,externo,False,2017,134,5,
+5,160,parse-path,353,353,0,353,339,338.0,0.0,False,externo,False,2013,0,5,
+5,161,read-chunk,330,330,0,330,327,324.0,1.0,False,externo,False,2014,0,5,
+5,162,precss,343,343,0,343,334,334.0,0.0,False,externo,False,2015,0,5,
+5,163,elkjs,484,484,0,484,472,391.0,4.0,False,externo,False,2017,0,5,
+5,164,escope,225,225,0,225,206,204.0,2.0,False,externo,False,2012,0,4,(a) baja al tramo 4
+5,165,sodium-native,268,268,0,268,263,262.0,0.0,False,externo,False,2016,0,5,
+5,166,serverless,209,209,0,209,198,197.0,0.0,False,externo,False,2015,0,4,(a) baja al tramo 4
+5,167,is-absolute-url,337,337,0,337,335,332.0,2.0,False,externo,False,2014,0,5,
+5,168,@parcel/plugin,467,371,1,371,371,366.0,1.0,False,externo,False,2019,210,5,
+5,169,metro-react-native-babel-preset,412,412,0,412,405,404.0,0.0,False,externo,False,2018,0,5,
+5,170,eslint-config-standard-react,273,273,0,273,272,269.0,3.0,False,externo,False,2015,0,5,
+5,171,hiredis,417,417,0,417,410,384.0,25.0,False,externo,False,2011,0,5,
+5,172,babel-plugin-transform-es2015-modules-umd,208,208,0,208,202,201.0,0.0,False,externo,False,2015,0,4,(a) baja al tramo 4
+5,173,ag-grid-react,494,494,0,494,417,390.0,1.0,False,externo,False,2016,0,5,
+5,174,acorn-import-attributes,207,207,0,207,206,206.0,0.0,False,externo,False,2023,0,4,(a) baja al tramo 4
+5,175,random-string-generator-tea,267,267,0,267,64,59.0,0.0,False,externo,False,2024,0,3,(a) baja al tramo 3
+5,176,caniuse-api,419,419,0,419,419,417.0,0.0,False,externo,False,2014,0,5,
+5,177,@solana-program/token,251,250,1,250,246,193.0,0.0,False,externo,False,2024,12,5,
+5,178,framesync,221,221,0,221,221,217.0,0.0,False,externo,False,2016,0,5,
+5,180,react-tap-event-plugin,501,501,0,501,484,477.0,7.0,False,externo,False,2014,0,5,
+5,181,@dagrejs/dagre,378,378,1,378,365,364.0,1.0,False,externo,False,2017,4,5,
+5,182,sass-embedded,256,256,0,256,252,215.0,0.0,False,externo,False,2021,0,5,
+5,183,js-calendar,402,402,0,402,399,399.0,0.0,False,externo,False,2015,0,5,
+5,184,@vueuse/integrations,376,376,1,376,367,329.0,1.0,False,externo,False,2020,19,5,
+5,186,vue-meta,332,332,0,332,325,324.0,1.0,False,externo,False,2016,0,5,
+5,188,@antv/g2,322,310,1,310,303,303.0,0.0,False,externo,False,2017,321,5,
+5,189,react-native-fs,449,449,0,449,434,433.0,0.0,False,externo,False,2015,0,5,
+5,190,ip-regex,380,380,0,380,371,369.0,0.0,False,externo,False,2014,0,5,
+5,191,tiny-typed-emitter,390,390,0,390,386,384.0,2.0,False,externo,False,2020,0,5,
+5,192,expo-web-browser,305,305,0,305,299,295.0,1.0,False,externo,False,2019,0,5,
+5,193,aisjeisd_3,260,260,0,260,0,,,,externo_A_0,False,2024,0,0,(a) externo en A 0
+5,194,async-exit-hook,262,262,0,262,257,257.0,0.0,False,externo,False,2016,0,5,
+5,196,@ai-sdk/mistral,312,312,1,312,275,234.0,0.0,False,externo,False,2024,87,5,
+5,197,windows-release,338,338,0,338,325,324.0,0.0,False,externo,False,2018,0,5,
+5,198,@anthropic-ai/sandbox-runtime,334,334,1,334,316,314.0,2.0,False,externo,False,2025,30,5,
+5,199,@web3-react/injected-connector,223,223,1,223,212,211.0,1.0,False,externo,False,2019,33,5,
+5,200,jshint-stylish,290,290,0,290,284,282.0,2.0,False,externo,False,2013,0,5,
+5,201,superb,335,335,0,335,334,330.0,0.0,False,externo,False,2014,0,5,
+5,202,@grammyjs/transformer-throttler,269,269,1,269,265,263.0,2.0,False,externo,False,2021,41,5,
+5,203,react-lazy-load,261,261,0,261,244,244.0,0.0,False,externo,False,2015,0,5,
+5,204,react-immutable-proptypes,356,356,0,356,351,351.0,0.0,False,externo,False,2015,0,5,
+5,205,simple-peer,328,328,0,328,320,319.0,0.0,False,externo,False,2014,0,5,
+5,206,gulp-swig,396,396,0,396,395,395.0,0.0,False,externo,False,2013,0,5,
+5,207,dragula,265,265,0,265,259,256.0,0.0,False,externo,False,2015,0,5,
+5,208,country-list,313,313,0,313,306,306.0,0.0,False,externo,False,2014,0,5,
+5,209,event-source-polyfill,262,262,0,262,253,252.0,1.0,False,externo,False,2014,0,5,
+5,210,gulp-eslint,486,486,0,486,478,472.0,6.0,False,externo,False,2013,0,5,
+5,211,eventsource-polyfill,500,500,0,500,326,326.0,0.0,False,externo,False,2015,0,5,
+5,213,bootstrap-sass,365,365,0,365,339,339.0,0.0,False,externo,False,2013,0,5,
+5,214,eslint-plugin-ft-flow,241,241,0,241,230,230.0,0.0,False,externo,False,2021,0,5,
+5,215,bezier-easing,288,288,0,288,282,275.0,1.0,False,externo,False,2013,0,5,
+5,217,koa-cors,294,294,0,294,289,287.0,2.0,False,externo,False,2013,0,5,
+5,218,git-up,339,339,0,339,325,324.0,0.0,False,externo,False,2015,0,5,
+5,219,@salesforce/sf-plugins-core,316,261,1,261,259,258.0,0.0,False,externo,False,2021,590,5,
+5,220,stylelint-config-css-modules,276,276,0,276,275,275.0,0.0,False,externo,False,2016,0,5,
+5,221,connect-livereload,241,241,0,241,239,237.0,2.0,False,externo,False,2013,0,5,
+5,223,data-uri-to-buffer,461,461,0,461,438,433.0,0.0,False,externo,False,2014,0,5,
+5,224,is-npm,409,409,0,409,396,394.0,0.0,False,externo,False,2014,0,5,
+5,225,ngrok,412,412,0,412,405,404.0,1.0,False,externo,False,2013,0,5,
+5,226,keccak256,351,351,0,351,335,333.0,0.0,False,externo,False,2018,0,5,
+5,228,@react-native-community/netinfo,454,454,1,454,431,421.0,0.0,False,externo,False,2019,55,5,
+5,229,pretty,441,441,0,441,434,427.0,2.0,False,externo,False,2013,0,5,
+5,230,random-string-generator-tea-hihi,222,222,0,222,19,19.0,0.0,False,externo,False,2024,0,3,(a) baja al tramo 3
+5,231,directory-named-webpack-plugin,366,366,0,366,361,360.0,1.0,False,externo,False,2015,0,5,
+5,232,d3-path,227,227,0,227,224,219.0,2.0,False,externo,False,2015,0,5,
+5,233,global-agent,282,282,0,282,268,252.0,0.0,False,externo,False,2019,0,5,
+5,234,@ledgerhq/hw-transport-u2f,256,255,1,255,250,249.0,1.0,False,externo,False,2018,273,5,
+5,235,photoswipe,340,340,0,340,336,335.0,1.0,False,externo,False,2014,0,5,
+5,236,livereload,310,310,0,310,302,301.0,1.0,False,externo,False,2011,0,5,
+5,237,pupa,445,445,0,445,429,426.0,0.0,False,externo,False,2017,0,5,
+5,238,@tiptap/extension-font-family,373,373,1,373,340,323.0,0.0,False,externo,False,2020,88,5,
+5,239,node-webpmux,259,259,0,259,247,244.0,2.0,False,externo,False,2020,0,5,
+5,240,triple-beam,337,337,0,337,332,326.0,2.0,False,externo,False,2017,0,5,
+5,241,react-click-outside,279,279,0,279,270,269.0,1.0,False,externo,False,2015,0,5,
+5,244,pure-rand,265,265,0,265,252,242.0,0.0,False,externo,False,2018,0,5,
+5,246,copy-text-to-clipboard,230,230,0,230,229,229.0,0.0,False,externo,False,2017,0,5,
+5,247,npm-packlist,315,315,0,315,308,292.0,0.0,False,externo,False,2017,0,5,
+5,248,arweave,372,372,0,372,360,358.0,0.0,False,externo,False,2019,0,5,
+5,249,@vanilla-extract/recipes,323,323,1,323,312,310.0,2.0,False,externo,False,2021,21,5,
+5,251,color-code-generator-tea,216,216,0,216,13,9.0,0.0,False,externo,False,2024,0,2,(a) baja al tramo 2
+5,252,rc-calendar,277,277,0,277,270,269.0,1.0,False,externo,False,2014,0,5,
+5,253,schemastery,303,303,0,303,301,292.0,1.0,False,externo,False,2021,0,5,
+5,254,babel-plugin-transform-es2015-for-of,303,303,0,303,299,299.0,0.0,False,externo,False,2015,0,5,
+5,255,@cosmjs/math,351,339,1,339,336,333.0,2.0,False,externo,False,2020,21,5,
+5,256,move-concurrently,214,214,0,214,213,213.0,0.0,False,externo,False,2017,0,5,
+5,257,magicast,254,254,0,254,254,193.0,5.0,False,externo,False,2023,0,5,
+5,258,unquote,319,319,0,319,319,318.0,0.0,False,externo,False,2014,0,5,
+5,261,fork-ts-checker-webpack-plugin-alt,373,373,0,373,369,369.0,0.0,False,externo,False,2018,0,5,
+5,263,phantomjs,493,493,0,493,486,483.0,3.0,False,externo,False,2012,0,5,
+5,264,ml-matrix,228,228,0,228,218,189.0,2.0,False,externo,False,2014,0,5,
+5,265,log,331,331,0,331,326,317.0,5.0,False,externo,False,2011,0,5,
+5,266,react-waypoint,211,211,0,211,198,198.0,0.0,False,externo,False,2015,0,4,(a) baja al tramo 4
+5,267,react-split-pane,251,251,0,251,237,236.0,1.0,False,externo,False,2015,0,5,
+5,269,abstract-leveldown,257,257,0,257,257,246.0,1.0,False,externo,False,2013,0,5,
+5,271,@floating-ui/vue,456,456,1,456,446,400.0,0.0,False,externo,False,2022,9,5,
+5,272,curve25519-js,297,297,0,297,286,275.0,11.0,False,externo,False,2019,0,5,
+5,274,to-do-list-tea,306,306,0,306,103,96.0,0.0,False,externo,False,2024,0,4,(a) baja al tramo 4
+5,275,suncalc,296,296,0,296,296,296.0,0.0,False,externo,False,2011,0,5,
+5,276,karma-mocha,498,498,0,498,468,468.0,0.0,False,externo,False,2013,0,5,
+5,278,datatables.net,268,268,0,268,260,219.0,0.0,False,externo,False,2015,0,5,
+5,279,i18next-xhr-backend,301,301,0,301,277,276.0,0.0,False,externo,False,2015,0,5,
+5,280,isomorphic-dompurify,440,440,0,440,430,427.0,3.0,False,externo,False,2020,0,5,
+5,281,gulp-cssnano,239,239,0,239,236,236.0,0.0,False,externo,False,2015,0,5,
+5,283,rtl-detect,284,284,0,284,278,278.0,0.0,False,externo,False,2015,0,5,
+5,285,workbox-streams,243,243,0,243,239,238.0,0.0,False,externo,False,2018,0,5,
+5,287,bigint-buffer,207,207,0,207,199,197.0,0.0,False,externo,False,2018,0,4,(a) baja al tramo 4
+5,288,mississippi,303,303,0,303,301,301.0,0.0,False,externo,False,2015,0,5,
+5,290,conventional-changelog-jquery,307,307,0,307,295,295.0,0.0,False,externo,True,2015,0,5,(c) marcado por v1
+5,291,expo-linear-gradient,282,282,0,282,271,271.0,0.0,False,externo,False,2019,0,5,
+5,292,vow,208,208,0,208,204,200.0,1.0,False,externo,False,2012,0,4,(a) baja al tramo 4
+5,293,dotenv-webpack,404,404,0,404,391,390.0,1.0,False,externo,False,2016,0,5,
+5,294,@typescript-eslint/types,235,228,1,228,225,170.0,0.0,False,externo,False,2020,14,5,
+5,295,properties-reader,234,234,0,234,227,227.0,0.0,False,externo,False,2013,0,5,
+5,296,response-time,346,346,0,346,333,333.0,0.0,False,externo,False,2014,0,5,
+5,297,route-parser,228,228,0,228,223,223.0,0.0,False,externo,False,2014,0,5,
+5,299,canvg,319,319,0,319,314,314.0,0.0,False,externo,False,2012,0,5,
+5,300,postcss-normalize-display-values,349,349,0,349,349,348.0,0.0,False,externo,False,2017,0,5,
+5,301,@oclif/plugin-update,246,246,1,246,243,241.0,0.0,False,externo,False,2018,50,5,
+5,304,node-getopt,227,227,0,227,223,221.0,1.0,False,externo,False,2012,0,5,
+5,305,esbuild-wasm,235,235,0,235,226,194.0,0.0,False,externo,False,2020,0,5,
+5,306,course-list-app,285,285,0,285,82,78.0,0.0,False,externo,False,2024,0,4,(a) baja al tramo 4
+5,307,expr-eval,233,233,0,233,225,223.0,1.0,False,externo,False,2016,0,5,
+5,308,kdbush,226,226,0,226,222,220.0,1.0,False,externo,False,2016,0,5,
+5,309,@vitest/eslint-plugin,460,460,1,460,456,454.0,2.0,False,externo,False,2024,22,5,
+5,310,postcss-colormin,372,372,0,372,371,370.0,0.0,False,externo,False,2015,0,5,
+5,311,image-webpack-loader,310,310,0,310,300,298.0,1.0,False,externo,False,2014,0,5,
+5,312,use-immer,371,371,0,371,360,357.0,3.0,False,externo,False,2018,0,5,
+5,315,gatsby-plugin-theme-ui,418,418,0,418,418,418.0,0.0,False,externo,False,2019,0,5,
+5,316,lodash.flattendeep,291,291,0,291,289,286.0,3.0,False,externo,False,2015,0,5,
+5,317,solid-element,214,214,0,214,210,209.0,1.0,False,externo,False,2019,0,5,
+5,319,unist-builder,387,387,0,387,381,376.0,3.0,False,externo,False,2015,0,5,
+5,323,react-text-mask,453,453,0,453,431,430.0,1.0,False,externo,False,2016,0,5,
+5,324,bundle-require,322,322,0,322,322,316.0,3.0,False,externo,False,2021,0,5,
+5,325,eslint-plugin-filenames,253,253,0,253,247,246.0,1.0,False,externo,False,2015,0,5,
+5,326,@openauthjs/openauth,218,209,1,209,175,171.0,3.0,False,externo,False,2024,15,4,(a) baja al tramo 4
+5,328,envify,400,400,0,400,392,391.0,1.0,False,externo,False,2013,0,5,
+5,329,rax,379,379,0,379,372,359.0,0.0,False,externo,False,2016,0,5,
+5,332,browserify-cipher,315,315,0,315,308,308.0,0.0,False,externo,False,2015,0,5,
+5,333,totp-generator,243,243,0,243,234,233.0,1.0,False,externo,False,2016,0,5,
+5,334,rrule,407,407,0,407,384,380.0,4.0,False,externo,False,2012,0,5,
+5,335,parcel-bundler,478,478,0,478,475,475.0,0.0,False,externo,False,2017,0,5,
+5,337,@eslint-community/eslint-plugin-eslint-comments,394,394,1,394,390,253.0,1.0,False,externo,False,2023,4,5,
+5,338,karma-webpack,423,423,0,423,396,396.0,0.0,False,externo,False,2014,0,5,
+5,339,merge-deep,285,285,0,285,279,276.0,2.0,False,externo,False,2014,0,5,
+5,340,consecutive-prime-number-generator-tea,290,290,0,290,87,87.0,0.0,False,externo,False,2024,0,4,(a) baja al tramo 4
+5,341,@agm/core,314,314,1,314,307,306.0,1.0,False,externo,False,2017,5,5,
+5,342,ps-tree,274,274,0,274,269,269.0,0.0,False,externo,False,2011,0,5,
+5,343,autosuggest-highlight,307,307,0,307,297,296.0,1.0,False,externo,False,2015,0,5,
+5,346,tiny-glob,480,480,0,480,475,475.0,0.0,False,externo,False,2018,0,5,
+5,347,is-my-json-valid,258,258,0,258,247,245.0,0.0,False,externo,False,2014,0,5,
+5,349,parse-asn1,262,262,0,262,259,258.0,0.0,False,externo,False,2014,0,5,
+5,350,streamdown,330,330,0,330,316,254.0,2.0,False,externo,False,2025,0,5,
+5,351,@hello-pangea/dnd,312,312,1,312,302,301.0,1.0,False,externo,False,2022,2,5,
+5,352,ttf2woff2,226,226,0,226,223,222.0,1.0,False,externo,False,2015,0,5,
+5,353,figgy-pudding,245,245,0,245,244,241.0,0.0,False,externo,False,2017,0,5,
+5,354,wiredep,311,311,0,311,311,309.0,0.0,False,externo,False,2013,0,5,
+5,355,prime-number-list-generator-tea-hihi,252,252,0,252,49,49.0,0.0,False,externo,False,2024,0,3,(a) baja al tramo 3
+5,356,lodash-webpack-plugin,215,215,0,215,212,212.0,0.0,False,externo,False,2016,0,5,
+5,358,fs-write-stream-atomic,247,247,0,247,244,239.0,0.0,False,externo,False,2014,0,5,
+5,360,hast-util-to-jsx-runtime,210,210,0,210,205,202.0,0.0,False,externo,False,2023,0,4,(a) baja al tramo 4
+5,361,jschardet,324,324,0,324,323,323.0,0.0,False,externo,False,2012,0,5,
+5,362,word-reverser-tea,329,329,0,329,126,118.0,0.0,False,externo,False,2024,0,4,(a) baja al tramo 4
+5,363,diffie-hellman,287,287,0,287,284,284.0,0.0,False,externo,False,2014,0,5,
+5,364,dot,500,500,0,500,486,480.0,2.0,False,externo,False,2011,0,5,
+5,365,micromark-util-symbol,224,224,0,224,218,188.0,1.0,False,externo,False,2021,0,5,
+5,366,deep-assign,392,392,0,392,387,387.0,0.0,False,externo,False,2015,0,5,
+5,367,ramda-adjunct,277,277,0,277,275,270.0,0.0,False,externo,False,2017,0,5,
+5,368,material-design-icons,308,308,0,308,298,297.0,1.0,False,externo,False,2014,0,5,
+5,369,gulp-connect,293,293,0,293,284,283.0,1.0,False,externo,False,2014,0,5,
+5,370,@rjsf/validator-ajv8,217,217,1,217,204,172.0,0.0,False,externo,False,2022,21,4,(a) baja al tramo 4
+5,371,@slack/client,268,268,1,268,264,262.0,2.0,False,externo,False,2016,17,5,
+5,372,@ton/ton,263,260,1,260,258,239.0,1.0,False,externo,False,2023,22,5,
+5,373,@nestjs/websockets,305,305,1,305,296,295.0,1.0,False,externo,False,2017,45,5,
+5,374,es-get-iterator,501,501,0,501,488,484.0,0.0,False,externo,False,2019,0,5,
+5,375,react-map-gl,405,405,0,405,397,385.0,1.0,False,externo,False,2015,0,5,
+5,376,grapheme-splitter,350,350,0,350,342,342.0,0.0,False,externo,False,2017,0,5,
+5,377,mailgun-js,276,276,0,276,269,269.0,0.0,False,externo,False,2012,0,5,
+5,378,css-animation,331,331,0,331,326,323.0,3.0,False,externo,False,2015,0,5,
+5,379,gatsby-plugin-offline,342,342,0,342,335,335.0,0.0,False,externo,False,2017,0,5,
+5,380,react-switch,322,322,0,322,308,308.0,0.0,False,externo,False,2015,0,5,
+5,381,react-input-autosize,345,345,0,345,335,335.0,0.0,False,externo,False,2014,0,5,
+5,382,node-rest-client,305,305,0,305,300,298.0,2.0,False,externo,False,2013,0,5,
+5,383,html-tags,308,308,0,308,304,300.0,2.0,False,externo,False,2013,0,5,
+5,384,copy-paste,487,487,0,487,483,483.0,0.0,False,externo,False,2012,0,5,
+5,386,websocket-extensions,441,441,0,441,431,430.0,0.0,False,externo,False,2014,0,5,
+5,387,howler,495,495,0,495,479,476.0,3.0,False,externo,False,2014,0,5,
+5,389,postcss-normalize-positions,351,351,0,351,350,349.0,0.0,False,externo,False,2017,0,5,
+5,390,react-loading,214,214,0,214,211,209.0,2.0,False,externo,False,2014,0,5,
+5,391,bookshelf,227,227,0,227,221,221.0,0.0,False,externo,False,2013,0,5,
+5,392,@opentelemetry/sdk-trace-web,259,255,1,255,252,206.0,1.0,False,externo,False,2021,170,5,
+5,393,normalize-wheel-es,401,401,0,401,366,363.0,1.0,False,externo,False,2021,0,5,
+5,394,@formily/core,411,392,1,392,378,376.0,0.0,False,externo,False,2020,69,5,
+5,395,vinyl-sourcemaps-apply,338,338,0,338,330,330.0,0.0,False,externo,False,2014,0,5,
+5,397,comment-parser,321,321,0,321,313,312.0,0.0,False,externo,False,2014,0,5,
+5,398,lodash.isarray,340,340,0,340,322,310.0,0.0,False,externo,False,2013,0,5,
+5,401,react-lottie-player,239,239,0,239,231,231.0,0.0,False,externo,False,2020,0,5,
+5,403,deprecation,348,348,0,348,336,336.0,0.0,False,externo,False,2019,0,5,
+5,404,cookieconsent,262,262,0,262,260,260.0,0.0,False,externo,False,2016,0,5,
+5,405,@dcloudio/uni-app-plus,272,272,1,272,266,266.0,0.0,False,externo,False,2019,82,5,
+5,406,trim-right,226,226,0,226,219,219.0,0.0,False,externo,False,2015,0,5,
+5,408,@babel/plugin-proposal-function-bind,379,379,1,379,376,375.0,0.0,False,externo,False,2017,241,5,
+5,409,@peculiar/x509,224,216,1,216,212,159.0,2.0,False,externo,False,2020,70,5,
+5,410,msw,395,395,0,395,380,357.0,0.0,False,externo,False,2018,0,5,
+5,411,engine.io,251,251,0,251,233,226.0,1.0,False,externo,False,2012,0,5,
+5,412,@homebridge/plugin-ui-utils,357,357,1,357,355,258.0,0.0,False,externo,False,2020,19,5,
+5,413,is-svg,217,217,0,217,211,210.0,0.0,False,externo,False,2014,0,5,
+5,414,handle-thing,400,400,0,400,391,390.0,0.0,False,externo,False,2015,0,5,
+5,415,config-chain,400,400,0,400,384,384.0,0.0,False,externo,False,2011,0,5,
+5,416,randomcolor,319,319,0,319,314,314.0,0.0,False,externo,False,2014,0,5,
+5,417,canvas-confetti,326,326,0,326,316,287.0,1.0,False,externo,False,2018,0,5,
+5,419,lodash.mapvalues,437,437,0,437,418,417.0,1.0,False,externo,False,2013,0,5,
+5,420,sprintf,366,366,0,366,365,357.0,8.0,False,externo,False,2010,0,5,
+5,422,streamifier,220,220,0,220,214,214.0,0.0,False,externo,False,2013,0,5,
+5,423,react-lazy-load-image-component,409,409,0,409,389,389.0,0.0,False,externo,False,2018,0,5,
+5,425,edit-json-file,232,232,0,232,230,229.0,0.0,False,externo,False,2016,0,5,
+5,426,@codemirror/legacy-modes,267,266,1,266,260,259.0,1.0,False,externo,False,2020,51,5,
+5,427,proxyquire,231,231,0,231,226,225.0,1.0,False,externo,False,2012,0,5,
+5,428,ansi-html-community,368,368,0,368,360,360.0,0.0,False,externo,False,2021,0,5,
+5,429,random-quote-generator-tea,304,304,0,304,101,96.0,0.0,False,externo,False,2024,0,4,(a) baja al tramo 4
+5,430,metro-config,427,427,0,427,413,409.0,0.0,False,externo,False,2018,0,5,
+5,431,geojson,325,325,0,325,318,318.0,0.0,False,externo,False,2012,0,5,
+5,432,hash-base,290,290,0,290,288,286.0,0.0,False,externo,False,2016,0,5,
+5,433,loading-cli,214,214,0,214,210,209.0,0.0,False,externo,False,2016,0,5,
+5,434,react-addons-test-utils,326,326,0,326,313,311.0,2.0,False,externo,False,2015,0,5,
+5,435,react-merge-refs,438,438,0,438,434,432.0,0.0,False,externo,False,2019,0,5,
+5,436,micromark-util-types,229,229,0,229,222,189.0,0.0,False,externo,False,2021,0,5,
+5,437,@fullcalendar/daygrid,499,496,1,496,473,469.0,4.0,False,externo,False,2019,49,5,
+5,439,jsprim,423,423,0,423,411,398.0,0.0,False,externo,False,2012,0,5,
+5,440,use-deep-compare-effect,282,282,0,282,273,273.0,0.0,False,externo,False,2019,0,5,
+5,441,ui-appev,291,291,0,291,291,197.0,0.0,False,externo,False,2024,0,5,
+6,1,extglob,652,652,0,652,637,637.0,0.0,False,externo,False,2015,0,6,
+6,2,blakejs,626,626,0,626,622,622.0,0.0,False,externo,False,2016,0,6,
+6,3,html-loader,1690,1690,0,1690,1640,1635.0,5.0,False,externo,False,2014,0,6,
+6,4,media-typer,953,953,0,953,915,912.0,2.0,False,externo,False,2014,0,6,
+6,5,node-xlsx,613,613,0,613,604,601.0,3.0,False,externo,False,2013,0,6,
+6,6,date-fns-tz,1419,1419,0,1419,1358,1356.0,2.0,False,externo,False,2018,0,6,
+6,7,opener,823,823,0,823,817,816.0,1.0,False,externo,False,2012,0,6,
+6,8,@x402/core,711,689,1,689,681,588.0,0.0,False,externo,False,2025,23,6,
+6,9,common-tags,1356,1356,0,1356,1340,1336.0,2.0,False,externo,False,2015,0,6,
+6,10,@aws-sdk/client-lambda,641,640,1,640,632,631.0,1.0,False,externo,False,2020,1049,6,
+6,11,array.prototype.flat,917,917,0,917,903,897.0,0.0,False,externo,False,2018,0,6,
+6,12,ieee754,1472,1472,0,1472,1422,1421.0,0.0,False,externo,False,2013,0,6,
+6,13,bunyan,3278,3278,0,3278,3191,3175.0,9.0,False,externo,False,2012,0,6,
+6,14,redent,767,767,0,767,742,742.0,0.0,False,externo,False,2015,0,6,
+6,15,jest-validate,973,973,0,973,955,950.0,0.0,False,externo,False,2017,0,6,
+6,16,proper-lockfile,2255,2255,0,2255,2185,2172.0,13.0,False,externo,False,2014,0,6,
+6,19,wordwrap,1029,1029,0,1029,999,995.0,3.0,False,externo,False,2011,0,6,
+6,20,@dext7r/commitlint-config,888,888,1,888,780,780.0,0.0,False,externo,False,2022,27,6,
+6,21,esm,3520,3520,0,3520,3465,3461.0,4.0,False,externo,False,2015,0,6,
+6,22,get-intrinsic,2046,2046,0,2046,1992,1945.0,0.0,False,externo,False,2020,0,6,
+6,23,eslint-module-utils,810,810,0,810,807,805.0,1.0,False,externo,False,2016,0,6,
+6,24,tea-random-mac,907,907,0,907,907,906.0,0.0,False,externo,False,2024,0,6,
+6,25,bowser,1003,1003,0,1003,952,909.0,0.0,False,externo,False,2011,0,6,
+6,26,npm-check-updates,542,542,0,542,530,529.0,1.0,False,externo,False,2013,0,6,
+6,27,jsonwebtoken,30495,30495,0,30495,28868,28794.0,74.0,False,externo,False,2013,0,6,
+6,28,tsutils,1114,1114,0,1114,1095,1094.0,0.0,False,externo,False,2017,0,6,
+6,29,content-type,1844,1844,0,1844,1776,1733.0,5.0,False,externo,False,2013,0,6,
+6,30,polished,3839,3839,0,3839,2933,2929.0,4.0,False,externo,False,2016,0,6,
+6,31,gatsby-plugin-react-helmet,886,886,0,886,872,872.0,0.0,False,externo,False,2017,0,6,
+6,32,url-parse,2455,2455,0,2455,2408,2403.0,4.0,False,externo,False,2014,0,6,
+6,34,nats,803,803,0,803,795,794.0,0.0,False,externo,False,2012,0,6,
+6,35,json-stable-stringify-without-jsonify,1370,1370,0,1370,1348,1348.0,0.0,False,externo,False,2016,0,6,
+6,36,osieksuif_01,971,971,0,971,1,1.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+6,37,use,636,636,0,636,629,621.0,0.0,False,externo,False,2012,0,6,
+6,38,winston,21527,21527,0,21527,20042,19907.0,135.0,False,externo,False,2011,0,6,
+6,39,eslint-utils,704,704,0,704,698,695.0,1.0,False,externo,False,2018,0,6,
+6,40,pkg-dir,2907,2907,0,2907,2854,2849.0,1.0,False,externo,False,2015,0,6,
+6,41,md5-file,660,660,0,660,646,643.0,2.0,False,externo,False,2014,0,6,
+6,42,@codemirror/view,1668,1643,1,1643,1608,1596.0,11.0,False,externo,False,2020,51,6,
+6,43,yocto-queue,1853,1853,0,1853,1819,1817.0,0.0,False,externo,False,2020,0,6,
+6,44,iview,600,600,0,600,590,590.0,0.0,False,externo,False,2016,0,6,
+6,45,lodash.uniq,1467,1467,0,1467,1440,1440.0,0.0,False,externo,False,2013,0,6,
+6,46,is-promise,933,933,0,933,906,906.0,0.0,False,externo,False,2012,0,6,
+6,48,eslint-scope,1869,1869,0,1869,1834,1814.0,1.0,False,externo,False,2017,0,6,
+6,49,bl,1559,1559,0,1559,1509,1499.0,2.0,False,externo,False,2013,0,6,
+6,50,zlib,693,693,0,693,631,0.0,631.0,,no_se_sabe,False,2011,0,6,
+6,51,cli-boxes,754,754,0,754,719,715.0,1.0,False,externo,False,2016,0,6,
+6,52,minimalistic-assert,758,758,0,758,730,728.0,0.0,False,externo,False,2015,0,6,
+6,53,@ckeditor/ckeditor5-essentials,982,975,1,975,970,969.0,0.0,False,externo,False,2017,134,6,
+6,54,@typescript-eslint/typescript-estree,551,547,1,547,539,480.0,1.0,False,externo,False,2019,14,6,
+6,55,browser-sync,2273,2273,0,2273,2240,2230.0,9.0,False,externo,False,2013,0,6,
+6,56,requirejs,844,844,0,844,829,815.0,13.0,False,externo,False,2011,0,6,
+6,57,are-arrays,1925,1925,0,1925,1243,1242.0,0.0,False,externo,False,2017,0,6,
+6,58,playwright,5172,5172,0,5172,5098,4581.0,27.0,False,externo,False,2015,0,6,
+6,59,worker-loader,729,729,0,729,720,718.0,2.0,False,externo,False,2012,0,6,
+6,60,ping,649,649,0,649,646,645.0,1.0,False,externo,False,2011,0,6,
+6,61,kmingw_09,974,974,0,974,3,3.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+6,62,utility-types,837,837,0,837,819,818.0,1.0,False,externo,False,2017,0,6,
+6,63,uuid,59786,59786,0,59786,57825,55665.0,162.0,False,externo,False,2011,0,6,
+6,65,prosemirror-state,1075,1075,0,1075,1059,1046.0,0.0,False,externo,False,2016,0,6,
+6,66,fluent-ffmpeg,1927,1927,0,1927,1886,1878.0,8.0,False,externo,False,2011,0,6,
+6,67,@radix-ui/react-alert-dialog,2768,2768,1,2768,2727,2524.0,21.0,False,externo,False,2020,71,6,
+6,68,babel-plugin-styled-components,773,773,0,773,750,744.0,1.0,False,externo,False,2016,0,6,
+6,69,log-symbols,5637,5637,0,5637,5570,5536.0,10.0,False,externo,False,2014,0,6,
+6,70,ajv-keywords,1199,1199,0,1199,1174,1172.0,0.0,False,externo,False,2016,0,6,
+6,71,@napi-rs/keyring,834,834,1,834,812,505.0,9.0,False,externo,False,2023,453,6,
+6,72,throttle-debounce,3179,3179,0,3179,3134,3128.0,4.0,False,externo,False,2014,0,6,
+6,73,decompress,1064,1064,0,1064,1048,1046.0,1.0,False,externo,False,2013,0,6,
+6,74,is-plain-object,2176,2176,0,2176,2131,2111.0,0.0,False,externo,False,2014,0,6,
+6,75,punycode,2750,2750,0,2750,2680,2679.0,1.0,False,externo,False,2011,0,6,
+6,76,textmoji,6600,6600,0,6600,6600,5185.0,0.0,False,externo,True,2024,0,6,(c) marcado por v1
+6,77,cloudinary,636,636,0,636,619,618.0,1.0,False,externo,False,2012,0,6,
+6,78,socket.io-client,10608,10608,0,10608,10350,10073.0,35.0,False,externo,False,2011,0,6,
+6,79,@base-ui/react,1397,1397,1,1397,1370,983.0,18.0,False,externo,False,2025,2,6,
+6,80,react-quill,806,806,0,806,777,768.0,9.0,False,externo,False,2014,0,6,
+6,81,react-icons,8824,8824,0,8824,8600,8401.0,30.0,False,externo,False,2015,0,6,
+6,83,postcss,15085,15085,0,15085,14770,14300.0,50.0,False,externo,False,2013,0,6,
+6,84,proxy-addr,972,972,0,972,917,908.0,1.0,False,externo,False,2014,0,6,
+6,85,has-values,622,622,0,622,613,608.0,0.0,False,externo,False,2015,0,6,
+6,86,element-resize-detector,1306,1306,0,1306,1283,1280.0,2.0,False,externo,False,2015,0,6,
+6,87,jest-util,1090,1090,0,1090,1073,1048.0,0.0,False,externo,False,2016,0,6,
+6,89,yn,4267,4267,0,4267,4242,4242.0,0.0,False,externo,False,2014,0,6,
+6,90,opn,2805,2805,0,2805,2778,2772.0,6.0,False,externo,False,2014,0,6,
+6,91,@nestjs/config,2020,2020,1,2020,1977,1969.0,8.0,False,externo,False,2019,45,6,
+6,92,pinkie-promise,628,628,0,628,619,615.0,0.0,False,externo,False,2015,0,6,
+6,93,helmet,5974,5974,0,5974,5221,5203.0,18.0,False,externo,False,2012,0,6,
+6,94,@babel/cli,4512,4512,1,4512,4393,4357.0,2.0,False,externo,False,2017,241,6,
+6,95,ci-info,1861,1861,0,1861,1825,1751.0,3.0,False,externo,False,2016,0,6,
+6,96,hasown,1604,1604,0,1604,1563,1530.0,1.0,False,externo,False,2014,0,6,
+6,97,axe-core,1065,1065,0,1065,1052,956.0,0.0,False,externo,False,2015,0,6,
+6,99,user,2905,2905,0,2905,2880,2880.0,0.0,False,externo,False,2014,0,6,
+6,100,is-boolean-object,1084,1084,0,1084,1067,1064.0,0.0,False,externo,False,2015,0,6,
+6,101,zone.js,11860,11860,0,11860,11550,11524.0,24.0,False,externo,False,2014,0,6,
+6,102,conventional-changelog-angular,513,513,0,513,498,497.0,0.0,False,externo,False,2015,0,5,(a) baja al tramo 5
+6,103,pascalcase,818,818,0,818,810,809.0,0.0,False,externo,False,2015,0,6,
+6,104,react-router-dom,19853,19853,0,19853,18471,18234.0,34.0,False,externo,False,2016,0,6,
+6,105,image-size,2554,2554,0,2554,2509,2507.0,2.0,False,externo,False,2013,0,6,
+6,106,react-portal,608,608,0,608,589,589.0,0.0,False,externo,False,2015,0,6,
+6,108,rsvp,1053,1053,0,1053,1046,1033.0,3.0,False,externo,False,2012,0,6,
+6,111,tslint-react,689,689,0,689,681,681.0,0.0,False,externo,False,2016,0,6,
+6,112,selenium-webdriver,1032,1032,0,1032,1019,988.0,8.0,False,externo,False,2013,0,6,
+6,114,sha.js,1199,1199,0,1199,1186,1183.0,2.0,False,externo,False,2013,0,6,
+6,115,react-bootstrap,3903,3903,0,3903,3804,3797.0,7.0,False,externo,False,2014,0,6,
+6,117,reflect.getprototypeof,565,565,0,565,553,550.0,0.0,False,externo,False,2021,0,6,
+6,118,gulp-install,573,573,0,573,562,557.0,4.0,False,externo,False,2014,0,6,
+6,119,define-data-property,1160,1160,0,1160,1130,1118.0,0.0,False,externo,False,2023,0,6,
+6,120,to-base-64-string,907,907,0,907,907,906.0,0.0,False,externo,False,2024,0,6,
+6,121,@playwright/test,801,801,1,801,790,706.0,4.0,False,externo,False,2020,16,6,
+6,122,del-cli,514,514,0,514,512,510.0,2.0,False,externo,False,2015,0,6,
+6,123,axios-cookiejar-support,624,624,0,624,619,594.0,1.0,False,externo,False,2017,0,6,
+6,124,is-negative-zero,1246,1246,0,1246,1220,1215.0,1.0,False,externo,False,2014,0,6,
+6,125,@msgpack/msgpack,932,932,0,932,920,913.0,7.0,False,externo,False,2019,1,6,
+6,126,vite,6563,6563,0,6563,6398,5821.0,44.0,False,externo,False,2020,0,6,
+6,127,koa-compose,1198,1198,0,1198,1152,1150.0,1.0,False,externo,False,2013,0,6,
+6,129,wrap-ansi,6749,6749,0,6749,6607,6598.0,5.0,False,externo,False,2015,0,6,
+6,130,gulp,8430,8430,0,8430,8288,8253.0,35.0,False,externo,False,2013,0,6,
+6,131,kleur,3938,3938,0,3938,3900,3875.0,12.0,False,externo,False,2018,0,6,
+6,133,liftoff,707,707,0,707,655,651.0,2.0,False,externo,False,2014,0,6,
+6,134,ant-design-vue,3458,3458,0,3458,3398,3387.0,5.0,False,externo,False,2018,0,6,
+6,135,lodash.memoize,1170,1170,0,1170,1155,1154.0,1.0,False,externo,False,2013,0,6,
+6,136,vscode-jsonrpc,705,705,0,705,637,627.0,1.0,False,externo,False,2015,0,6,
+6,137,@date-io/date-fns,650,650,1,650,620,620.0,0.0,False,externo,False,2018,10,6,
+6,139,vue-demi,1750,1750,0,1750,1724,1707.0,1.0,False,externo,False,2020,0,6,
+6,141,union-value,623,623,0,623,616,611.0,0.0,False,externo,False,2015,0,6,
+6,142,asjrkslfs_03,971,971,0,971,1,1.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+6,143,swagger-jsdoc,1622,1622,0,1622,1065,1063.0,2.0,False,externo,False,2015,0,6,
+6,144,commondir,1171,1171,0,1171,1153,1150.0,2.0,False,externo,False,2011,0,6,
+6,145,icokisdra_1,971,971,0,971,1,1.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+6,146,opentype.js,596,596,0,596,589,539.0,2.0,False,externo,False,2013,0,6,
+6,147,herztech,5625,5625,0,5625,5625,5539.0,0.0,False,externo,False,2024,0,6,
+6,149,koa-mount,694,694,0,694,674,668.0,0.0,False,externo,False,2013,0,6,
+6,150,idb,1340,1340,0,1340,1311,1308.0,3.0,False,externo,False,2015,0,6,
+6,151,csv-parser,1009,1009,0,1009,984,984.0,0.0,False,externo,False,2014,0,6,
+6,152,chance,920,920,0,920,894,889.0,2.0,False,externo,False,2013,0,6,
+6,153,view-design,659,659,0,659,642,642.0,0.0,False,externo,False,2019,0,6,
+6,154,co,5517,5517,0,5517,5437,5404.0,11.0,False,externo,False,2013,0,6,
+6,155,vue-template-compiler,3441,3441,0,3441,3385,3377.0,5.0,False,externo,False,2016,0,6,
+6,156,gradient-string,4674,4674,0,4674,4630,4594.0,35.0,False,externo,False,2017,0,6,
+6,157,meow,7215,7215,0,7215,7144,6976.0,11.0,False,externo,False,2013,0,6,
+6,158,fb-watchman,1081,1081,0,1081,1061,1061.0,0.0,False,externo,False,2014,0,6,
+6,160,gulp-conflict,505,505,0,505,498,495.0,1.0,False,externo,False,2014,0,5,(a) baja al tramo 5
+6,161,prompt,3396,3396,0,3396,3357,3335.0,22.0,False,externo,False,2011,0,6,
+6,162,hoangthang69-tea,893,893,0,893,893,0.0,0.0,True,interno,False,2024,0,6,(b) interno
+6,163,stylis,673,673,0,673,665,665.0,0.0,False,externo,False,2016,0,6,
+6,164,dokeiksr_02,971,971,0,971,1,1.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+6,165,@slack/bolt,592,592,1,592,584,539.0,4.0,False,externo,False,2019,17,6,
+6,166,ts-node,13675,13675,0,13675,13438,13421.0,17.0,False,externo,False,2015,0,6,
+6,169,rimraf,19572,19572,0,19572,19150,19088.0,48.0,False,externo,False,2011,0,6,
+6,170,terminal-link,2015,2015,0,2015,1988,1981.0,2.0,False,externo,False,2018,0,6,
+6,171,webpack-node-externals,1713,1713,0,1713,1674,1673.0,1.0,False,externo,False,2016,0,6,
+6,172,emotion,1036,1036,0,1036,1019,1017.0,2.0,False,externo,False,2016,0,6,
+6,173,crc-32,816,816,0,816,807,801.0,2.0,False,externo,False,2014,0,6,
+6,175,serve,754,754,0,754,740,739.0,1.0,False,externo,False,2011,0,6,
+6,176,@svgr/webpack,3184,3184,1,3184,3116,3115.0,1.0,False,externo,False,2018,18,6,
+6,177,@kubernetes/client-node,619,619,1,619,606,549.0,5.0,False,externo,False,2017,2,6,
+6,178,rollup-plugin-vue,600,600,0,600,590,589.0,1.0,False,externo,False,2016,0,6,
+6,179,moosuewk_10,971,971,0,971,1,1.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+6,180,source-map-loader,1719,1719,0,1719,1679,1678.0,1.0,False,externo,False,2014,0,6,
+6,181,serialize-javascript,2099,2099,0,2099,2068,2035.0,5.0,False,externo,False,2014,0,6,
+6,183,pascal-case,948,948,0,948,945,945.0,0.0,False,externo,False,2014,0,6,
+6,184,hodfefsd_2,971,971,0,971,1,1.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+6,185,react-toastify,2341,2341,0,2341,2226,2225.0,1.0,False,externo,False,2016,0,6,
+6,186,eslint-config-airbnb,3703,3703,0,3703,3678,3671.0,7.0,False,externo,False,2015,0,6,
+6,187,text-table,2248,2248,0,2248,2209,2204.0,1.0,False,externo,False,2013,0,6,
+6,188,for-each,944,944,0,944,922,906.0,0.0,False,externo,False,2012,0,6,
+6,190,lodash.flatten,686,686,0,686,662,661.0,1.0,False,externo,False,2013,0,6,
+6,191,chalk-animation,4562,4562,0,4562,4512,4509.0,3.0,False,externo,False,2017,0,6,
+6,192,h7ui,518,518,0,518,410,410.0,0.0,False,externo,True,2020,0,5,(a) baja al tramo 5
+6,193,yotzyan,1862,1862,0,1862,1654,1654.0,0.0,False,externo,True,2024,0,6,(c) marcado por v1
+6,195,express-rate-limit,2473,2473,0,2473,2389,2189.0,10.0,False,externo,False,2014,0,6,
+6,196,babel-preset-react,3911,3911,0,3911,3838,3827.0,11.0,False,externo,False,2015,0,6,
+6,197,@supabase/supabase-js,2980,2977,1,2977,2923,2728.0,34.0,False,externo,False,2020,65,6,
+6,198,embla-carousel-react,2316,2316,0,2316,2264,2253.0,11.0,False,externo,False,2019,0,6,
+6,199,papaparse,2300,2300,0,2300,2218,2210.0,8.0,False,externo,False,2014,0,6,
+6,201,rollup-plugin-copy,560,560,0,560,548,545.0,3.0,False,externo,False,2017,0,6,
+6,202,dateformat,2560,2560,0,2560,2496,2477.0,19.0,False,externo,False,2011,0,6,
+6,204,fsevents,3925,3925,0,3925,3871,3869.0,2.0,False,externo,False,2013,0,6,
+6,205,abab,712,712,0,712,694,694.0,0.0,False,externo,False,2015,0,6,
+6,206,sweetalert2-react-content,1130,1130,0,1130,540,539.0,0.0,False,externo,False,2018,0,6,
+6,207,fancy-log,1040,1040,0,1040,1016,1014.0,0.0,False,externo,False,2015,0,6,
+6,209,test-airdrop-khoa1,1225,1225,0,1225,1224,1223.0,0.0,False,externo,True,2024,0,6,(c) marcado por v1
+6,210,deprecated-react-native-prop-types,538,538,0,538,536,536.0,0.0,False,externo,False,2021,0,6,
+6,211,serve-static,3724,3724,0,3724,3622,3616.0,5.0,False,externo,False,2014,0,6,
+6,212,@angular/compiler-cli,744,744,1,744,722,721.0,1.0,False,externo,False,2016,44,6,
+6,213,@effect/platform-node,760,760,1,760,733,477.0,8.0,False,externo,False,2023,84,6,
+6,214,ufo,1130,1130,0,1130,1125,1105.0,3.0,False,externo,False,2012,0,6,
+6,215,@tanstack/react-virtual,1454,1454,1,1454,1420,1140.0,10.0,False,externo,False,2022,366,6,
+6,216,@oclif/command,3343,3335,1,3335,3304,3299.0,1.0,False,externo,False,2018,50,6,
+6,217,vue-lazyload,588,588,0,588,581,581.0,0.0,False,externo,False,2016,0,6,
+6,219,standard-version,591,591,0,591,585,584.0,1.0,False,externo,False,2016,0,6,
+6,220,web3-core,503,503,0,503,480,472.0,0.0,False,externo,False,2016,0,5,(a) baja al tramo 5
+6,221,ali-oss,1812,1812,0,1812,1794,1791.0,2.0,False,externo,False,2014,0,6,
+6,223,vinyl-buffer,536,536,0,536,528,524.0,4.0,False,externo,False,2014,0,6,
+6,224,@vanilla-extract/css,647,645,1,645,629,592.0,3.0,False,externo,False,2021,21,6,
+6,225,set-cookie-parser,558,558,0,558,552,505.0,2.0,False,externo,False,2015,0,6,
+6,226,@floating-ui/react,1582,1582,1,1582,1547,1331.0,9.0,False,externo,False,2022,9,6,
+6,227,clean-css,2166,2166,0,2166,2141,2122.0,18.0,False,externo,False,2011,0,6,
+6,228,jest-matcher-utils,1015,1015,0,1015,998,994.0,0.0,False,externo,False,2016,0,6,
+6,230,queue-microtask,1452,1452,0,1452,1419,1411.0,0.0,False,externo,False,2019,0,6,
+6,231,is-number,2662,2662,0,2662,2592,2558.0,1.0,False,externo,False,2014,0,6,
+6,232,recharts,4206,4206,0,4206,4074,3737.0,13.0,False,externo,False,2015,0,6,
+6,233,react-virtualized-auto-sizer,715,715,0,715,676,676.0,0.0,False,externo,False,2018,0,6,
+6,234,ioredis,6525,6525,0,6525,6363,6338.0,24.0,False,externo,False,2015,0,6,
+6,235,rc-upload,549,549,0,549,541,538.0,3.0,False,externo,False,2015,0,6,
+6,236,@backstage/config,813,683,1,683,676,599.0,0.0,False,externo,False,2020,332,6,
+6,237,oracledb,574,574,0,574,568,565.0,3.0,False,externo,False,2015,0,6,
+6,239,path-type,1664,1664,0,1664,1621,1620.0,0.0,False,externo,False,2015,0,6,
+6,240,@vueuse/core,5940,5936,1,5936,5736,5397.0,23.0,False,externo,False,2019,19,6,
+6,241,cookies,635,635,0,635,621,613.0,8.0,False,externo,False,2011,0,6,
+6,242,es6-error,564,564,0,564,554,554.0,0.0,False,externo,False,2015,0,6,
+6,243,yargs-parser,3538,3538,0,3538,3472,3471.0,1.0,False,externo,False,2016,0,6,
+6,244,update-browserslist-db,1351,1351,0,1351,1324,1321.0,0.0,False,externo,False,2022,0,6,
+6,245,jscodeshift,1347,1347,0,1347,1327,1327.0,0.0,False,externo,False,2015,0,6,
+6,246,es-to-primitive,1184,1184,0,1184,1164,1162.0,0.0,False,externo,False,2015,0,6,
+6,247,xmlhttprequest,1294,1294,0,1294,1279,1268.0,11.0,False,externo,False,2011,0,6,
+6,248,resolve-url,675,675,0,675,666,666.0,0.0,False,externo,False,2014,0,6,
+6,249,react-native-paper,514,514,0,514,497,496.0,1.0,False,externo,False,2016,0,5,(a) baja al tramo 5
+6,250,string-similarity,578,578,0,578,560,559.0,1.0,False,externo,False,2014,0,6,
+6,251,immutable,6152,6152,0,6152,6006,5943.0,8.0,False,externo,False,2013,0,6,
+6,252,csv,880,880,0,880,865,842.0,4.0,False,externo,False,2011,0,6,
+6,253,@saeedha/math-first,7278,7277,1,7277,7277,6586.0,0.0,False,externo,False,2024,3,6,
+6,255,sprintf-js,2669,2669,0,2669,2626,2622.0,4.0,False,externo,False,2013,0,6,
+6,256,mime-db,2059,2059,0,2059,1997,1996.0,1.0,False,externo,False,2014,0,6,
+6,257,react-error-overlay,797,797,0,797,790,788.0,2.0,False,externo,False,2017,0,6,
+6,258,es6-promisify,665,665,0,665,658,658.0,0.0,False,externo,False,2014,0,6,
+6,259,lodash.uniqby,628,628,0,628,610,610.0,0.0,False,externo,False,2016,0,6,
+6,260,algoliasearch,581,581,0,581,559,525.0,1.0,False,externo,False,2013,0,6,
+6,261,usehooks-ts,958,958,0,958,902,901.0,1.0,False,externo,False,2021,0,6,
+6,262,cssesc,906,906,0,906,896,894.0,2.0,False,externo,False,2013,0,6,
+6,263,isomorphic-git,614,614,0,614,600,596.0,4.0,False,externo,False,2017,0,6,
+6,264,tampikober-framework,4510,4510,0,4510,4510,1103.0,0.0,False,externo,False,2024,0,6,
+6,265,vm-browserify,574,574,0,574,556,555.0,0.0,False,externo,False,2012,0,6,
+6,267,isomorphic-unfetch,1440,1440,0,1440,1411,1409.0,2.0,False,externo,False,2017,0,6,
+6,268,reconnecting-websocket,553,553,0,553,545,544.0,1.0,False,externo,False,2015,0,6,
+6,269,is-array-buffer,833,833,0,833,818,811.0,0.0,False,externo,False,2015,0,6,
+6,270,escape-html,2946,2946,0,2946,2818,2814.0,4.0,False,externo,False,2012,0,6,
+6,271,@smithy/fetch-http-handler,620,619,1,619,611,596.0,0.0,False,externo,False,2023,64,6,
+6,272,fs.realpath,2360,2360,0,2360,2318,2318.0,0.0,False,externo,False,2016,0,6,
+6,273,app-root-path,2074,2074,0,2074,2042,2041.0,1.0,False,externo,False,2014,0,6,
+6,275,@google-cloud/pubsub,555,554,1,554,525,519.0,1.0,False,externo,False,2016,290,6,
+6,276,react-native-screens,1277,1277,0,1277,1232,1225.0,1.0,False,externo,False,2018,0,6,
+6,277,is-string,1354,1354,0,1354,1328,1305.0,0.0,False,externo,False,2015,0,6,
+6,278,ajv,16792,16792,0,16792,16470,16396.0,65.0,False,externo,False,2015,0,6,
+6,279,@polkadot/util,740,650,1,650,632,629.0,1.0,False,externo,False,2017,184,6,
+6,280,yfndx,1836,1836,0,1836,1836,1800.0,0.0,False,externo,False,2024,0,6,
+6,281,nyc,1093,1093,0,1093,1014,1012.0,2.0,False,externo,False,2015,0,6,
+6,282,inherits,5676,5676,0,5676,5556,5533.0,20.0,False,externo,False,2011,0,6,
+6,284,@anthropic-ai/sdk,7703,7698,1,7698,7359,6721.0,71.0,False,externo,False,2023,30,6,
+6,285,test-airdrop-khoa,1230,1230,0,1230,1229,1225.0,0.0,False,externo,True,2024,0,6,(c) marcado por v1
+6,286,lines-and-columns,1562,1562,0,1562,1538,1536.0,2.0,False,externo,False,2015,0,6,
+6,288,imagemin-pngquant,674,674,0,674,661,659.0,2.0,False,externo,False,2014,0,6,
+6,289,eslint-plugin-babel,905,905,0,905,901,895.0,6.0,False,externo,False,2015,0,6,
+6,290,js-sha256,1467,1467,0,1467,1417,1365.0,1.0,False,externo,False,2014,0,6,
+6,291,kokossia_2,731,731,0,731,1,1.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+6,292,react-dom,160333,160333,0,160333,150129,148471.0,216.0,False,externo,False,2014,0,6,
+6,293,@eslint/compat,548,548,1,548,539,426.0,3.0,False,externo,False,2024,17,6,
+6,294,cli-width,1174,1174,0,1174,1136,1136.0,0.0,False,externo,False,2015,0,6,
+6,296,swagger2openapi,502,502,0,502,500,497.0,0.0,False,externo,False,2016,0,5,(a) baja al tramo 5
+6,297,viem,12397,12397,0,12397,12278,11561.0,40.0,False,externo,False,2022,0,6,
+6,298,dotenv,69731,69731,0,69731,67054,66756.0,292.0,False,externo,False,2013,0,6,
+6,299,bufferutil,1202,1202,0,1202,1149,1145.0,4.0,False,externo,False,2015,0,6,
+6,300,lodash.isempty,925,925,0,925,903,902.0,1.0,False,externo,False,2013,0,6,
+6,301,huamasrs_02,971,971,0,971,1,1.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+6,302,normalize-path,2798,2798,0,2798,2709,2697.0,4.0,False,externo,False,2014,0,6,
+6,303,is-unicode-supported,1259,1259,0,1259,1211,1207.0,1.0,False,externo,False,2021,0,6,
+6,304,kolorist,1354,1354,0,1354,1348,1339.0,5.0,False,externo,False,2020,0,6,
+6,305,asn1.js,558,558,0,558,553,546.0,0.0,False,externo,False,2013,0,6,
+6,306,gluegun,591,591,0,591,590,587.0,1.0,False,externo,False,2016,0,6,
+6,307,@xenova/transformers,933,933,0,933,921,917.0,4.0,False,externo,False,2023,1,6,
+6,308,parent-module,1581,1581,0,1581,1554,1553.0,0.0,False,externo,False,2016,0,6,
+6,310,is-glob,2744,2744,0,2744,2686,2683.0,0.0,False,externo,False,2014,0,6,
+6,311,gatsby-image,584,584,0,584,576,576.0,0.0,False,externo,False,2017,0,6,
+6,312,utf8,983,983,0,983,964,961.0,1.0,False,externo,False,2011,0,6,
+6,313,regenerate,1123,1123,0,1123,1103,1102.0,0.0,False,externo,False,2013,0,6,
+6,314,notistack,733,733,0,733,694,692.0,2.0,False,externo,False,2018,0,6,
+6,316,shell-quote,2268,2268,0,2268,2211,2205.0,5.0,False,externo,False,2012,0,6,
+6,317,toidentifier,1092,1092,0,1092,1049,1048.0,1.0,False,externo,False,2017,0,6,
+6,318,os-browserify,725,725,0,725,684,684.0,0.0,False,externo,False,2012,0,6,
+6,319,vue-cropper,633,633,0,633,608,607.0,1.0,False,externo,False,2017,0,6,
+6,320,vue-types,538,538,0,538,523,522.0,1.0,False,externo,False,2016,0,6,
+6,321,react-resizable-panels,2312,2312,0,2312,2269,2256.0,13.0,False,externo,False,2022,0,6,
+6,322,react-remove-scroll,512,512,0,512,502,499.0,2.0,False,externo,False,2019,0,6,
+6,323,react-devtools-core,753,753,0,753,730,728.0,1.0,False,externo,False,2017,0,6,
+6,324,plugin-error,1511,1511,0,1511,1502,1500.0,1.0,False,externo,False,2015,0,6,
+6,325,util-deprecate,2333,2333,0,2333,2261,2259.0,1.0,False,externo,False,2014,0,6,
+6,326,dlv,767,767,0,767,766,765.0,1.0,False,externo,False,2016,0,6,
+6,327,is-url,1067,1067,0,1067,1055,1044.0,2.0,False,externo,False,2013,0,6,
+6,328,lodash.pick,1231,1231,0,1231,1216,1216.0,0.0,False,externo,False,2013,0,6,
+6,329,deep-is,1500,1500,0,1500,1475,1474.0,0.0,False,externo,False,2013,0,6,
+6,330,apexcharts,698,698,0,698,664,643.0,0.0,False,externo,False,2018,0,6,
+6,331,validate-npm-package-license,947,947,0,947,920,920.0,0.0,False,externo,False,2015,0,6,
+6,332,electron-updater,623,623,0,623,600,565.0,8.0,False,externo,False,2015,0,6,
+6,333,shebang-command,2146,2146,0,2146,2093,2092.0,0.0,False,externo,False,2015,0,6,
+6,334,hypercore-da-encoding,1187,1187,0,1187,1187,1183.0,0.0,False,externo,True,2024,0,6,(c) marcado por v1
+6,336,@testing-library/dom,856,848,1,848,810,762.0,2.0,False,externo,False,2019,19,6,
+6,337,throat,981,981,0,981,965,965.0,0.0,False,externo,False,2012,0,6,
+6,338,inflight,2372,2372,0,2372,2325,2325.0,0.0,False,externo,False,2014,0,6,
+6,339,jest-runner,873,873,0,873,858,856.0,0.0,False,externo,False,2017,0,6,
+6,340,raf,2995,2995,0,2995,2949,2943.0,4.0,False,externo,False,2012,0,6,
+6,341,registry-url,514,514,0,514,499,495.0,1.0,False,externo,False,2014,0,5,(a) baja al tramo 5
+6,342,kmmingchao_5,971,971,0,971,1,1.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+6,343,enzyme,1285,1285,0,1285,1202,1202.0,0.0,False,externo,False,2015,0,6,
+6,345,broccoli-merge-trees,815,815,0,815,807,802.0,1.0,False,externo,False,2014,0,6,
+6,346,brfs,565,565,0,565,561,560.0,0.0,False,externo,False,2013,0,6,
+6,347,nwsapi,575,575,0,575,571,570.0,1.0,False,externo,False,2018,0,6,
+6,348,resolve.exports,800,800,0,800,775,775.0,0.0,False,externo,False,2021,0,6,
+6,349,scss,574,574,0,574,567,566.0,1.0,False,externo,False,2011,0,6,
+6,350,@rushstack/eslint-patch,628,627,1,627,621,620.0,1.0,False,externo,False,2020,85,6,
+6,351,minipass,1002,1002,0,1002,976,961.0,0.0,False,externo,False,2017,0,6,
+6,352,postcss-value-parser,1569,1569,0,1569,1549,1546.0,0.0,False,externo,False,2015,0,6,
+6,353,@opentelemetry/sdk-trace-base,1730,1719,1,1719,1659,1308.0,16.0,False,externo,False,2021,170,6,
+6,357,ansi-styles,3642,3642,0,3642,3560,3555.0,0.0,False,externo,False,2013,0,6,
+6,358,postcss-cssnext,538,538,0,538,528,527.0,1.0,False,externo,False,2015,0,6,
+6,359,art-template,563,563,0,563,554,552.0,2.0,False,externo,False,2013,0,6,
+6,360,generic-pool,699,699,0,699,684,679.0,4.0,False,externo,False,2011,0,6,
+6,361,is-obj,820,820,0,820,802,797.0,0.0,False,externo,False,2015,0,6,
+6,362,@react-three/drei,572,572,1,572,559,532.0,1.0,False,externo,False,2020,32,6,
+6,363,babel-preset-es2015,6024,6024,0,6024,5911,5897.0,13.0,False,externo,False,2015,0,6,
+6,365,mysql,6405,6405,0,6405,6267,6232.0,35.0,False,externo,False,2011,0,6,
+6,366,promise-polyfill,806,806,0,806,784,782.0,0.0,False,externo,False,2014,0,6,
+6,367,enquire.js,681,681,0,681,670,669.0,1.0,False,externo,False,2014,0,6,
+6,368,gatsby-source-filesystem,1498,1498,0,1498,1482,1475.0,3.0,False,externo,False,2016,0,6,
+6,369,jokiml,3190,3190,0,3190,3190,3190.0,0.0,False,externo,False,2024,0,6,
+6,370,systeminformation,1123,1123,0,1123,1103,1090.0,12.0,False,externo,False,2015,0,6,
+6,371,convict,521,521,0,521,498,498.0,0.0,False,externo,False,2012,0,5,(a) baja al tramo 5
+6,373,@phosphor-icons/react,709,709,1,709,674,662.0,12.0,False,externo,False,2023,6,6,
+6,374,ws,36051,36051,0,36051,35400,35175.0,221.0,False,externo,False,2011,0,6,
+6,375,@strapi/design-system,1043,1024,1,1024,994,974.0,1.0,False,externo,False,2021,75,6,
+6,376,@cosmjs/tendermint-rpc,571,568,1,568,563,561.0,1.0,False,externo,False,2020,21,6,
+6,377,uncontrollable,508,508,0,508,502,496.0,0.0,False,externo,False,2015,0,6,
+6,379,test-exclude,994,994,0,994,979,975.0,1.0,False,externo,False,2016,0,6,
+6,380,websocket,1774,1774,0,1774,1754,1746.0,8.0,False,externo,False,2011,0,6,
+6,381,is-plain-obj,1503,1503,0,1503,1471,1468.0,0.0,False,externo,False,2015,0,6,
+6,382,redux-thunk,4490,4490,0,4490,4258,4239.0,17.0,False,externo,False,2015,0,6,
+6,383,email-validator,654,654,0,654,633,633.0,0.0,False,externo,False,2012,0,6,
+6,384,thenify-all,621,621,0,621,613,611.0,2.0,False,externo,False,2014,0,6,
+6,385,libsodium-wrappers,713,713,0,713,697,696.0,1.0,False,externo,False,2015,0,6,
+6,386,fastclick,548,548,0,548,525,524.0,1.0,False,externo,False,2012,0,6,
+6,387,@fastify/cors,1402,1402,1,1402,1364,1355.0,9.0,False,externo,False,2022,87,6,
+6,388,run-parallel,1693,1693,0,1693,1656,1651.0,0.0,False,externo,False,2014,0,6,
+6,389,react-overlays,520,520,0,520,504,503.0,1.0,False,externo,False,2015,0,6,
+6,392,jest-each,852,852,0,852,834,832.0,0.0,False,externo,False,2017,0,6,
+6,393,spdx-expression-parse,980,980,0,980,953,946.0,0.0,False,externo,False,2015,0,6,
+6,394,balanced-match,2659,2659,0,2659,2600,2598.0,0.0,False,externo,False,2013,0,6,
+6,395,util.promisify,652,652,0,652,650,649.0,0.0,False,externo,False,2017,0,6,
+6,396,inflection,1270,1270,0,1270,1257,1254.0,3.0,False,externo,False,2012,0,6,
+6,397,html-webpack-plugin,11512,11512,0,11512,11278,11261.0,17.0,False,externo,False,2014,0,6,
+6,398,osieksuif_03,971,971,0,971,1,1.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
+6,399,@ctrl/tinycolor,1041,1041,1,1041,1016,982.0,4.0,False,externo,False,2018,37,6,
+6,400,valid-url,901,901,0,901,886,885.0,1.0,False,externo,False,2013,0,6,
+6,401,phantomjs-prebuilt,510,510,0,510,504,503.0,1.0,False,externo,False,2016,0,6,
+6,402,i18next,5882,5882,0,5882,5594,5575.0,17.0,False,externo,False,2012,0,6,
+6,403,hotkeys-js,609,609,0,609,587,563.0,3.0,False,externo,False,2015,0,6,
+6,404,is-wsl,1922,1922,0,1922,1881,1876.0,2.0,False,externo,False,2017,0,6,
+6,405,lru-cache,8337,8337,0,8337,8108,8030.0,74.0,False,externo,False,2011,0,6,
+6,406,json-stringify-safe,2052,2052,0,2052,2006,2005.0,1.0,False,externo,False,2013,0,6,
+6,407,tiktok-src,6045,6045,0,6045,8,8.0,0.0,False,externo,False,2024,0,2,(a) baja al tramo 2
+6,408,markdown-it-emoji,680,680,0,680,653,653.0,0.0,False,externo,False,2014,0,6,
+6,409,sha1,858,858,0,858,836,835.0,1.0,False,externo,False,2011,0,6,
+6,410,okgodikse_10,971,971,0,971,1,1.0,0.0,False,externo,False,2024,0,1,(a) baja al tramo 1
